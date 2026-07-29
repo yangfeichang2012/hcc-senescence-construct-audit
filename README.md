@@ -1,5 +1,7 @@
 # HCC senescence construct audit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21683046.svg)](https://doi.org/10.5281/zenodo.21683046)
+
 Code, frozen protocols, aggregate evidence, and figure assets for:
 
 > **Construct validity of transcriptomic senescence models in hepatocellular carcinoma: a multi-model perturbation and adversarial audit**
@@ -81,5 +83,8 @@ Original code in this repository is released under the MIT License. Public data,
 
 ## Citation
 
-Please cite the accompanying manuscript and this repository. Machine-readable software citation metadata are provided in `CITATION.cff`.
+Please cite the accompanying manuscript and the archived software release:
 
+> Duan C-X, Yang L. HCC senescence construct audit. Version 1.0.1. Zenodo. 2026. https://doi.org/10.5281/zenodo.21683046
+
+The version-specific DOI is `10.5281/zenodo.21683046`; the concept DOI for all versions is `10.5281/zenodo.21683045`. The archived GitHub tag `v1.0.1` points to commit `e5ae4d6bc5990601e065846d7e8842154d653c87`. Machine-readable software citation metadata are provided in `CITATION.cff`.
