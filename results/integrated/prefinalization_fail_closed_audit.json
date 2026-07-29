@@ -1,0 +1,17 @@
+{
+  "project_id": "PRJ-2026-008",
+  "protocol_id": "PRJ008_HCC_SENESCENCE_INTEGRATED_EVIDENCE_PROTOCOL_V1_0",
+  "execution_id": "PRJ008_HCC_SENESCENCE_INTEGRATED_EVIDENCE_EXEC_V1_0",
+  "event": "PREFINALIZATION_FAIL_CLOSED",
+  "failed_gate": "expected_TS2_registry_row_count",
+  "observed_rows": 84,
+  "incorrect_implementation_expectation": 87,
+  "correct_registered_arithmetic": "3 validation summaries + 13 v1.2 manifest rows + 10 v1.3 rows + 53 v2 execution rows + 5 v2 final-validation rows = 84",
+  "repair_scope": "Arithmetic QA expectation only",
+  "aggregate_tables_regenerated": false,
+  "plot_data_regenerated": false,
+  "figures_rerendered": false,
+  "scientific_rows_selected_or_removed": false,
+  "scientific_values_modified": false,
+  "prefinalization_scientific_files_hashed": 36
+}

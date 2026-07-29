@@ -1,0 +1,31 @@
+{
+  "project_id": "PRJ-2026-008",
+  "protocol_id": "PRJ008_SPECIFICITY_SCORE_EXEC_V1_3",
+  "validation": "PASS",
+  "method": "independent_python_standard_library_recomputation",
+  "sample_score_rows": 100,
+  "unique_biological_samples": 53,
+  "effect_rows": 25,
+  "inferential_effect_rows": 13,
+  "descriptive_effect_rows": 12,
+  "maximum_absolute_differences": {
+    "native_delta": 4.3999526244675735e-13,
+    "hedges_g": 4.851585799769964e-11,
+    "exact_two_sided_p": 2.8571589538728404e-13,
+    "holm_p": 5.714317907745681e-13
+  },
+  "generated_output_hashes": "PASS",
+  "hcc_rb_husi_sensitivity_positive": true,
+  "hcc_senescence_apoptosis_support_by_model": {
+    "hUSI_rawrho_v1": false,
+    "SenMayo_rank_v1": true
+  },
+  "cross_tissue_support_by_model": {
+    "hUSI_rawrho_v1": true,
+    "SenMayo_rank_v1": true
+  },
+  "overall_component_count": 2,
+  "overall_tiered_verdict": "PARTIAL_TIERED_SPECIFICITY_SUPPORT",
+  "outcomes_read": false,
+  "v1_2_results_modified": false
+}

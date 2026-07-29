@@ -1,0 +1,79 @@
+{
+  "protocol_id": "PRJ008_SPECIFICITY_SCORE_EXEC_V1_3",
+  "version": "1.3.0",
+  "date_frozen": "2026-07-29",
+  "direction_rule": "strictly_greater_than_zero",
+  "p_value_role": "supportive_only_not_used_in_construct_verdict",
+  "inferential_family": {
+    "family_id": "SR13_INFERENTIAL_13",
+    "test_count": 13,
+    "raw_p": "exact_two_sided_label_permutation",
+    "adjustment": "Holm_over_all_13_inferential_contrast_model_rows",
+    "descriptive_rows_excluded": true
+  },
+  "hcc_rb_sensitivity": {
+    "required_effect": "SR13_RB7LP_G1__HUSI",
+    "positive_label": "HCC_HUSI_RB_SENSITIVITY_DIRECTION_POSITIVE",
+    "nonpositive_label": "HCC_HUSI_RB_SENSITIVITY_NOT_SUPPORTED",
+    "cross_architecture_hcc_sensitivity_estimable": false
+  },
+  "clone_lineage_challenge": {
+    "pair_effects_per_model": [
+      "SR13_CLONE_C",
+      "SR13_CLONE_G"
+    ],
+    "aggregation": "median_within_clone_then_pair_delta; mean_of_two_pair_deltas_for_summary",
+    "two_positive_label": "TWO_CLONE_PAIR_DIRECTIONS_POSITIVE",
+    "one_positive_label": "MIXED_CLONE_PAIR_DIRECTIONS",
+    "zero_positive_label": "NO_POSITIVE_CLONE_PAIR_DIRECTION",
+    "role_in_overall_verdict": "reported_adversarial_context_not_required_positive_evidence"
+  },
+  "hcc_senescence_apoptosis_discrimination": {
+    "required_per_model": [
+      "SR13_ETO10_VS_0",
+      "SR13_ETO10_VS_100"
+    ],
+    "per_model_support_rule": "both_native_deltas_strictly_positive",
+    "dual_model_support_label": "DUAL_MODEL_DESCRIPTIVE_SENESCENCE_APOPTOSIS_DISCRIMINATION",
+    "partial_label": "PARTIAL_OR_MODEL_DIVERGENT_SENESCENCE_APOPTOSIS_DISCRIMINATION",
+    "no_support_label": "NO_DESCRIPTIVE_SENESCENCE_APOPTOSIS_DISCRIMINATION"
+  },
+  "cross_tissue_senescence_quiescence": {
+    "senescence_contrasts": [
+      "SR13_IMR90_DOXO",
+      "SR13_IMR90_ETO",
+      "SR13_IMR90_PALBO",
+      "SR13_IMR90_IRRAD",
+      "SR13_IMR90_RAS"
+    ],
+    "quiescence_contrast": "SR13_IMR90_QUIESC",
+    "sensitivity_rule_per_model": "at_least_4_of_5_senescence_native_deltas_strictly_positive",
+    "quiescence_discrimination_rule_per_model": "at_least_4_of_5_senescence_native_deltas_strictly_greater_than_the_model_quiescence_delta",
+    "dual_model_support_rule": "both_models_meet_both_rules",
+    "dual_model_support_label": "DUAL_MODEL_CROSS_TISSUE_SENESCENCE_QUIESCENCE_DISCRIMINATION",
+    "partial_label": "PARTIAL_OR_MODEL_DIVERGENT_CROSS_TISSUE_CALIBRATION",
+    "no_support_label": "NO_CROSS_TISSUE_CALIBRATION_SUPPORT"
+  },
+  "overall_tiered_verdict": {
+    "required_components": [
+      "positive_hcc_husi_rb_sensitivity",
+      "dual_model_hcc_senescence_apoptosis_descriptive_support",
+      "dual_model_cross_tissue_senescence_quiescence_support"
+    ],
+    "three_of_three": "TIERED_SPECIFICITY_SUPPORT_NOT_HCC_REPLICATION",
+    "two_of_three": "PARTIAL_TIERED_SPECIFICITY_SUPPORT",
+    "zero_or_one_of_three": "NO_TIERED_SPECIFICITY_SUPPORT_OR_DIVERGENCE",
+    "maximum_claim": "tiered_construct_support_not_HCC_specificity_replication",
+    "hcc_core_specificity_replication_gate": "permanently_not_closed_in_v1.3_zero_exact_core_pass"
+  },
+  "prohibited": [
+    "no_model_averaging",
+    "no_cross_dataset_minmax",
+    "no_threshold_tuning",
+    "no_GSE153123_SenMayo_estimate",
+    "no_inferential_p_for_GSE17546_or_GSE61110",
+    "no_pooling_of_evidence_tiers",
+    "no_change_to_v1.2_results",
+    "no_irreversible_senescence_causal_or_therapeutic_claim"
+  ]
+}

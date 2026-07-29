@@ -1,0 +1,11 @@
+dataset	organism	cell_model	development_role	training_allowed	biological_sample_count	sample_count_source	phase_reuse	split_role	result_exposure	reuse_boundary
+GSE261099	Homo sapiens	Huh7	TRAIN_HCC_POSITIVE	YES	9	I012;I014 aggregate target_n/reference_n; unique dataset/cell_model/group	v1.2;v2.0.3	LOSO_GSE261099;LOPO_TGFB	KNOWN	read_only_no_copy_no_prj006_rewrite
+GSE288534	Homo sapiens	Huh7	TRAIN_HCC_POSITIVE	YES	6	I012;I014 aggregate target_n/reference_n; unique dataset/cell_model/group	v1.2;v2.0.3	LOSO_GSE288534;LOPO_CDK4_6	KNOWN	read_only_no_copy_no_prj006_rewrite
+GSE153123	Homo sapiens	HepG2	TRAIN_HCC_MODERATE	YES	6	I012;I014 aggregate target_n/reference_n; unique dataset/cell_model/group	v1.3;v2.0.3	LOSO_GSE153123;LOPO_RB_AXIS	KNOWN	read_only_reuse_v1_3_senmayo_remains_not_estimable
+GSE162175	Homo sapiens	IMR90	TRAIN_CROSS_TISSUE_POSITIVE_AND_QUIESCENCE	YES	32	I012;I014 aggregate target_n/reference_n; unique dataset/cell_model/group	v1.3;v2.0.3	LOSO_GSE162175;LOPO_RAS;LOPO_DNA_DAMAGE;LOPO_CDK4_6	KNOWN	read_only_reuse_no_v1_3_rewrite
+GSE17546	Homo sapiens	Huh7_clones	ADVERSARIAL_LINEAGE	NO	12	I012;I014 aggregate target_n/reference_n; unique dataset/cell_model/group	v1.3;v2.0.3	NEVER_TRAIN_ADVERSARIAL_CHECK	KNOWN	read_only_reuse_no_v1_3_rewrite
+GSE61110	Homo sapiens	HepG2	ADVERSARIAL_APOPTOSIS	NO	3	I012;I014 aggregate target_n/reference_n; unique dataset/cell_model/group	v1.3;v2.0.3	NEVER_TRAIN_ADVERSARIAL_CHECK	KNOWN	read_only_reuse_no_v1_3_rewrite
+GSE47739	Homo sapiens	HepG2	ADVERSARIAL_OXIDATIVE_DAMAGE	NO	8	I012;I014 aggregate target_n/reference_n; unique dataset/cell_model/group	v1.2;v2.0.3	NEVER_TRAIN_ADVERSARIAL_CHECK	KNOWN	read_only_no_copy_no_prj006_rewrite
+GSE260862	Homo sapiens	Huh7	ADVERSARIAL_HNF4A_RESTORE	NO	6	I012;I014 aggregate target_n/reference_n; unique dataset/cell_model/group	v1.2;v2.0.3	NEVER_TRAIN_ADVERSARIAL_CHECK	KNOWN	read_only_no_copy_no_prj006_rewrite
+GSE29084	Homo sapiens	HepG2	ADVERSARIAL_HNF4A_LOSS	NO	4	I012;I014 aggregate target_n/reference_n; unique dataset/cell_model/group	v1.2;v2.0.3	NEVER_TRAIN_ADVERSARIAL_CHECK	KNOWN	read_only_no_copy_no_prj006_rewrite
+GSE279929	Homo sapiens	Huh7_97H_HepG2	LOCKED_ADVERSARIAL_HYPOXIA	NO	6	I012;I014 aggregate target_n/reference_n; unique dataset/cell_model/group	v2.0.3	NEVER_TRAIN_ADVERSARIAL_CHECK	UNSEEN_DIRECTION	new_minimal_download_no_training

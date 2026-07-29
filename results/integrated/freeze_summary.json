@@ -1,0 +1,18 @@
+{
+  "project_id": "PRJ-2026-008",
+  "protocol_id": "PRJ008_HCC_SENESCENCE_INTEGRATED_EVIDENCE_PROTOCOL_V1_0",
+  "freeze_status": "FROZEN_POST_RESULT_BEFORE_INTEGRATED_EXTRACTION_OR_FIGURE_RENDERING",
+  "validation": "PASS",
+  "registered_inputs": 32,
+  "registered_claims": 9,
+  "registered_assets": 11,
+  "unique_datasets": 10,
+  "unique_biological_samples": 92,
+  "main_figures": 4,
+  "main_tables": 2,
+  "supplementary_figures": 2,
+  "supplementary_tables": 3,
+  "figures_rendered": false,
+  "aggregate_ledger_extracted": false,
+  "next_state": "AWAITING_SEPARATE_AGGREGATE_EXTRACTION_AND_RENDERING_GO"
+}

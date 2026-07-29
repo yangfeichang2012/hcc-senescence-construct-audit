@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software archive, please cite the accompanying manuscript and this repository."
+title: "HCC senescence construct audit"
+type: software
+authors:
+  - family-names: "Duan"
+    given-names: "Chuan-Xin"
+  - family-names: "Yang"
+    given-names: "Lang"
+repository-code: "https://github.com/yangfeichang2012/hcc-senescence-construct-audit"
+url: "https://github.com/yangfeichang2012/hcc-senescence-construct-audit"
+version: 1.0.0
+date-released: 2026-07-30
+license: MIT
+abstract: >-
+  Code and aggregate evidence for a multi-model perturbation and adversarial
+  audit of transcriptomic senescence construct validity in hepatocellular
+  carcinoma.
+keywords:
+  - cellular senescence
+  - hepatocellular carcinoma
+  - transcriptomics
+  - construct validity
+  - perturbation analysis

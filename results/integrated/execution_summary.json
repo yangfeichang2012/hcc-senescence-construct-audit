@@ -1,0 +1,19 @@
+{
+  "project_id": "PRJ-2026-008",
+  "protocol_id": "PRJ008_HCC_SENESCENCE_INTEGRATED_EVIDENCE_PROTOCOL_V1_0",
+  "execution_id": "PRJ008_HCC_SENESCENCE_INTEGRATED_EVIDENCE_EXEC_V1_0",
+  "status": "INTEGRATED_EVIDENCE_LEDGER_AND_ALL_CONTRACTED_ASSETS_COMPLETE",
+  "validation": "PASS",
+  "unique_datasets": 10,
+  "unique_biological_samples": 92,
+  "numeric_ledger_rows": 81,
+  "claim_ledger_rows": 9,
+  "contracted_tables": 5,
+  "contracted_figures": 6,
+  "figure_files": 18,
+  "sample_or_expression_level_inputs_read": false,
+  "new_statistics_or_models_computed": false,
+  "prefinalization_fail_closed_events": 1,
+  "scientific_assets_regenerated_after_failure": false,
+  "integrated_headline": "Across frozen HCC and IMR90 perturbation analyses, senescence-like transcriptomic responsiveness and internal directional transport were reproducible, but specificity against hypoxia, damage, apoptosis, and hepatic-lineage states was not established; the developmental model must not be promoted."
+}

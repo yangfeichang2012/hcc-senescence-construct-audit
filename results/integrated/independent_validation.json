@@ -1,0 +1,879 @@
+{
+  "project_id": "PRJ-2026-008",
+  "protocol_id": "PRJ008_HCC_SENESCENCE_INTEGRATED_EVIDENCE_PROTOCOL_V1_0",
+  "validation": "PASS",
+  "checks_total": 173,
+  "checks_passed": 173,
+  "checks_failed": 0,
+  "failed_check_ids": [],
+  "expression_or_sample_level_inputs_read": false,
+  "new_statistics_or_models_computed": false,
+  "figures_rendered": false,
+  "checks": [
+    {
+      "check_id": "P01_PROTOCOL_ID",
+      "status": "PASS",
+      "detail": "PRJ008_HCC_SENESCENCE_INTEGRATED_EVIDENCE_PROTOCOL_V1_0"
+    },
+    {
+      "check_id": "P02_FREEZE_STATUS",
+      "status": "PASS",
+      "detail": "FROZEN_POST_RESULT_BEFORE_INTEGRATED_EXTRACTION_OR_FIGURE_RENDERING"
+    },
+    {
+      "check_id": "P03_INPUT_COUNT",
+      "status": "PASS",
+      "detail": "observed=32 expected=32"
+    },
+    {
+      "check_id": "P04_CLAIM_COUNT",
+      "status": "PASS",
+      "detail": "observed=9 expected=9"
+    },
+    {
+      "check_id": "P05_ASSET_COUNT",
+      "status": "PASS",
+      "detail": "observed=11 expected=11"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I001",
+      "status": "PASS",
+      "detail": "outputs/score_execution_v1_2/contrast_effects.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I001",
+      "status": "PASS",
+      "detail": "2562 vs 2562"
+    },
+    {
+      "check_id": "INPUT_HASH_I001",
+      "status": "PASS",
+      "detail": "F75318D779D1A5417B41D0F5ABC81F6FAA74298BC50B56E54BAF62CC9B289E64"
+    },
+    {
+      "check_id": "INPUT_ROWS_I001",
+      "status": "PASS",
+      "detail": "11 vs 11"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I002",
+      "status": "PASS",
+      "detail": "outputs/score_execution_v1_2/construct_decision.json"
+    },
+    {
+      "check_id": "INPUT_BYTES_I002",
+      "status": "PASS",
+      "detail": "789 vs 789"
+    },
+    {
+      "check_id": "INPUT_HASH_I002",
+      "status": "PASS",
+      "detail": "1639A195C53A31E0DBEA80E1A2169B77DCF4A8B872801FB1292295126EAEF0DF"
+    },
+    {
+      "check_id": "INPUT_ROWS_I002",
+      "status": "PASS",
+      "detail": "1 vs 1"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I003",
+      "status": "PASS",
+      "detail": "outputs/score_execution_v1_2/coverage.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I003",
+      "status": "PASS",
+      "detail": "767 vs 767"
+    },
+    {
+      "check_id": "INPUT_HASH_I003",
+      "status": "PASS",
+      "detail": "2EF664B5C2498B6AA2C91A40894E787E6A66C90D2355343FE7A660EB7E3F4EC6"
+    },
+    {
+      "check_id": "INPUT_ROWS_I003",
+      "status": "PASS",
+      "detail": "10 vs 10"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I004",
+      "status": "PASS",
+      "detail": "outputs/score_execution_v1_2/independent_validation.json"
+    },
+    {
+      "check_id": "INPUT_BYTES_I004",
+      "status": "PASS",
+      "detail": "1145 vs 1145"
+    },
+    {
+      "check_id": "INPUT_HASH_I004",
+      "status": "PASS",
+      "detail": "CA17458B8D6128CF18AA6859C178B6071B4920850C0EB1FC8AFEB5AC68B5EE27"
+    },
+    {
+      "check_id": "INPUT_ROWS_I004",
+      "status": "PASS",
+      "detail": "1 vs 1"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I005",
+      "status": "PASS",
+      "detail": "outputs/score_execution_v1_2/execution_manifest.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I005",
+      "status": "PASS",
+      "detail": "2581 vs 2581"
+    },
+    {
+      "check_id": "INPUT_HASH_I005",
+      "status": "PASS",
+      "detail": "0433018EB56D0EC49004ADD6C31C417456D55DE4AF74E280FD125078F2A017D2"
+    },
+    {
+      "check_id": "INPUT_ROWS_I005",
+      "status": "PASS",
+      "detail": "13 vs 13"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I006",
+      "status": "PASS",
+      "detail": "outputs/specificity_replication_v1_3_real_execution/contrast_effects.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I006",
+      "status": "PASS",
+      "detail": "6111 vs 6111"
+    },
+    {
+      "check_id": "INPUT_HASH_I006",
+      "status": "PASS",
+      "detail": "4E4E754F56594679B435034394565E8DEDDF1B5352496A8E0A4B4CB37EA155B3"
+    },
+    {
+      "check_id": "INPUT_ROWS_I006",
+      "status": "PASS",
+      "detail": "25 vs 25"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I007",
+      "status": "PASS",
+      "detail": "outputs/specificity_replication_v1_3_real_execution/construct_matrix.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I007",
+      "status": "PASS",
+      "detail": "816 vs 816"
+    },
+    {
+      "check_id": "INPUT_HASH_I007",
+      "status": "PASS",
+      "detail": "307886D63AF148640720B4510E43CBB4840389F6E464ADC58AA4E1E18BC338AC"
+    },
+    {
+      "check_id": "INPUT_ROWS_I007",
+      "status": "PASS",
+      "detail": "6 vs 6"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I008",
+      "status": "PASS",
+      "detail": "outputs/specificity_replication_v1_3_real_execution/construct_decision.json"
+    },
+    {
+      "check_id": "INPUT_BYTES_I008",
+      "status": "PASS",
+      "detail": "2172 vs 2172"
+    },
+    {
+      "check_id": "INPUT_HASH_I008",
+      "status": "PASS",
+      "detail": "1414CD9A11D84E32F671ACAB549089D6389B5021DCEB1AFF4EEAB74F65764D90"
+    },
+    {
+      "check_id": "INPUT_ROWS_I008",
+      "status": "PASS",
+      "detail": "1 vs 1"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I009",
+      "status": "PASS",
+      "detail": "outputs/specificity_replication_v1_3_real_execution/coverage.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I009",
+      "status": "PASS",
+      "detail": "492 vs 492"
+    },
+    {
+      "check_id": "INPUT_HASH_I009",
+      "status": "PASS",
+      "detail": "AEDF0148437B9BAD4C723CAC40342FB3BE0DABD078D6577698B46DBA7BDF0919"
+    },
+    {
+      "check_id": "INPUT_ROWS_I009",
+      "status": "PASS",
+      "detail": "7 vs 7"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I010",
+      "status": "PASS",
+      "detail": "outputs/specificity_replication_v1_3_real_execution/independent_validation.json"
+    },
+    {
+      "check_id": "INPUT_BYTES_I010",
+      "status": "PASS",
+      "detail": "1017 vs 1017"
+    },
+    {
+      "check_id": "INPUT_HASH_I010",
+      "status": "PASS",
+      "detail": "F603E1AB4767B5938B29F59B6B75FB4DAE973898036E58DB36B1C581D4F65FEF"
+    },
+    {
+      "check_id": "INPUT_ROWS_I010",
+      "status": "PASS",
+      "detail": "1 vs 1"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I011",
+      "status": "PASS",
+      "detail": "outputs/specificity_replication_v1_3_real_execution/post_execution_integrity.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I011",
+      "status": "PASS",
+      "detail": "1642 vs 1642"
+    },
+    {
+      "check_id": "INPUT_HASH_I011",
+      "status": "PASS",
+      "detail": "3BDA3AADEF197C7B442D40192B464788220D5879E6C34580F8984C09345F82DD"
+    },
+    {
+      "check_id": "INPUT_ROWS_I011",
+      "status": "PASS",
+      "detail": "10 vs 10"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I012",
+      "status": "PASS",
+      "detail": "outputs/model_development_v2_real_execution/internal_transport.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I012",
+      "status": "PASS",
+      "detail": "3655 vs 3655"
+    },
+    {
+      "check_id": "INPUT_HASH_I012",
+      "status": "PASS",
+      "detail": "5006C2E570F3BE2C6149F93448D41CA8D2B09691193E736D682FE41D550FD7A1"
+    },
+    {
+      "check_id": "INPUT_ROWS_I012",
+      "status": "PASS",
+      "detail": "19 vs 19"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I013",
+      "status": "PASS",
+      "detail": "outputs/model_development_v2_real_execution/imr90_vs_quiescence.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I013",
+      "status": "PASS",
+      "detail": "699 vs 699"
+    },
+    {
+      "check_id": "INPUT_HASH_I013",
+      "status": "PASS",
+      "detail": "B2E0669AC176F532AD948743DF165C38FE7445ED41C54D104A2EAF948DBECF15"
+    },
+    {
+      "check_id": "INPUT_ROWS_I013",
+      "status": "PASS",
+      "detail": "5 vs 5"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I014",
+      "status": "PASS",
+      "detail": "outputs/model_development_v2_real_execution/adversarial_checks.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I014",
+      "status": "PASS",
+      "detail": "1517 vs 1517"
+    },
+    {
+      "check_id": "INPUT_HASH_I014",
+      "status": "PASS",
+      "detail": "DEFCED8F505882BBE845E027475EAC6EC2038DF9BFE2F138ECFE680E8CB64F00"
+    },
+    {
+      "check_id": "INPUT_ROWS_I014",
+      "status": "PASS",
+      "detail": "11 vs 11"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I015",
+      "status": "PASS",
+      "detail": "outputs/model_development_v2_real_execution/fold_parameters.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I015",
+      "status": "PASS",
+      "detail": "4920 vs 4920"
+    },
+    {
+      "check_id": "INPUT_HASH_I015",
+      "status": "PASS",
+      "detail": "D2F86240CAFC7FCBE3FFBBACCD4B3CC9A29340E2A6AFC38A53EBE0D39E5958B7"
+    },
+    {
+      "check_id": "INPUT_ROWS_I015",
+      "status": "PASS",
+      "detail": "10 vs 10"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I016",
+      "status": "PASS",
+      "detail": "outputs/model_development_v2_real_execution/orthogonal_construct_matrix.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I016",
+      "status": "PASS",
+      "detail": "19196 vs 19196"
+    },
+    {
+      "check_id": "INPUT_HASH_I016",
+      "status": "PASS",
+      "detail": "CED2E13AC858905268D0D0CE8D49334E5B539951C56101BBB3BD1B1A6A131691"
+    },
+    {
+      "check_id": "INPUT_ROWS_I016",
+      "status": "PASS",
+      "detail": "189 vs 189"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I017",
+      "status": "PASS",
+      "detail": "outputs/model_development_v2_real_execution/decision.json"
+    },
+    {
+      "check_id": "INPUT_BYTES_I017",
+      "status": "PASS",
+      "detail": "1437 vs 1437"
+    },
+    {
+      "check_id": "INPUT_HASH_I017",
+      "status": "PASS",
+      "detail": "1A812377647503D9D9182D4F2A2171B5A1615CA5465AE63CE1EE22F9E78A5DF1"
+    },
+    {
+      "check_id": "INPUT_ROWS_I017",
+      "status": "PASS",
+      "detail": "1 vs 1"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I018",
+      "status": "PASS",
+      "detail": "outputs/model_development_v2_real_execution/independent_validation.json"
+    },
+    {
+      "check_id": "INPUT_BYTES_I018",
+      "status": "PASS",
+      "detail": "789 vs 789"
+    },
+    {
+      "check_id": "INPUT_HASH_I018",
+      "status": "PASS",
+      "detail": "2890537E09A0E0B9408A443512D084A8527077A6F769FC0DCE9D5873CF8550F5"
+    },
+    {
+      "check_id": "INPUT_ROWS_I018",
+      "status": "PASS",
+      "detail": "1 vs 1"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I019",
+      "status": "PASS",
+      "detail": "outputs/model_development_v2_real_execution/execution_manifest.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I019",
+      "status": "PASS",
+      "detail": "11477 vs 11477"
+    },
+    {
+      "check_id": "INPUT_HASH_I019",
+      "status": "PASS",
+      "detail": "7CFBC27E7169A8DEB4B966955892ADC6B645308B41B322C4A559468C0E260CD2"
+    },
+    {
+      "check_id": "INPUT_ROWS_I019",
+      "status": "PASS",
+      "detail": "53 vs 53"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I020",
+      "status": "PASS",
+      "detail": "outputs/model_development_v2_real_execution/final_validation_manifest.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I020",
+      "status": "PASS",
+      "detail": "775 vs 775"
+    },
+    {
+      "check_id": "INPUT_HASH_I020",
+      "status": "PASS",
+      "detail": "9A0F46ABCC5D94342CD8896D270E02EE99324C7D55AF06F0A9080E52847349AE"
+    },
+    {
+      "check_id": "INPUT_ROWS_I020",
+      "status": "PASS",
+      "detail": "5 vs 5"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I021",
+      "status": "PASS",
+      "detail": "outputs/model_development_v2_aborted_prefit_v2_0_1/abort_audit.json"
+    },
+    {
+      "check_id": "INPUT_BYTES_I021",
+      "status": "PASS",
+      "detail": "957 vs 957"
+    },
+    {
+      "check_id": "INPUT_HASH_I021",
+      "status": "PASS",
+      "detail": "9F013534C9933F4A4758196FD6D2ED8A6BDCEC0D828CE15B2AB2CEE441B720C9"
+    },
+    {
+      "check_id": "INPUT_ROWS_I021",
+      "status": "PASS",
+      "detail": "1 vs 1"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I022",
+      "status": "PASS",
+      "detail": "outputs/model_development_v2_aborted_prefit_v2_0_2/abort_audit.json"
+    },
+    {
+      "check_id": "INPUT_BYTES_I022",
+      "status": "PASS",
+      "detail": "958 vs 958"
+    },
+    {
+      "check_id": "INPUT_HASH_I022",
+      "status": "PASS",
+      "detail": "8EAD3DF90CFA751B5A4E25EFAFC802E73C7F484A6C7A1DFE3311AB00D8116E72"
+    },
+    {
+      "check_id": "INPUT_ROWS_I022",
+      "status": "PASS",
+      "detail": "1 vs 1"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I023",
+      "status": "PASS",
+      "detail": "outputs/model_development_v2_preflight/module_coverage.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I023",
+      "status": "PASS",
+      "detail": "10243 vs 10243"
+    },
+    {
+      "check_id": "INPUT_HASH_I023",
+      "status": "PASS",
+      "detail": "6186660C58E85BD59DA72F8D1AE160E1CE1266593E230087280BF32BF7A0212A"
+    },
+    {
+      "check_id": "INPUT_ROWS_I023",
+      "status": "PASS",
+      "detail": "90 vs 90"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I024",
+      "status": "PASS",
+      "detail": "data/perturbation_score_contrast_manifest.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I024",
+      "status": "PASS",
+      "detail": "1127 vs 1127"
+    },
+    {
+      "check_id": "INPUT_HASH_I024",
+      "status": "PASS",
+      "detail": "5676CDFEBADECFE0F532010CFD54ACF11ED4AD2A1294107696FA00DD7DDB66C3"
+    },
+    {
+      "check_id": "INPUT_ROWS_I024",
+      "status": "PASS",
+      "detail": "6 vs 6"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I025",
+      "status": "PASS",
+      "detail": "data/specificity_replication_v1_3_candidate_manifest.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I025",
+      "status": "PASS",
+      "detail": "3356 vs 3356"
+    },
+    {
+      "check_id": "INPUT_HASH_I025",
+      "status": "PASS",
+      "detail": "13C5534AEA1712EBB7D909A242788BEE28F1E882C7EE29C4A1357BDEAF1F6E4A"
+    },
+    {
+      "check_id": "INPUT_ROWS_I025",
+      "status": "PASS",
+      "detail": "10 vs 10"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I026",
+      "status": "PASS",
+      "detail": "data/specificity_replication_v1_3_contrast_manifest.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I026",
+      "status": "PASS",
+      "detail": "2841 vs 2841"
+    },
+    {
+      "check_id": "INPUT_HASH_I026",
+      "status": "PASS",
+      "detail": "73CCEB32B743CAAF1C3645A1A8DBE710552A4AE00D19DEF83371BE4B3F5D06F6"
+    },
+    {
+      "check_id": "INPUT_ROWS_I026",
+      "status": "PASS",
+      "detail": "13 vs 13"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I027",
+      "status": "PASS",
+      "detail": "data/specificity_replication_v1_3_contrast_model_manifest.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I027",
+      "status": "PASS",
+      "detail": "4004 vs 4004"
+    },
+    {
+      "check_id": "INPUT_HASH_I027",
+      "status": "PASS",
+      "detail": "CF1BE00B4E5BFC683C670183BDAACE657B9A083DCE1C8A743D33F9238ED36104"
+    },
+    {
+      "check_id": "INPUT_ROWS_I027",
+      "status": "PASS",
+      "detail": "25 vs 25"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I028",
+      "status": "PASS",
+      "detail": "data/model_development_v2_dataset_manifest.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I028",
+      "status": "PASS",
+      "detail": "3251 vs 3251"
+    },
+    {
+      "check_id": "INPUT_HASH_I028",
+      "status": "PASS",
+      "detail": "78BA7D9C2178A33FDA47754D173BEB2969C32A8480F2A8E02C413B82FA79611B"
+    },
+    {
+      "check_id": "INPUT_ROWS_I028",
+      "status": "PASS",
+      "detail": "10 vs 10"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I029",
+      "status": "PASS",
+      "detail": "data/model_development_v2_label_manifest.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I029",
+      "status": "PASS",
+      "detail": "3043 vs 3043"
+    },
+    {
+      "check_id": "INPUT_HASH_I029",
+      "status": "PASS",
+      "detail": "FBA5A33638CD32CF1FEEE43D2D78CF2BA37594841342ECAFFBB5F6109CADEC10"
+    },
+    {
+      "check_id": "INPUT_ROWS_I029",
+      "status": "PASS",
+      "detail": "25 vs 25"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I030",
+      "status": "PASS",
+      "detail": "data/model_development_v2_split_manifest.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I030",
+      "status": "PASS",
+      "detail": "1420 vs 1420"
+    },
+    {
+      "check_id": "INPUT_HASH_I030",
+      "status": "PASS",
+      "detail": "03B1645D989F52DC0FA3D209EDB1E68241CC0B7C3B46F075F445998E5CA3D054"
+    },
+    {
+      "check_id": "INPUT_ROWS_I030",
+      "status": "PASS",
+      "detail": "10 vs 10"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I031",
+      "status": "PASS",
+      "detail": "data/model_development_v2_module_manifest.tsv"
+    },
+    {
+      "check_id": "INPUT_BYTES_I031",
+      "status": "PASS",
+      "detail": "2678 vs 2678"
+    },
+    {
+      "check_id": "INPUT_HASH_I031",
+      "status": "PASS",
+      "detail": "CFA18685667E4F6B3F36FD2E1BF5C413BA2FFBAD4EE01EDA3DC71C2CA3140CD6"
+    },
+    {
+      "check_id": "INPUT_ROWS_I031",
+      "status": "PASS",
+      "detail": "9 vs 9"
+    },
+    {
+      "check_id": "INPUT_EXISTS_I032",
+      "status": "PASS",
+      "detail": "data/model_development_v2_protocol.json"
+    },
+    {
+      "check_id": "INPUT_BYTES_I032",
+      "status": "PASS",
+      "detail": "4101 vs 4101"
+    },
+    {
+      "check_id": "INPUT_HASH_I032",
+      "status": "PASS",
+      "detail": "6C86ED9FE4CD752BBABBABF4BB98A4AC5202762C270F18CA736DFE56072FB79F"
+    },
+    {
+      "check_id": "INPUT_ROWS_I032",
+      "status": "PASS",
+      "detail": "1 vs 1"
+    },
+    {
+      "check_id": "P06_NO_SAMPLE_OR_EXPRESSION_INPUT",
+      "status": "PASS",
+      "detail": "aggregate/manifests only"
+    },
+    {
+      "check_id": "P07_UNIQUE_INPUT_IDS",
+      "status": "PASS",
+      "detail": "input IDs unique"
+    },
+    {
+      "check_id": "P08_SOURCE_REFERENCES",
+      "status": "PASS",
+      "detail": "unknown=[]"
+    },
+    {
+      "check_id": "V12_EFFECT_ROWS",
+      "status": "PASS",
+      "detail": "11"
+    },
+    {
+      "check_id": "V12_PRIMARY_ROWS",
+      "status": "PASS",
+      "detail": "rows=4 positive=4"
+    },
+    {
+      "check_id": "V12_HOLM_ALL_NONSIGNIFICANT",
+      "status": "PASS",
+      "detail": "all q>=0.05"
+    },
+    {
+      "check_id": "V12_DECISION",
+      "status": "PASS",
+      "detail": "CROSS_ARCHITECTURE_SENESCENCE_CONVERGENCE"
+    },
+    {
+      "check_id": "V12_LINEAGE_FLAG",
+      "status": "PASS",
+      "detail": "DIRECTIONAL_LINEAGE_SENSITIVITY_FLAG"
+    },
+    {
+      "check_id": "V12_SAMPLE_COUNT",
+      "status": "PASS",
+      "detail": "33"
+    },
+    {
+      "check_id": "V12_VALIDATION",
+      "status": "PASS",
+      "detail": "PASS"
+    },
+    {
+      "check_id": "V13_EFFECT_ROWS",
+      "status": "PASS",
+      "detail": "25"
+    },
+    {
+      "check_id": "V13_CONSTRUCT_ROWS",
+      "status": "PASS",
+      "detail": "6"
+    },
+    {
+      "check_id": "V13_INFERENTIAL_ROWS",
+      "status": "PASS",
+      "detail": "13"
+    },
+    {
+      "check_id": "V13_HOLM_ALL_NONSIGNIFICANT",
+      "status": "PASS",
+      "detail": "all inferential q>=0.05"
+    },
+    {
+      "check_id": "V13_COMPONENT_COUNT",
+      "status": "PASS",
+      "detail": "2"
+    },
+    {
+      "check_id": "V13_VERDICT",
+      "status": "PASS",
+      "detail": "PARTIAL_TIERED_SPECIFICITY_SUPPORT"
+    },
+    {
+      "check_id": "V13_CORE_GATE",
+      "status": "PASS",
+      "detail": "NOT_CLOSED_ZERO_EXACT_CORE_PASS"
+    },
+    {
+      "check_id": "V13_SAMPLE_COUNT",
+      "status": "PASS",
+      "detail": "53"
+    },
+    {
+      "check_id": "V13_VALIDATION",
+      "status": "PASS",
+      "detail": "PASS"
+    },
+    {
+      "check_id": "V2_TRANSPORT_ROWS",
+      "status": "PASS",
+      "detail": "19"
+    },
+    {
+      "check_id": "V2_REQUIRED_HCC",
+      "status": "PASS",
+      "detail": "protocol_rows=6 result_rows=6 positive=6"
+    },
+    {
+      "check_id": "V2_IMR90",
+      "status": "PASS",
+      "detail": "rows=5 pass=5"
+    },
+    {
+      "check_id": "V2_ADVERSARIAL_ROWS",
+      "status": "PASS",
+      "detail": "11"
+    },
+    {
+      "check_id": "V2_ORTHOGONAL_ROWS",
+      "status": "PASS",
+      "detail": "189"
+    },
+    {
+      "check_id": "V2_FOLDS",
+      "status": "PASS",
+      "detail": "folds=10 beta3_zero=10"
+    },
+    {
+      "check_id": "V2_STOP_RULE",
+      "status": "PASS",
+      "detail": "hypoxia=3/3;damage/apoptosis flags"
+    },
+    {
+      "check_id": "V2_VERDICT",
+      "status": "PASS",
+      "detail": "DEVELOPMENTAL_MODEL_INTERNAL_TRANSPORT_PASS_SPECIFICITY_PROMOTION_STOP"
+    },
+    {
+      "check_id": "V2_COUNTS",
+      "status": "PASS",
+      "detail": "datasets=10;samples=92;fits=10"
+    },
+    {
+      "check_id": "V2_VALIDATION",
+      "status": "PASS",
+      "detail": "PASS;maxdiff=0.0"
+    },
+    {
+      "check_id": "NESTING_DATASET_COUNTS",
+      "status": "PASS",
+      "detail": "5,4,10"
+    },
+    {
+      "check_id": "NESTING_DATASET_UNION",
+      "status": "PASS",
+      "detail": "v2_only=['GSE279929']"
+    },
+    {
+      "check_id": "NESTING_SAMPLE_IDENTITY",
+      "status": "PASS",
+      "detail": "33+53+6=92; earlier phases nested, not independent"
+    },
+    {
+      "check_id": "ASSET_IDS",
+      "status": "PASS",
+      "detail": "['F1', 'F2', 'F3', 'F4', 'FS1', 'FS2', 'T1', 'T2', 'TS1', 'TS2', 'TS3']"
+    },
+    {
+      "check_id": "CLAIM_IDS",
+      "status": "PASS",
+      "detail": "['C01', 'C02', 'C03', 'C04', 'C05', 'C06', 'C07', 'C08', 'C09']"
+    },
+    {
+      "check_id": "F2_ALL_ROWS",
+      "status": "PASS",
+      "detail": "All 11 v1.2 effect rows and all 25 v1.3 effect rows"
+    },
+    {
+      "check_id": "F3_ALL_ROWS",
+      "status": "PASS",
+      "detail": "A=6 rows;B=5 rows;C=11 rows"
+    },
+    {
+      "check_id": "FS2_ALL_ROWS",
+      "status": "PASS",
+      "detail": "All 189 rows"
+    },
+    {
+      "check_id": "TS1_LEDGER_ROWS",
+      "status": "PASS",
+      "detail": "81 rows total:11+25+19+5+11+10"
+    },
+    {
+      "check_id": "ABORT_1_NO_RESULT_EXPOSURE",
+      "status": "PASS",
+      "detail": "runtime_module_coverage_equals_preflight_coverage"
+    },
+    {
+      "check_id": "ABORT_2_NO_RESULT_EXPOSURE",
+      "status": "PASS",
+      "detail": "all_sample_groups_connect_to_frozen_label_or_reference_metadata"
+    }
+  ]
+}

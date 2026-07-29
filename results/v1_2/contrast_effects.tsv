@@ -1,0 +1,12 @@
+contrast_id	dataset	construct_family	analysis_tier	model_id	target_group	reference_group	target_n	reference_n	native_delta	hedges_g	exact_permutation_p	allocation_count	holm_p_all_11_tests	expected_native_delta	primary_decision_eligible	interpretation
+SEN1_TGFB	GSE261099	primary_senescence	PRIMARY	hUSI_rawrho_v1	senescent	control	3	3	0.04650668853256666	4.5765765270582115	0.1	20	0.9	POSITIVE	YES	TGF-beta senescence anchor
+SEN1_TGFB	GSE261099	primary_senescence	PRIMARY	SenMayo_rank_v1	senescent	control	3	3	0.027793653598000012	6.082754137476239	0.1	20	0.9	POSITIVE	YES	TGF-beta senescence anchor
+SEN2_PALBO	GSE288534	primary_senescence	PRIMARY	hUSI_rawrho_v1	palbociclib	control	3	3	0.0581911086662	9.658340749279759	0.1	20	0.9	POSITIVE	YES	palbociclib senescence/arrest anchor
+SEN2_PALBO	GSE288534	primary_senescence	PRIMARY	SenMayo_rank_v1	palbociclib	control	3	3	0.04165470650366676	6.766165733763217	0.1	20	0.9	POSITIVE	YES	palbociclib senescence/arrest anchor
+SEN3_H2O2	GSE47739	oxidative_damage_sensitivity	SENSITIVITY	hUSI_rawrho_v1	senescent	control	4	4	0.068417462926175	14.437702068154723	0.02857142857142857	70	0.3142857142857143	POSITIVE_IF_RESPONSIVE	NO	oxidative-damage sensitivity; not a specificity proof
+SEN3_H2O2	GSE47739	oxidative_damage_sensitivity	SENSITIVITY	SenMayo_rank_v1	senescent	control	4	4	0.047128172950250014	13.534511640679582	0.02857142857142857	70	0.3142857142857143	POSITIVE_IF_RESPONSIVE	NO	oxidative-damage sensitivity; not a specificity proof
+ESC1_TGFB_ESCAPE	GSE261099	senescence_escape	SECONDARY	hUSI_rawrho_v1	escape	senescent	3	3	-0.04226169157986667	-4.234604503000172	0.1	20	0.9	NEGATIVE_IF_REVERSAL	NO	descriptive reversal support only
+ESC1_TGFB_ESCAPE	GSE261099	senescence_escape	SECONDARY	SenMayo_rank_v1	escape	senescent	3	3	-0.010234550187000035	-1.70749256206491	0.1	20	0.9	NEGATIVE_IF_REVERSAL	NO	descriptive reversal support only
+DIF1_HNF4A_RESTORE	GSE260862	differentiation_mixed	AUXILIARY	hUSI_rawrho_v1	pt3h2	inactive_control	3	3	0.029878746518866663	1.311462952023664	0.2	20	0.9	NOT_ASSUMED	NO	mixed HNF4A-restoration construct; hUSI only
+DIF2_HNF4A_KD	GSE29084	differentiation_sensitivity	LOW_N_SENSITIVITY	hUSI_rawrho_v1	control	hnf4a_knockdown	2	2	0.00654113914085	0.8824888388549434	0.3333333333333333	6	0.9	NOT_ASSUMED	NO	low-N HNF4A differentiation sensitivity
+DIF2_HNF4A_KD	GSE29084	differentiation_sensitivity	LOW_N_SENSITIVITY	SenMayo_rank_v1	control	hnf4a_knockdown	2	2	-0.01110134794100004	-2.9069915529256702	0.3333333333333333	6	0.9	NOT_ASSUMED	NO	low-N HNF4A differentiation sensitivity

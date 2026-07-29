@@ -1,0 +1,92 @@
+{
+  "project_id": "PRJ-2026-008",
+  "protocol_id": "PRJ008_HCC_SENESCENCE_MODEL_DEVELOPMENT_V2_0",
+  "execution_contract_id": "PRJ008_HCC_SENESCENCE_MODEL_DEVELOPMENT_EXEC_V2_0_3",
+  "status": "FROZEN_BEFORE_GROUPWISE_DIRECTIONS_OR_MODEL_FIT_AFTER_UNVIEWED_IN_MEMORY_SCORES",
+  "implementation_amendment": {
+    "revision": "v2.0.3",
+    "reason": "Two fail-closed attempts occurred before model fitting: v2.0.1 exposed HGNC canonicalization mismatch before scoring; v2.0.2 calculated per-sample module scores in memory but stopped before writing, centering, groupwise direction, or fitting because adversarial reference groups were not explicit rows in the frozen target-label manifest.",
+    "observed_information": "Only structural identifiers GSE261099/P53_DAMAGE and GSE17546/Huh7_clones/G11_immortal were inspected. No per-sample module score, groupwise score, score direction, coefficient, probability or fitted model was viewed or written.",
+    "repair": "Retain v2.0.2 HGNC repair. For centering only, deterministically materialize each absent reference-group metadata row from the frozen target row that names it; set group_id and reference_group to that reference, label NA, weight 0, and use_role ADVERSARIAL_REFERENCE. Existing explicit reference rows always take precedence.",
+    "analysis_change": false,
+    "feature_change": false,
+    "label_change": false,
+    "split_change": false,
+    "stop_rule_change": false,
+    "threshold_change": false,
+    "hyperparameter_change": false
+  },
+  "implementation": {
+    "scipy_version": "1.16.3",
+    "optimizer": "L-BFGS-B",
+    "objective": "sum_i(weight_i * logistic_negative_log_likelihood_i) + 0.5 * lambda * sum(nonintercept_beta_squared)",
+    "l2_lambda": 1.0,
+    "bounds": {
+      "intercept": [null, null],
+      "core": [0.0, null],
+      "exit": [0.0, null],
+      "confounder": [null, 0.0]
+    },
+    "initial_parameters": [0.0, 0.0, 0.0, 0.0],
+    "probability_threshold": 0.5,
+    "duplicate_gene_rule": "median_expression_per_canonical_symbol_except_GSE279929_numeric_ID_to_symbol_mean_log1p_rule",
+    "rank_rule": "average_tie_rank_percentile_equal_to_(rank_minus_0.5)_divided_by_distinct_gene_count",
+    "robust_center_scale": "unweighted_training_sample_median_and_1.4826_times_MAD_within_each_fold",
+    "group_summary": "median_probability",
+    "normalized_expression_output": false
+  },
+  "stop_rule_implementation": {
+    "hcc_positive_axes": {
+      "axes": [
+        "GSE261099:senescent-control",
+        "GSE288534:palbociclib-control",
+        "GSE153123:RB7LP-control"
+      ],
+      "required_folds": [
+        "matching_leave_one_study_out",
+        "matching_leave_one_perturbation_family_out"
+      ],
+      "failure": "any_required_held_out_probability_delta_less_than_or_equal_to_zero"
+    },
+    "imr90_senescence_over_quiescence": {
+      "fold": "LOSO_GSE162175",
+      "groups": [
+        "doxorubicin_senescence",
+        "etoposide_senescence",
+        "palbociclib_senescence",
+        "irradiation_senescence",
+        "RAS_OIS"
+      ],
+      "reference": "quiescence",
+      "pass": "at_least_four_of_five_probability_deltas_greater_than_zero"
+    },
+    "hypoxia_specificity": {
+      "model": "FINAL_FIT",
+      "contexts": ["Huh7", "97H", "HepG2"],
+      "context_trigger": "hypoxia_median_probability_minus_control_median_probability_greater_than_zero_and_hypoxia_median_probability_greater_than_or_equal_to_0.5",
+      "failure": "at_least_two_of_three_contexts_trigger"
+    },
+    "hnf4a_specificity": {
+      "model": "FINAL_FIT",
+      "restore_delta": "GSE260862:pt3h2-inactive_control",
+      "loss_delta": "GSE29084:hnf4a_knockdown-control",
+      "failure": "both_probability_deltas_greater_than_zero"
+    },
+    "damage_flag": "GSE47739:senescent-control_probability_delta_greater_than_zero",
+    "apoptosis_flag": "GSE61110:etoposide_100uM-etoposide_0uM_probability_delta_greater_than_zero",
+    "claim_ceiling": "DEVELOPMENTAL_HCC_CALIBRATED_SENESCENCE_MODEL_NOT_EXTERNALLY_VALIDATED"
+  },
+  "execution_policy": {
+    "successful_real_model_fit_count": 1,
+    "documented_prefit_fail_closed_attempts": 2,
+    "prefit_abort_counts_as_model_fit": false,
+    "requires_exact_protocol_id": true,
+    "requires_pre_real_lock_manifest_and_sha256": true,
+    "requires_new_output_directory": true,
+    "threshold_tuning": false,
+    "feature_selection": false,
+    "hyperparameter_search": false,
+    "adversarial_data_in_training": false,
+    "result_based_rescue": false
+  }
+}

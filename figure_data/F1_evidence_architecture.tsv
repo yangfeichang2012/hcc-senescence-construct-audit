@@ -1,0 +1,31 @@
+dataset	phase	role	category	biological_sample_count
+GSE261099	v1.2	Primary anchor	support	9
+GSE261099	v1.3	Not used	neutral	9
+GSE261099	v2.0.3	TRAIN_HCC_POSITIVE	support	9
+GSE288534	v1.2	Primary anchor	support	6
+GSE288534	v1.3	Not used	neutral	6
+GSE288534	v2.0.3	TRAIN_HCC_POSITIVE	support	6
+GSE153123	v1.2	Not used	neutral	6
+GSE153123	v1.3	HCC sensitivity	support	6
+GSE153123	v2.0.3	TRAIN_HCC_MODERATE	support	6
+GSE162175	v1.2	Not used	neutral	32
+GSE162175	v1.3	Cross-tissue calibration	support	32
+GSE162175	v2.0.3	TRAIN_CROSS_TISSUE_POSITIVE_AND_QUIESCENCE	support	32
+GSE17546	v1.2	Not used	neutral	12
+GSE17546	v1.3	Lineage challenge	context	12
+GSE17546	v2.0.3	ADVERSARIAL_LINEAGE	context	12
+GSE61110	v1.2	Not used	neutral	3
+GSE61110	v1.3	Apoptosis challenge	stop_or_limitation	3
+GSE61110	v2.0.3	ADVERSARIAL_APOPTOSIS	context	3
+GSE47739	v1.2	Damage challenge	context	8
+GSE47739	v1.3	Not used	neutral	8
+GSE47739	v2.0.3	ADVERSARIAL_OXIDATIVE_DAMAGE	context	8
+GSE260862	v1.2	Lineage restore	context	6
+GSE260862	v1.3	Not used	neutral	6
+GSE260862	v2.0.3	ADVERSARIAL_HNF4A_RESTORE	context	6
+GSE29084	v1.2	Lineage loss	context	4
+GSE29084	v1.3	Not used	neutral	4
+GSE29084	v2.0.3	ADVERSARIAL_HNF4A_LOSS	context	4
+GSE279929	v1.2	Not used	neutral	6
+GSE279929	v1.3	Not used	neutral	6
+GSE279929	v2.0.3	LOCKED_ADVERSARIAL_HYPOXIA	stop_or_limitation	6

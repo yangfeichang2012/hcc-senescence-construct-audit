@@ -1,0 +1,97 @@
+{
+  "project_id": "PRJ-2026-008",
+  "protocol_id": "PRJ008_HCC_SENESCENCE_INTEGRATED_EVIDENCE_PROTOCOL_V1_0",
+  "freeze_date": "2026-07-29",
+  "freeze_status": "FROZEN_POST_RESULT_BEFORE_INTEGRATED_EXTRACTION_OR_FIGURE_RENDERING",
+  "freeze_scope": "Post-result presentation and synthesis freeze; this is not a result-blind replacement for the already frozen v1.2, v1.3, or v2.0 protocols.",
+  "integrated_headline": "Across frozen HCC and IMR90 perturbation analyses, senescence-like transcriptomic responsiveness and internal directional transport were reproducible, but specificity against hypoxia, damage, apoptosis, and hepatic-lineage states was not established; the developmental model must not be promoted.",
+  "evidence_layers": [
+    {
+      "layer": "A",
+      "phase": "v1.2",
+      "question": "Do two prespecified native senescence models respond directionally to the primary HCC perturbation anchors?",
+      "dataset_count": 5,
+      "biological_sample_count": 33,
+      "claim_ceiling": "CROSS_ARCHITECTURE_RESPONSIVENESS_NOT_SPECIFICITY"
+    },
+    {
+      "layer": "B",
+      "phase": "v1.3",
+      "question": "Do tiered HCC and cross-tissue challenges distinguish senescence from apoptosis, quiescence, and lineage context?",
+      "dataset_count": 4,
+      "biological_sample_count": 53,
+      "claim_ceiling": "PARTIAL_TIERED_SUPPORT_NOT_HCC_SPECIFICITY_REPLICATION"
+    },
+    {
+      "layer": "C",
+      "phase": "v2.0.3",
+      "question": "Does the frozen developmental model transport directionally within held-out perturbation units and survive locked adversarial checks?",
+      "dataset_count": 10,
+      "biological_sample_count": 92,
+      "claim_ceiling": "DEVELOPMENTAL_INTERNAL_TRANSPORT_ONLY_SPECIFICITY_PROMOTION_STOP"
+    }
+  ],
+  "dataset_accounting": {
+    "unique_datasets_total": 10,
+    "unique_biological_samples_total": 92,
+    "new_v2_only_dataset": "GSE279929",
+    "new_v2_only_biological_samples": 6,
+    "nesting_rule": "v2.0.3 reuses all v1.2 and v1.3 biological samples and adds GSE279929; phase counts must never be summed as independent evidence.",
+    "forbidden_display": "33 + 53 + 92",
+    "allowed_display": "33 and 53 are nested historical phase subsets within the 92-sample v2 development universe; GSE279929 contributes the six v2-only samples."
+  },
+  "required_hcc_transport_rows": [
+    ["LOSO_GSE261099", "GSE261099", "senescent"],
+    ["LOPO_TGFB", "GSE261099", "senescent"],
+    ["LOSO_GSE288534", "GSE288534", "palbociclib"],
+    ["LOPO_CDK4_6", "GSE288534", "palbociclib"],
+    ["LOSO_GSE153123", "GSE153123", "RB7LP"],
+    ["LOPO_RB_AXIS", "GSE153123", "RB7LP"]
+  ],
+  "integration_rules": {
+    "pool_effects_across_phases": false,
+    "meta_analysis": false,
+    "model_averaging": false,
+    "cross_model_standardization": false,
+    "new_hypothesis_tests": false,
+    "new_confidence_intervals": false,
+    "new_thresholds_or_cutpoints": false,
+    "new_feature_selection": false,
+    "new_model_fitting": false,
+    "sample_level_or_expression_level_read": false,
+    "allowed_transformations": [
+      "Exact row copy from registered aggregate outputs",
+      "Deterministic relabeling and ordering declared in the figure/table contract",
+      "Plotting of existing numeric fields without recomputation"
+    ],
+    "missing_value_rule": "Display NA as missing; do not impute, omit silently, or reinterpret non-estimability as a negative result.",
+    "p_value_rule": "Retain existing p and Holm-adjusted p values as supportive fields only; do not add significance stars or use them to override frozen construct verdicts."
+  },
+  "required_counts": {
+    "input_manifest_rows": 32,
+    "claim_contract_rows": 9,
+    "figure_table_contract_rows": 11,
+    "main_figures": 4,
+    "main_tables": 2,
+    "supplementary_figures": 2,
+    "supplementary_tables": 3
+  },
+  "fixed_palette": {
+    "support": "#0072B2",
+    "stop_or_limitation": "#D55E00",
+    "context": "#CC79A7",
+    "neutral": "#7F7F7F",
+    "missing": "#D9D9D9"
+  },
+  "absolute_claim_prohibitions": [
+    "HCC-specific senescence score",
+    "externally validated model",
+    "irreversible senescence",
+    "causal mechanism",
+    "clinical biomarker or treatment guidance",
+    "probability calibration across biological systems",
+    "novelty or priority claim",
+    "rescue by post-result dataset, signature, threshold, coefficient, or panel selection"
+  ],
+  "next_state": "AWAITING_SEPARATE_AGGREGATE_EXTRACTION_AND_RENDERING_GO"
+}

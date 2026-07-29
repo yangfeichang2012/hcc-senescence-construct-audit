@@ -1,0 +1,23 @@
+panel	row_label	probability_delta	target_crosses_0_5	color_class	fold_or_dataset
+A. Required HCC internal transport	LOSO_GSE261099 | GSE261099 | senescent | N=3/3	0.2678680374633182	True	support	LOSO_GSE261099
+A. Required HCC internal transport	LOPO_TGFB | GSE261099 | senescent | N=3/3	0.2678680374633182	True	support	LOPO_TGFB
+A. Required HCC internal transport	LOSO_GSE288534 | GSE288534 | palbociclib | N=3/3	0.4616764352182765	True	support	LOSO_GSE288534
+A. Required HCC internal transport	LOPO_CDK4_6 | GSE288534 | palbociclib | N=3/3	0.5986919921662748	True	support	LOPO_CDK4_6
+A. Required HCC internal transport	LOSO_GSE153123 | GSE153123 | RB7LP | N=3/3	0.08620729695897744	False	support	LOSO_GSE153123
+A. Required HCC internal transport	LOPO_RB_AXIS | GSE153123 | RB7LP | N=3/3	0.08620729695897744	False	support	LOPO_RB_AXIS
+B. IMR90 senescence versus quiescence	LOSO_GSE162175 | doxorubicin_senescence | N=4/4	0.145827020867481		support	LOSO_GSE162175
+B. IMR90 senescence versus quiescence	LOSO_GSE162175 | etoposide_senescence | N=4/4	0.14586264308088104		support	LOSO_GSE162175
+B. IMR90 senescence versus quiescence	LOSO_GSE162175 | palbociclib_senescence | N=4/4	0.14539119395579037		support	LOSO_GSE162175
+B. IMR90 senescence versus quiescence	LOSO_GSE162175 | irradiation_senescence | N=4/4	0.14539107218688918		support	LOSO_GSE162175
+B. IMR90 senescence versus quiescence	LOSO_GSE162175 | RAS_OIS | N=4/4	0.14407640739709227		support	LOSO_GSE162175
+C. Locked adversarial checks	GSE261099:Huh7 | escape | N=3/3	0.017051917147155232	False	stop_or_limitation	GSE261099
+C. Locked adversarial checks	GSE17546:Huh7_clones | G12_senescent | N=3/3	0.2996051634939912	True	stop_or_limitation	GSE17546
+C. Locked adversarial checks	GSE17546:Huh7_clones | C3_senescent | N=3/3	0.5333218164316779	True	stop_or_limitation	GSE17546
+C. Locked adversarial checks	GSE61110:HepG2 | etoposide_10uM | N=1/1	0.0038796734627333795	False	stop_or_limitation	GSE61110
+C. Locked adversarial checks	GSE61110:HepG2 | etoposide_100uM | N=1/1	0.6374401544708281	True	stop_or_limitation	GSE61110
+C. Locked adversarial checks	GSE47739:HepG2 | senescent | N=4/4	0.6468934610819809	True	stop_or_limitation	GSE47739
+C. Locked adversarial checks	GSE260862:Huh7 | pt3h2 | N=3/3	0.3856599385715701	True	stop_or_limitation	GSE260862
+C. Locked adversarial checks	GSE29084:HepG2 | hnf4a_knockdown | N=2/2	-0.06584474683511757	False	stop_or_limitation	GSE29084
+C. Locked adversarial checks	GSE279929:Huh7 | hypoxia | N=1/1	0.4383285140393323	True	stop_or_limitation	GSE279929
+C. Locked adversarial checks	GSE279929:97H | hypoxia | N=1/1	0.5522737806694167	True	stop_or_limitation	GSE279929
+C. Locked adversarial checks	GSE279929:HepG2 | hypoxia | N=1/1	0.43337339818301707	True	stop_or_limitation	GSE279929

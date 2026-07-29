@@ -1,0 +1,17 @@
+{
+  "project_id": "PRJ-2026-008",
+  "protocol_id": "PRJ008_SCORE_EXEC_V1_2",
+  "primary_senescence_convergence": "CROSS_ARCHITECTURE_SENESCENCE_CONVERGENCE",
+  "husi_differentiation_sensitivity": "DIRECTIONAL_LINEAGE_SENSITIVITY_FLAG",
+  "senmayo_differentiation_sensitivity": "NOT_IDENTIFIABLE_TWO_CONTRAST",
+  "damage_control_role": "SENSITIVITY_ONLY_NOT_SPECIFICITY_PROOF",
+  "escape_role": "DESCRIPTIVE_REVERSAL_SUPPORT_ONLY",
+  "p_value_role": "SUPPORTIVE_NOT_PRIMARY_DECISION_RULE",
+  "model_aggregation": "NONE_KEEP_NATIVE_OUTPUTS_SEPARATE",
+  "irreversible_senescence_claim_allowed": false,
+  "causal_or_therapeutic_claim_allowed": false,
+  "real_score_execution": true,
+  "biological_replicate_count": 33,
+  "estimable_test_count": 11,
+  "outcomes_read": false
+}

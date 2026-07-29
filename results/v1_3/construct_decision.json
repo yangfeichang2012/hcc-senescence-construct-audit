@@ -1,0 +1,50 @@
+{
+  "project_id": "PRJ-2026-008",
+  "protocol_id": "PRJ008_SPECIFICITY_SCORE_EXEC_V1_3",
+  "hcc_rb_husi_sensitivity": "HCC_HUSI_RB_SENSITIVITY_DIRECTION_POSITIVE",
+  "hcc_cross_architecture_sensitivity": "NOT_ESTIMABLE_GSE153123_SENMAYO_COVERAGE_FAIL",
+  "clone_lineage_challenge": {
+    "hUSI_rawrho_v1": "TWO_CLONE_PAIR_DIRECTIONS_POSITIVE",
+    "SenMayo_rank_v1": "TWO_CLONE_PAIR_DIRECTIONS_POSITIVE"
+  },
+  "clone_lineage_positive_pair_counts": {
+    "hUSI_rawrho_v1": 2,
+    "SenMayo_rank_v1": 2
+  },
+  "hcc_senescence_apoptosis_discrimination": "PARTIAL_OR_MODEL_DIVERGENT_SENESCENCE_APOPTOSIS_DISCRIMINATION",
+  "hcc_senescence_apoptosis_support_by_model": {
+    "hUSI_rawrho_v1": false,
+    "SenMayo_rank_v1": true
+  },
+  "cross_tissue_senescence_quiescence": "DUAL_MODEL_CROSS_TISSUE_SENESCENCE_QUIESCENCE_DISCRIMINATION",
+  "cross_tissue_by_model": {
+    "hUSI_rawrho_v1": {
+      "senescence_positive_count_of_5": 5,
+      "senescence_above_quiescence_count_of_5": 5,
+      "quiescence_native_delta": 0.0145416375019,
+      "sensitivity_rule_met": true,
+      "quiescence_discrimination_rule_met": true
+    },
+    "SenMayo_rank_v1": {
+      "senescence_positive_count_of_5": 5,
+      "senescence_above_quiescence_count_of_5": 5,
+      "quiescence_native_delta": 0.00652711972075,
+      "sensitivity_rule_met": true,
+      "quiescence_discrimination_rule_met": true
+    }
+  },
+  "overall_component_support": {
+    "positive_hcc_husi_rb_sensitivity": true,
+    "dual_model_hcc_senescence_apoptosis_descriptive_support": false,
+    "dual_model_cross_tissue_senescence_quiescence_support": true
+  },
+  "overall_component_count": 2,
+  "overall_tiered_verdict": "PARTIAL_TIERED_SPECIFICITY_SUPPORT",
+  "hcc_core_specificity_replication_gate": "NOT_CLOSED_ZERO_EXACT_CORE_PASS",
+  "maximum_claim": "TIERED_CONSTRUCT_SUPPORT_NOT_HCC_SPECIFICITY_REPLICATION",
+  "p_value_role": "SUPPORTIVE_ONLY_NOT_USED_IN_CONSTRUCT_VERDICT",
+  "model_aggregation": "NONE_KEEP_NATIVE_OUTPUTS_SEPARATE",
+  "v1_2_results_modified": false,
+  "irreversible_senescence_claim_allowed": false,
+  "causal_or_therapeutic_claim_allowed": false
+}

@@ -1,0 +1,26 @@
+{
+  "project_id": "PRJ-2026-008",
+  "protocol_id": "PRJ008_SCORE_EXEC_V1_2",
+  "validation_date": "2026-07-29",
+  "independent_validation": "PASS",
+  "manifest_hash_mismatches": [],
+  "sample_score_rows": 60,
+  "coverage_rows": 10,
+  "contrast_effect_rows": 11,
+  "max_abs_delta_difference": 0.0,
+  "max_abs_hedges_g_difference": 0.0,
+  "max_abs_permutation_p_difference": 0.0,
+  "max_abs_holm_p_difference": 0.0,
+  "primary_rule_recomputed": "CROSS_ARCHITECTURE_SENESCENCE_CONVERGENCE",
+  "husi_differentiation_rule_recomputed": "DIRECTIONAL_LINEAGE_SENSITIVITY_FLAG",
+  "decision_file_matches": true,
+  "outcomes_read": false,
+  "frozen_outputs_modified": false,
+  "hashes": {
+    "sample_scores": "85EE9B8AFD1FEAAAEBE00723F35C59C050BD48CD72676DD8F36C1EABBA13BA3C",
+    "contrast_effects": "F75318D779D1A5417B41D0F5ABC81F6FAA74298BC50B56E54BAF62CC9B289E64",
+    "construct_matrix": "F75318D779D1A5417B41D0F5ABC81F6FAA74298BC50B56E54BAF62CC9B289E64",
+    "construct_decision": "1639A195C53A31E0DBEA80E1A2169B77DCF4A8B872801FB1292295126EAEF0DF",
+    "execution_manifest": "0433018EB56D0EC49004ADD6C31C417456D55DE4AF74E280FD125078F2A017D2"
+  }
+}

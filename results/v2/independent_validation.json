@@ -1,0 +1,22 @@
+{
+  "project_id": "PRJ-2026-008",
+  "protocol_id": "PRJ008_HCC_SENESCENCE_MODEL_DEVELOPMENT_V2_0",
+  "execution_contract_id": "PRJ008_HCC_SENESCENCE_MODEL_DEVELOPMENT_EXEC_V2_0_3",
+  "validation": "PASS",
+  "scipy_version": "1.16.3",
+  "centered_rows_read": 828,
+  "biological_samples_reconstructed": 92,
+  "training_samples_reconstructed": 50,
+  "model_fits_recomputed": 10,
+  "final_probabilities_recomputed": 92,
+  "transport_rows_recomputed": 19,
+  "adversarial_rows_recomputed": 11,
+  "imr90_rows_recomputed": 5,
+  "generated_files_hash_verified": 10,
+  "maximum_numeric_difference": 0.0,
+  "numeric_tolerance": 1e-09,
+  "decision_recomputed": true,
+  "expression_matrices_reread": false,
+  "model_retrained_for_selection": false,
+  "threshold_retuned": false
+}

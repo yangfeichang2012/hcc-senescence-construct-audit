@@ -1,0 +1,81 @@
+{
+  "project_id": "PRJ-2026-008",
+  "protocol_id": "PRJ008_HCC_SENESCENCE_MODEL_DEVELOPMENT_V2_0",
+  "status": "FROZEN_BEFORE_MINIMAL_MATRIX_DOWNLOAD",
+  "frozen_at": "2026-07-29",
+  "objective": "Develop a low-degree-of-freedom HCC-calibrated senescence probability while preserving explicit damage, apoptosis, hypoxia, EMT and hepatocyte-lineage warnings.",
+  "claim_ceiling": "DEVELOPMENTAL_HCC_CALIBRATED_SENESCENCE_MODEL_NOT_EXTERNALLY_VALIDATED",
+  "training_unit": "biological_replicate_with_group_total_weight_normalization",
+  "evaluation_unit": "study_by_cell_model_by_perturbation_biological_group",
+  "features": {
+    "candidate_model_features": [
+      "fold_training_robust_z_of_control_centered_HUSI_CORE",
+      "fold_training_robust_z_of_control_centered_E2F_EXIT",
+      "maximum_nonnegative_fold_training_robust_z_across_control_centered_P53_DAMAGE_APOPTOSIS_HYPOXIA_EMT"
+    ],
+    "orthogonal_audits": [
+      "SENMAYO_SASP",
+      "HOSHIDA_S3",
+      "XENOBIOTIC"
+    ],
+    "robust_scale": "median_and_1.4826_times_MAD_estimated_on_training_fold_only",
+    "zero_mad_policy": "STOP_NO_MODEL",
+    "control_centering": "subtract_frozen_reference_group_mean_within_dataset_and_cell_context"
+  },
+  "estimator": {
+    "family": "weighted_constrained_ridge_logistic_regression",
+    "formula": "logit_p=beta0+beta1_core+beta2_exit+beta3_confounder",
+    "bounds": {
+      "beta0": "unbounded",
+      "beta1_core": "greater_than_or_equal_to_zero",
+      "beta2_exit": "greater_than_or_equal_to_zero",
+      "beta3_confounder": "less_than_or_equal_to_zero"
+    },
+    "l2_lambda": 1.0,
+    "penalize_intercept": false,
+    "optimizer": "scipy_L_BFGS_B",
+    "threshold": 0.5,
+    "threshold_tuning": false,
+    "feature_selection": false,
+    "hyperparameter_search": false
+  },
+  "weighting": {
+    "group_total_weight_high": 1.0,
+    "group_total_weight_moderate": 0.5,
+    "replicate_weight": "group_total_weight_divided_by_number_of_biological_replicates",
+    "technical_replicates_as_independent_n": false
+  },
+  "splits": {
+    "random_sample_split": false,
+    "leave_one_study_out": true,
+    "leave_one_perturbation_family_out": true,
+    "adversarial_datasets_never_enter_training": true,
+    "gse279929_hypoxia_locked_until_model_fit": true
+  },
+  "minimum_download": {
+    "new_dataset_count": 1,
+    "new_dataset": "GSE279929",
+    "new_files": 3,
+    "existing_matrices_reused_read_only": 9,
+    "raw_fastq_bam_sra_allowed": false
+  },
+  "stop_rules": [
+    "STOP if any frozen protocol, module, label, split or existing-matrix hash mismatches.",
+    "STOP if GSE279929 does not contain exactly six human HCC processed FPKM sample files mapped to Huh7, 97H and HepG2 control/hypoxia pairs.",
+    "STOP if any candidate-model module has less than 80 percent gene coverage in any formal training dataset.",
+    "STOP if fewer than three HCC positive perturbation axes across at least two HCC cell models remain, counting GSE153123 only at MODERATE weight.",
+    "STOP if fewer than five high-confidence cross-tissue senescence groups or fewer than three explicit non-senescent reference groups remain.",
+    "STOP if any robust training-fold scale has zero MAD or any constrained optimization fold fails convergence.",
+    "STOP candidate promotion if any of the three HCC positive axes has non-positive held-out probability delta.",
+    "STOP candidate promotion if fewer than four of five IMR90 senescence modes exceed quiescence in held-out evaluation.",
+    "STOP specificity promotion if at least two of three GSE279929 hypoxia cell-line deltas are positive and cross probability 0.5.",
+    "STOP specificity promotion if both opposite HNF4A orientation challenges increase the candidate probability.",
+    "Never upgrade beyond the developmental claim ceiling without a future untouched human-HCC true-positive dataset with at least three biological replicates per group."
+  ],
+  "current_authorization": {
+    "protocol_freeze": true,
+    "minimal_matrix_download_and_preflight": true,
+    "real_model_training": false,
+    "score_direction_viewing": false
+  }
+}
