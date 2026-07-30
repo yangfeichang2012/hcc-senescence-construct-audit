@@ -1,0 +1,26 @@
+dataset	cell_model	group_id	reference_group	label	label_confidence	group_total_weight	perturbation_family	use_role	notes
+GSE261099	Huh7	control		control	HIGH	1	TGFB	TRAIN_REFERENCE	matched untreated Huh7
+GSE261099	Huh7	senescent	control	senescence	HIGH	1	TGFB	TRAIN_POSITIVE	TGF_beta induced senescent Huh7
+GSE261099	Huh7	escape	control	NA	NA	0	TGFB	ADVERSARIAL_ONLY	long_term TGF_beta resistant escape
+GSE288534	Huh7	control		control	HIGH	1	CDK4_6	TRAIN_REFERENCE	matched vehicle Huh7
+GSE288534	Huh7	palbociclib	control	senescence	HIGH	1	CDK4_6	TRAIN_POSITIVE	palbociclib senescence anchor
+GSE153123	HepG2	control		control	MODERATE	0.5	RB_AXIS	TRAIN_REFERENCE	RB7LP study control; group weight reduced
+GSE153123	HepG2	RB7LP	control	senescence	MODERATE	0.5	RB_AXIS	TRAIN_POSITIVE	mixed arrest senescence apoptosis; hUSI eligible but SenMayo audit not estimable
+GSE162175	IMR90	growing_control		control	HIGH	1	BASELINE	TRAIN_REFERENCE	growing reference
+GSE162175	IMR90	quiescence	growing_control	control	HIGH	1	QUIESCENCE	TRAIN_NEGATIVE	explicit non-senescent cell-cycle-exit control
+GSE162175	IMR90	RAS_negative_control	growing_control	control	HIGH	1	RAS	TRAIN_NEGATIVE	RAS matched negative control
+GSE162175	IMR90	doxorubicin_senescence	growing_control	senescence	HIGH	1	DNA_DAMAGE	TRAIN_POSITIVE	doxorubicin senescence
+GSE162175	IMR90	etoposide_senescence	growing_control	senescence	HIGH	1	DNA_DAMAGE	TRAIN_POSITIVE	etoposide senescence
+GSE162175	IMR90	palbociclib_senescence	growing_control	senescence	HIGH	1	CDK4_6	TRAIN_POSITIVE	palbociclib senescence
+GSE162175	IMR90	irradiation_senescence	growing_control	senescence	HIGH	1	DNA_DAMAGE	TRAIN_POSITIVE	irradiation senescence
+GSE162175	IMR90	RAS_OIS	RAS_negative_control	senescence	HIGH	1	RAS	TRAIN_POSITIVE	oncogene-induced senescence
+GSE17546	Huh7_clones	G12_senescent	G11_immortal	NA	NA	0	CLONE_LINEAGE	ADVERSARIAL_ONLY	clone identity and differentiation confounded
+GSE17546	Huh7_clones	C3_senescent	C1_immortal	NA	NA	0	CLONE_LINEAGE	ADVERSARIAL_ONLY	clone identity and differentiation confounded
+GSE61110	HepG2	etoposide_10uM	etoposide_0uM	NA	NA	0	LOW_DOSE_ETO	ADVERSARIAL_ONLY	senescence-like single array
+GSE61110	HepG2	etoposide_100uM	etoposide_0uM	NA	NA	0	HIGH_DOSE_ETO	ADVERSARIAL_ONLY	apoptosis-like single array
+GSE47739	HepG2	senescent	control	NA	NA	0	H2O2_DAMAGE	ADVERSARIAL_ONLY	oxidative damage and senescence mixed
+GSE260862	Huh7	pt3h2	inactive_control	NA	NA	0	HNF4A_RESTORE	ADVERSARIAL_ONLY	differentiation restoration mixed construct
+GSE29084	HepG2	hnf4a_knockdown	control	NA	NA	0	HNF4A_LOSS	ADVERSARIAL_ONLY	differentiation loss low replication
+GSE279929	Huh7	hypoxia	control	NA	NA	0	HYPOXIA	LOCKED_ADVERSARIAL_ONLY	unseen direction until post-freeze preflight and later model execution
+GSE279929	97H	hypoxia	control	NA	NA	0	HYPOXIA	LOCKED_ADVERSARIAL_ONLY	unseen direction until post-freeze preflight and later model execution
+GSE279929	HepG2	hypoxia	control	NA	NA	0	HYPOXIA	LOCKED_ADVERSARIAL_ONLY	unseen direction until post-freeze preflight and later model execution

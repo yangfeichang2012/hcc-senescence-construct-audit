@@ -1,0 +1,9 @@
+# Preserve audited byte sequences for data, evidence, figures, and prose.
+# This prevents client-specific line-ending conversion from invalidating the
+# release manifests and the fixed numerical-output hash registry.
+*.csv -text
+*.json -text
+*.md -text
+*.svg -text
+*.tsv -text
+LICENSE -text

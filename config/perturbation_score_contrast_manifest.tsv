@@ -1,0 +1,7 @@
+contrast_id	dataset	target_group	reference_group	orientation	construct_family	analysis_tier	model_scope	expected_native_delta	primary_decision_eligible	interpretation
+SEN1_TGFB	GSE261099	senescent	control	more_senescent	primary_senescence	PRIMARY	BOTH	POSITIVE	YES	TGF-beta senescence anchor
+SEN2_PALBO	GSE288534	palbociclib	control	more_senescent	primary_senescence	PRIMARY	BOTH	POSITIVE	YES	palbociclib senescence/arrest anchor
+SEN3_H2O2	GSE47739	senescent	control	more_senescent	oxidative_damage_sensitivity	SENSITIVITY	BOTH	POSITIVE_IF_RESPONSIVE	NO	oxidative-damage sensitivity; not a specificity proof
+ESC1_TGFB_ESCAPE	GSE261099	escape	senescent	less_senescent_if_reversal	senescence_escape	SECONDARY	BOTH	NEGATIVE_IF_REVERSAL	NO	descriptive reversal support only
+DIF1_HNF4A_RESTORE	GSE260862	pt3h2	inactive_control	restored_differentiation	differentiation_mixed	AUXILIARY	HUSI_ONLY	NOT_ASSUMED	NO	mixed HNF4A-restoration construct; hUSI only
+DIF2_HNF4A_KD	GSE29084	control	hnf4a_knockdown	restored_differentiation	differentiation_sensitivity	LOW_N_SENSITIVITY	BOTH	NOT_ASSUMED	NO	low-N HNF4A differentiation sensitivity

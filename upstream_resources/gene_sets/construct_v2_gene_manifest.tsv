@@ -1,0 +1,1084 @@
+signature	source	source_order	gene	overlap_with_HCCaging	overlap_with_HoshidaS3_full
+HCCaging	PRJ-2026-006 frozen v1 score_manifest.tsv	1	ABCA6	1	0
+HCCaging	PRJ-2026-006 frozen v1 score_manifest.tsv	2	ACAA1	1	0
+HCCaging	PRJ-2026-006 frozen v1 score_manifest.tsv	3	ALDH2	1	1
+HCCaging	PRJ-2026-006 frozen v1 score_manifest.tsv	4	C1S	1	1
+HCCaging	PRJ-2026-006 frozen v1 score_manifest.tsv	5	CYP2A6	1	0
+HCCaging	PRJ-2026-006 frozen v1 score_manifest.tsv	6	CYP2C8	1	0
+HCCaging	PRJ-2026-006 frozen v1 score_manifest.tsv	7	CYP4A11	1	0
+HCCaging	PRJ-2026-006 frozen v1 score_manifest.tsv	8	ESR1	1	0
+HCCaging	PRJ-2026-006 frozen v1 score_manifest.tsv	9	GLYAT	1	1
+HCCaging	PRJ-2026-006 frozen v1 score_manifest.tsv	10	HPR	1	0
+HCCaging	PRJ-2026-006 frozen v1 score_manifest.tsv	11	HRG	1	1
+HCCaging	PRJ-2026-006 frozen v1 score_manifest.tsv	12	HSD11B1	1	0
+HCCaging	PRJ-2026-006 frozen v1 score_manifest.tsv	13	SERPINC1	1	1
+HCCaging	PRJ-2026-006 frozen v1 score_manifest.tsv	14	SERPING1	1	1
+HCCaging	PRJ-2026-006 frozen v1 score_manifest.tsv	15	SLC27A5	1	0
+HCCaging	PRJ-2026-006 frozen v1 score_manifest.tsv	16	TTR	1	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	1	ACVR1B	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	2	ANG	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	3	ANGPT1	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	4	ANGPTL4	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	5	AREG	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	6	AXL	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	7	BEX3	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	8	BMP2	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	9	BMP6	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	10	C3	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	11	CCL1	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	12	CCL13	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	13	CCL16	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	14	CCL2	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	15	CCL20	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	16	CCL24	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	17	CCL26	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	18	CCL3	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	19	CCL3L1	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	20	CCL4	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	21	CCL5	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	22	CCL7	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	23	CCL8	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	24	CD55	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	25	CD9	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	26	CSF1	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	27	CSF2	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	28	CSF2RB	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	29	CST4	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	30	CTNNB1	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	31	CTSB	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	32	CXCL1	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	33	CXCL10	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	34	CXCL12	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	35	CXCL16	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	36	CXCL2	0	1
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	37	CXCL3	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	38	CXCL8	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	39	CXCR2	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	40	DKK1	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	41	EDN1	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	42	EGF	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	43	EGFR	0	1
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	44	EREG	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	45	ESM1	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	46	ETS2	0	1
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	47	FAS	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	48	FGF1	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	49	FGF2	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	50	FGF7	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	51	GDF15	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	52	GEM	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	53	GMFG	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	54	HGF	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	55	HMGB1	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	56	ICAM1	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	57	ICAM3	0	1
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	58	IGF1	0	1
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	59	IGFBP1	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	60	IGFBP2	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	61	IGFBP3	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	62	IGFBP4	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	63	IGFBP5	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	64	IGFBP6	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	65	IGFBP7	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	66	IL10	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	67	IL13	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	68	IL15	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	69	IL18	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	70	IL1A	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	71	IL1B	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	72	IL2	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	73	IL32	0	1
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	74	IL6	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	75	IL6ST	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	76	IL7	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	77	INHA	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	78	IQGAP2	0	1
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	79	ITGA2	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	80	ITPKA	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	81	JUN	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	82	KITLG	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	83	LCP1	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	84	MIF	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	85	MMP1	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	86	MMP10	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	87	MMP12	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	88	MMP13	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	89	MMP14	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	90	MMP2	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	91	MMP3	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	92	MMP9	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	93	NAP1L4	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	94	NRG1	0	1
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	95	PAPPA	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	96	PECAM1	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	97	PGF	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	98	PIGF	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	99	PLAT	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	100	PLAU	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	101	PLAUR	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	102	PTBP1	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	103	PTGER2	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	104	PTGES	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	105	RPS6KA5	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	106	SCAMP4	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	107	SELPLG	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	108	SEMA3F	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	109	SERPINB4	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	110	SERPINE1	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	111	SERPINE2	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	112	SPP1	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	113	SPX	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	114	TIMP2	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	115	TNF	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	116	TNFRSF10C	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	117	TNFRSF11B	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	118	TNFRSF1A	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	119	TNFRSF1B	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	120	TUBGCP2	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	121	VEGFA	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	122	VEGFC	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	123	VGF	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	124	WNT16	0	0
+SenMayo	PRJ-2026-006 frozen v1 score_manifest.tsv	125	WNT2	0	0
+ClassicalSs	PRJ-2026-006 frozen v1 score_manifest.tsv	1	CDKN2B	0	0
+ClassicalSs	PRJ-2026-006 frozen v1 score_manifest.tsv	2	CDKN2A	0	0
+ClassicalSs	PRJ-2026-006 frozen v1 score_manifest.tsv	3	CDKN1A	0	0
+ClassicalSs	PRJ-2026-006 frozen v1 score_manifest.tsv	4	HMGB1	0	0
+ClassicalSs	PRJ-2026-006 frozen v1 score_manifest.tsv	5	LMNB1	0	0
+ClassicalSs	PRJ-2026-006 frozen v1 score_manifest.tsv	6	GLB1	0	0
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	1	ABCB4	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	2	ABCC6	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	3	ABHD2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	4	ACAA2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	5	ACADM	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	6	ACADS	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	7	ACADSB	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	8	ACADVL	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	9	ACO1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	10	ACOX1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	11	ACOX2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	12	ACSL1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	13	ACY1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	14	ADA2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	15	ADH4	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	16	ADH6	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	17	ADK	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	18	AGL	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	19	AGXT	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	20	AKR1C1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	21	ALAS1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	22	ALDH1A1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	23	ALDH1B1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	24	ALDH2	1	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	25	ALDH3A2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	26	ALDH4A1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	27	ALDH6A1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	28	ALDH7A1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	29	ALDOB	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	30	ALPL	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	31	AMFR	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	32	AMT	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	33	ANXA6	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	34	AOC1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	35	APCS	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	36	APOA1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	37	APOC2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	38	APOC4	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	39	APOH	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	40	AQP7	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	41	ARG1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	42	ARHGEF12	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	43	ARSA	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	44	ASCL1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	45	ASGR1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	46	ASGR2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	47	ASL	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	48	ASS1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	49	ATOX1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	50	ATP5F1D	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	51	ATP5PF	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	52	AZGP1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	53	BAAT	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	54	BDH1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	55	BHMT	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	56	BLOC1S1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	57	BLVRB	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	58	BPHL	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	59	BTD	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	60	C1R	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	61	C1S	1	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	62	C4A	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	63	C4BPA	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	64	C8B	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	65	CA2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	66	CAT	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	67	CBR1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	68	CD14	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	69	CD302	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	70	CD81	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	71	CES1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	72	CFB	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	73	CFH	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	74	CGREF1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	75	CNGA1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	76	COL18A1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	77	COX5B	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	78	CP	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	79	CPA3	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	80	CPA4	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	81	CPB2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	82	CPS1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	83	CRABP1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	84	CRYAA	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	85	CRYM	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	86	CSTB	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	87	CTH	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	88	CTSO	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	89	CXCL2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	90	CYB5A	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	91	CYFIP2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	92	CYP21A2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	93	CYP27A1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	94	CYP2C9	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	95	CYP2J2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	96	CYP3A7	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	97	DAO	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	98	DCAF8	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	99	DECR1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	100	DNASE1L3	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	101	DPAGT1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	102	DRG2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	103	ECHS1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	104	ECI1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	105	EDNRB	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	106	EGFR	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	107	EHHADH	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	108	EMP2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	109	EPAS1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	110	EPHX1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	111	ETS2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	112	F11	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	113	F2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	114	F5	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	115	FAH	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	116	FANCA	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	117	FGB	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	118	FGG	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	119	FH	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	120	FKBP2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	121	FLT4	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	122	FMO4	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	123	FOXO1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	124	FXR2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	125	GCH1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	126	GCHFR	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	127	GCKR	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	128	GGH	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	129	GHR	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	130	GJB1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	131	GLYAT	1	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	132	GOT2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	133	GPT	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	134	GPX2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	135	GPX3	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	136	GSTA2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	137	GSTO1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	138	GSTZ1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	139	HAAO	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	140	HADH	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	141	HGD	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	142	HMGCS2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	143	HMOX2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	144	HPD	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	145	HRG	1	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	146	HSD17B10	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	147	HSD17B4	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	148	ICAM3	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	149	IDH2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	150	IDH3A	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	151	IFIT1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	152	IGF1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	153	IL13RA1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	154	IL32	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	155	IL6R	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	156	IMPA1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	157	INSR	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	158	IQGAP2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	159	ISG15	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	160	ITIH1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	161	ITIH3	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	162	ITIH4	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	163	ITPR2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	164	IVD	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	165	KCNJ8	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	166	KLKB1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	167	KMO	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	168	KNG1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	169	LCAT	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	170	LONP1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	171	LPIN1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	172	LPIN2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	173	MAOA	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	174	MAOB	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	175	MAPRE3	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	176	MGST2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	177	MME	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	178	MMUT	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	179	MSMO1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	180	MT2A	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	181	MTHFD1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	182	MTHFS	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	183	MYLK	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	184	MYO1E	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	185	NDUFV2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	186	NFIB	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	187	NFIC	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	188	NFKBIA	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	189	NHERF2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	190	NNMT	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	191	NRG1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	192	PAH	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	193	PAPSS2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	194	PCCA	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	195	PCCB	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	196	PCK1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	197	PCK2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	198	PDK4	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	199	PGM1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	200	PGRMC1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	201	PIK3R1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	202	PKLR	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	203	PLA2G2A	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	204	PLCG2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	205	PLG	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	206	PLGLB2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	207	PNPLA4	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	208	POLD4	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	209	PON3	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	210	PPP2R1B	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	211	PROS1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	212	PTGR1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	213	PTS	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	214	QDPR	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	215	RARRES2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	216	RBP5	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	217	RGN	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	218	RHOB	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	219	RIDA	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	220	RNASE4	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	221	SBDS	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	222	SDC1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	223	SDHB	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	224	SDS	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	225	SELENBP1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	226	SELENOP	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	227	SERPINA3	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	228	SERPINA6	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	229	SERPINC1	1	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	230	SERPING1	1	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	231	SHB	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	232	SHMT1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	233	SLC10A1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	234	SLC16A2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	235	SLC23A1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	236	SLC23A2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	237	SLC2A2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	238	SLC35D1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	239	SLC6A1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	240	SLC6A12	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	241	SLC7A2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	242	SLCO2A1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	243	SLPI	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	244	SMARCA2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	245	SOAT1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	246	SOD1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	247	SOD2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	248	SORL1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	249	SPAM1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	250	SPARCL1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	251	SRD5A1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	252	SREBF1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	253	SULT2A1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	254	TCEA2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	255	TDO2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	256	TGFBR3	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	257	TINAGL1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	258	TJP2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	259	TMBIM6	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	260	TMOD1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	261	TOB1	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	262	TPMT	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	263	TST	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	264	UQCRB	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	265	VSIG2	0	1
+HoshidaS3_full	HOSHIDA_LIVER_CANCER_SUBCLASS_S3|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HOSHIDA_LIVER_CANCER_SUBCLASS_S3	266	ZNF160	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	1	ABCC2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	2	ABCC3	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	3	ABCD2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	4	ABHD6	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	5	ACO2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	6	ACOX1	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	7	ACOX2	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	8	ACOX3	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	9	ACP1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	10	ACP2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	11	ACSM1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	12	ADH1C	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	13	ADH5	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	14	ADH7	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	15	AHCY	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	16	AKR1C2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	17	AKR1C3	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	18	ALAS1	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	19	ALDH2	1	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	20	ALDH3A1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	21	ALDH9A1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	22	ANGPTL3	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	23	AOX1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	24	AP4B1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	25	APOE	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	26	AQP9	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	27	ARG1	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	28	ARG2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	29	ARPP19	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	30	ASL	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	31	ATOH8	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	32	ATP2A2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	33	BCAR1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	34	BCAT1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	35	BLVRB	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	36	BPHL	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	37	CA2	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	38	CASP6	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	39	CAT	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	40	CBR1	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	41	CCL25	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	42	CD36	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	43	CDA	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	44	CDO1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	45	CES1	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	46	CFB	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	47	CNDP2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	48	COMT	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	49	CROT	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	50	CRP	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	51	CSAD	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	52	CYB5A	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	53	CYFIP2	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	54	CYP17A1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	55	CYP1A1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	56	CYP1A2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	57	CYP26A1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	58	CYP27A1	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	59	CYP2C18	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	60	CYP2E1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	61	CYP2J2	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	62	CYP2S1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	63	CYP4F2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	64	DCXR	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	65	DDAH2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	66	DDC	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	67	DDT	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	68	DHPS	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	69	DHRS1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	70	DHRS7	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	71	ECH1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	72	ELOVL5	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	73	ENPEP	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	74	ENTPD5	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	75	EPHA2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	76	EPHX1	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	77	ESR1	1	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	78	ETFDH	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	79	ETS2	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	80	F10	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	81	F11	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	82	FABP1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	83	FAH	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	84	FAS	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	85	FBLN1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	86	FBP1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	87	FETUB	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	88	FMO1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	89	FMO3	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	90	G6PC1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	91	GABARAPL1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	92	GAD1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	93	GART	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	94	GCH1	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	95	GCKR	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	96	GCLC	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	97	GCNT2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	98	GNMT	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	99	GSR	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	100	GSS	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	101	GSTA3	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	102	GSTM4	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	103	GSTO1	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	104	GSTT2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	105	HACL1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	106	HES6	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	107	HGFAC	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	108	HMOX1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	109	HNF4A	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	110	HPRT1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	111	HRG	1	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	112	HSD11B1	1	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	113	HSD17B2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	114	ID2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	115	IDH1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	116	IGF1	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	117	IGFBP1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	118	IGFBP4	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	119	IL1R1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	120	IRF8	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	121	ITIH1	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	122	ITIH4	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	123	JUP	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	124	KARS1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	125	KYNU	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	126	LCAT	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	127	LEAP2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	128	LONP1	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	129	LPIN2	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	130	MAN1A1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	131	MAOA	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	132	MARCHF6	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	133	MBL2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	134	MCCC2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	135	MPP2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	136	MT2A	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	137	MTHFD1	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	138	NDRG2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	139	NFS1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	140	NINJ1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	141	NMT1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	142	NPC1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	143	NQO1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	144	PAPSS2	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	145	PC	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	146	PDK4	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	147	PDLIM5	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	148	PEMT	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	149	PGD	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	150	PGRMC1	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	151	PINK1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	152	PLG	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	153	PMM1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	154	POR	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	155	PPARD	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	156	PROS1	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	157	PSMB10	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	158	PTGDS	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	159	PTGES	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	160	PTGES3	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	161	PTGR1	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	162	PTS	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	163	PYCR1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	164	RAP1GAP	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	165	RBP4	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	166	REG1A	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	167	RETSAT	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	168	SAR1B	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	169	SERPINA6	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	170	SERPINE1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	171	SERTAD1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	172	SHMT2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	173	SLC12A4	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	174	SLC1A5	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	175	SLC22A1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	176	SLC35B1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	177	SLC35D1	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	178	SLC46A3	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	179	SLC6A12	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	180	SLC6A6	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	181	SMOX	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	182	SPINT2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	183	SSR3	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	184	TAT	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	185	TDO2	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	186	TGFB2	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	187	TKFC	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	188	TMBIM6	0	1
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	189	TMEM176B	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	190	TMEM97	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	191	TNFRSF1A	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	192	TPST1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	193	TTPA	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	194	TYR	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	195	UGDH	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	196	UPB1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	197	UPP1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	198	VNN1	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	199	VTN	0	0
+Xenobiotic	HALLMARK_XENOBIOTIC_METABOLISM|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_XENOBIOTIC_METABOLISM	200	XDH	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	1	AK2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	2	ANP32E	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	3	ASF1A	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	4	ASF1B	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	5	ATAD2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	6	AURKA	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	7	AURKB	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	8	BARD1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	9	BIRC5	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	10	BRCA1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	11	BRCA2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	12	BRMS1L	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	13	BUB1B	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	14	CBX5	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	15	CCNB2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	16	CCNE1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	17	CCP110	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	18	CDC20	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	19	CDC25A	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	20	CDC25B	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	21	CDCA3	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	22	CDCA8	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	23	CDK1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	24	CDK4	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	25	CDKN1A	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	26	CDKN1B	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	27	CDKN2A	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	28	CDKN2C	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	29	CDKN3	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	30	CENPE	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	31	CENPM	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	32	CHEK1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	33	CHEK2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	34	CIT	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	35	CKS1B	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	36	CKS2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	37	CNOT9	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	38	CSE1L	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	39	CTCF	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	40	CTPS1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	41	DCK	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	42	DCLRE1B	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	43	DCTPP1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	44	DDX39A	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	45	DEK	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	46	DEPDC1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	47	DIAPH3	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	48	DLGAP5	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	49	DNMT1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	50	DONSON	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	51	DSCC1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	52	DUT	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	53	E2F8	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	54	EED	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	55	EIF2S1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	56	ESPL1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	57	EXOSC8	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	58	EZH2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	59	GINS1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	60	GINS3	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	61	GINS4	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	62	GSPT1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	63	H2AX	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	64	H2AZ1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	65	HELLS	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	66	HMGA1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	67	HMGB2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	68	HMGB3	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	69	HMMR	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	70	HNRNPD	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	71	HUS1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	72	ILF3	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	73	ING3	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	74	IPO7	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	75	JPT1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	76	KIF18B	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	77	KIF22	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	78	KIF2C	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	79	KIF4A	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	80	KPNA2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	81	LBR	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	82	LIG1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	83	LMNB1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	84	LUC7L3	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	85	LYAR	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	86	MAD2L1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	87	MCM2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	88	MCM3	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	89	MCM4	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	90	MCM5	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	91	MCM6	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	92	MCM7	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	93	MELK	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	94	MKI67	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	95	MLH1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	96	MMS22L	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	97	MRE11	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	98	MSH2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	99	MTHFD2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	100	MXD3	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	101	MYBL2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	102	MYC	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	103	NAA38	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	104	NAP1L1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	105	NASP	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	106	NBN	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	107	NCAPD2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	108	NME1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	109	NOLC1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	110	NOP56	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	111	NUDT21	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	112	NUP107	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	113	NUP153	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	114	NUP205	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	115	ORC2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	116	ORC6	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	117	PA2G4	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	118	PAICS	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	119	PAN2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	120	PCNA	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	121	PDS5B	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	122	PHF5A	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	123	PLK1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	124	PLK4	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	125	PMS2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	126	PNN	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	127	POLA2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	128	POLD1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	129	POLD2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	130	POLD3	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	131	POLE	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	132	POLE4	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	133	POP7	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	134	PPM1D	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	135	PPP1R8	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	136	PRDX4	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	137	PRIM2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	138	PRKDC	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	139	PRPS1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	140	PSIP1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	141	PSMC3IP	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	142	PTTG1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	143	RACGAP1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	144	RAD1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	145	RAD21	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	146	RAD50	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	147	RAD51AP1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	148	RAD51C	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	149	RAN	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	150	RANBP1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	151	RBBP7	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	152	RFC1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	153	RFC2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	154	RFC3	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	155	RNASEH2A	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	156	RPA1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	157	RPA2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	158	RPA3	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	159	RRM2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	160	SHMT1	0	1
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	161	SLBP	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	162	SMC1A	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	163	SMC3	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	164	SMC4	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	165	SMC6	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	166	SNRPB	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	167	SPAG5	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	168	SPC24	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	169	SPC25	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	170	SRSF1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	171	SRSF2	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	172	SSRP1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	173	STAG1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	174	STMN1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	175	SUV39H1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	176	SYNCRIP	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	177	TACC3	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	178	TBRG4	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	179	TCF19	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	180	TFRC	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	181	TIMELESS	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	182	TIPIN	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	183	TK1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	184	TMPO	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	185	TOP2A	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	186	TP53	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	187	TRA2B	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	188	TRIP13	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	189	TUBB	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	190	TUBG1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	191	UBE2S	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	192	UBE2T	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	193	UBR7	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	194	UNG	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	195	USP1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	196	WDR90	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	197	WEE1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	198	XPO1	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	199	XRCC6	0	0
+E2F	HALLMARK_E2F_TARGETS|https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS	200	ZW10	0	0
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	1	ABCB4	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	2	ABCC6	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	3	ABHD2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	4	ACAA2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	5	ACADM	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	6	ACADS	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	7	ACADSB	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	8	ACADVL	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	9	ACO1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	10	ACOX1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	11	ACOX2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	12	ACSL1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	13	ACY1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	14	ADA2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	15	ADH4	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	16	ADH6	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	17	ADK	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	18	AGL	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	19	AGXT	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	20	AKR1C1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	21	ALAS1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	22	ALDH1A1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	23	ALDH1B1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	24	ALDH3A2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	25	ALDH4A1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	26	ALDH6A1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	27	ALDH7A1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	28	ALDOB	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	29	ALPL	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	30	AMFR	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	31	AMT	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	32	ANXA6	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	33	AOC1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	34	APCS	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	35	APOA1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	36	APOC2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	37	APOC4	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	38	APOH	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	39	AQP7	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	40	ARG1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	41	ARHGEF12	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	42	ARSA	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	43	ASCL1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	44	ASGR1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	45	ASGR2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	46	ASL	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	47	ASS1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	48	ATOX1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	49	ATP5F1D	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	50	ATP5PF	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	51	AZGP1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	52	BAAT	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	53	BDH1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	54	BHMT	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	55	BLOC1S1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	56	BLVRB	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	57	BPHL	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	58	BTD	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	59	C1R	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	60	C4A	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	61	C4BPA	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	62	C8B	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	63	CA2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	64	CAT	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	65	CBR1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	66	CD14	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	67	CD302	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	68	CD81	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	69	CES1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	70	CFB	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	71	CFH	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	72	CGREF1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	73	CNGA1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	74	COL18A1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	75	COX5B	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	76	CP	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	77	CPA3	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	78	CPA4	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	79	CPB2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	80	CPS1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	81	CRABP1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	82	CRYAA	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	83	CRYM	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	84	CSTB	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	85	CTH	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	86	CTSO	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	87	CXCL2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	88	CYB5A	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	89	CYFIP2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	90	CYP21A2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	91	CYP27A1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	92	CYP2C9	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	93	CYP2J2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	94	CYP3A7	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	95	DAO	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	96	DCAF8	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	97	DECR1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	98	DNASE1L3	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	99	DPAGT1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	100	DRG2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	101	ECHS1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	102	ECI1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	103	EDNRB	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	104	EGFR	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	105	EHHADH	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	106	EMP2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	107	EPAS1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	108	EPHX1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	109	ETS2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	110	F11	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	111	F2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	112	F5	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	113	FAH	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	114	FANCA	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	115	FGB	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	116	FGG	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	117	FH	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	118	FKBP2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	119	FLT4	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	120	FMO4	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	121	FOXO1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	122	FXR2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	123	GCH1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	124	GCHFR	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	125	GCKR	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	126	GGH	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	127	GHR	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	128	GJB1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	129	GOT2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	130	GPT	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	131	GPX2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	132	GPX3	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	133	GSTA2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	134	GSTO1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	135	GSTZ1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	136	HAAO	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	137	HADH	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	138	HGD	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	139	HMGCS2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	140	HMOX2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	141	HPD	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	142	HSD17B10	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	143	HSD17B4	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	144	ICAM3	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	145	IDH2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	146	IDH3A	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	147	IFIT1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	148	IGF1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	149	IL13RA1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	150	IL32	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	151	IL6R	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	152	IMPA1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	153	INSR	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	154	IQGAP2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	155	ISG15	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	156	ITIH1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	157	ITIH3	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	158	ITIH4	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	159	ITPR2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	160	IVD	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	161	KCNJ8	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	162	KLKB1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	163	KMO	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	164	KNG1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	165	LCAT	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	166	LONP1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	167	LPIN1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	168	LPIN2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	169	MAOA	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	170	MAOB	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	171	MAPRE3	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	172	MGST2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	173	MME	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	174	MMUT	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	175	MSMO1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	176	MT2A	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	177	MTHFD1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	178	MTHFS	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	179	MYLK	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	180	MYO1E	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	181	NDUFV2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	182	NFIB	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	183	NFIC	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	184	NFKBIA	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	185	NHERF2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	186	NNMT	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	187	NRG1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	188	PAH	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	189	PAPSS2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	190	PCCA	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	191	PCCB	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	192	PCK1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	193	PCK2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	194	PDK4	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	195	PGM1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	196	PGRMC1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	197	PIK3R1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	198	PKLR	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	199	PLA2G2A	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	200	PLCG2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	201	PLG	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	202	PLGLB2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	203	PNPLA4	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	204	POLD4	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	205	PON3	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	206	PPP2R1B	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	207	PROS1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	208	PTGR1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	209	PTS	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	210	QDPR	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	211	RARRES2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	212	RBP5	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	213	RGN	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	214	RHOB	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	215	RIDA	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	216	RNASE4	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	217	SBDS	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	218	SDC1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	219	SDHB	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	220	SDS	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	221	SELENBP1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	222	SELENOP	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	223	SERPINA3	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	224	SERPINA6	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	225	SHB	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	226	SHMT1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	227	SLC10A1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	228	SLC16A2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	229	SLC23A1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	230	SLC23A2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	231	SLC2A2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	232	SLC35D1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	233	SLC6A1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	234	SLC6A12	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	235	SLC7A2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	236	SLCO2A1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	237	SLPI	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	238	SMARCA2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	239	SOAT1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	240	SOD1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	241	SOD2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	242	SORL1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	243	SPAM1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	244	SPARCL1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	245	SRD5A1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	246	SREBF1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	247	SULT2A1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	248	TCEA2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	249	TDO2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	250	TGFBR3	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	251	TINAGL1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	252	TJP2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	253	TMBIM6	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	254	TMOD1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	255	TOB1	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	256	TPMT	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	257	TST	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	258	UQCRB	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	259	VSIG2	0	1
+HoshidaS3_noHCCaging	HoshidaS3_full minus frozen HCCaging overlap	260	ZNF160	0	1
+HCCaging_noHoshidaS3	frozen HCCaging minus HoshidaS3_full overlap	1	ABCA6	1	0
+HCCaging_noHoshidaS3	frozen HCCaging minus HoshidaS3_full overlap	2	ACAA1	1	0
+HCCaging_noHoshidaS3	frozen HCCaging minus HoshidaS3_full overlap	3	CYP2A6	1	0
+HCCaging_noHoshidaS3	frozen HCCaging minus HoshidaS3_full overlap	4	CYP2C8	1	0
+HCCaging_noHoshidaS3	frozen HCCaging minus HoshidaS3_full overlap	5	CYP4A11	1	0
+HCCaging_noHoshidaS3	frozen HCCaging minus HoshidaS3_full overlap	6	ESR1	1	0
+HCCaging_noHoshidaS3	frozen HCCaging minus HoshidaS3_full overlap	7	HPR	1	0
+HCCaging_noHoshidaS3	frozen HCCaging minus HoshidaS3_full overlap	8	HSD11B1	1	0
+HCCaging_noHoshidaS3	frozen HCCaging minus HoshidaS3_full overlap	9	SLC27A5	1	0
+HCCaging_noHoshidaS3	frozen HCCaging minus HoshidaS3_full overlap	10	TTR	1	0

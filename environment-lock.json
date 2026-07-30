@@ -1,0 +1,31 @@
+{
+  "archive_candidate": "v1.1.0",
+  "portable_reproduction": {
+    "python": "3.12",
+    "dependencies": "Python standard library only",
+    "random_numbers_used": false,
+    "random_seed": "NOT_APPLICABLE"
+  },
+  "public_accession_to_score_reproduction": {
+    "python": "3.12",
+    "dependencies": {
+      "xlrd": "2.0.2"
+    },
+    "public_files_hash_verified": 15,
+    "datasets": 10,
+    "unique_biological_samples": 92,
+    "model_refitting": false,
+    "random_numbers_used": false,
+    "random_seed": "NOT_APPLICABLE"
+  },
+  "original_v2_fit": {
+    "python": "3.12.10",
+    "numpy": "2.5.1",
+    "scipy": "1.16.3",
+    "optimizer": "scipy.optimize.minimize L-BFGS-B",
+    "random_numbers_used": false,
+    "initial_coefficients": [0.0, 0.0, 0.0, 0.0],
+    "maximum_iterations": 10000,
+    "ftol": 2.220446049250313e-09
+  }
+}

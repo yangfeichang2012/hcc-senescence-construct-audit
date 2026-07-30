@@ -1,0 +1,40 @@
+{
+  "project_id": "PRJ-2026-008",
+  "scope": "GEO-accession-to-processed-expression-to-frozen-score",
+  "datasets": 10,
+  "unique_biological_samples": 92,
+  "downloaded_or_verified_files": 15,
+  "model_refitting": false,
+  "model_tuning": false,
+  "new_inference": false,
+  "checks": {
+    "v1_2": {
+      "expected_file": "source_data/v1_2_sample_scores.tsv",
+      "rows": 60,
+      "score_comparisons": 60,
+      "maximum_absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    },
+    "v1_3": {
+      "expected_file": "source_data/v1_3_sample_scores.tsv",
+      "rows": 100,
+      "score_comparisons": 100,
+      "maximum_absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    },
+    "v2": {
+      "expected_file": "source_data/v2_sample_module_scores.tsv",
+      "rows": 828,
+      "score_comparisons": 816,
+      "maximum_absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    }
+  },
+  "started_utc": "2026-07-30T12:53:45.684953+00:00",
+  "finished_utc": "2026-07-30T12:56:36.991399+00:00",
+  "elapsed_seconds": 171.306446,
+  "status": "PASS"
+}

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' ?>
-<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='1080.00pt' height='720.00pt' viewBox='0 0 1080.00 720.00'>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='540.00pt' height='432.00pt' viewBox='0 0 540.00 432.00'>
 <g class='svglite'>
 <defs>
   <style type='text/css'><![CDATA[
@@ -21,317 +21,316 @@
 </defs>
 <rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
 <defs>
-  <clipPath id='cpMC4wMHwxMDgwLjAwfDAuMDB8NzIwLjAw'>
-    <rect x='0.00' y='0.00' width='1080.00' height='720.00' />
+  <clipPath id='cpMC4wMHw1NDAuMDB8MC4wMHw0MzIuMDA='>
+    <rect x='0.00' y='0.00' width='540.00' height='432.00' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpMC4wMHwxMDgwLjAwfDAuMDB8NzIwLjAw)'>
+<g clip-path='url(#cpMC4wMHw1NDAuMDB8MC4wMHw0MzIuMDA=)'>
 </g>
 <defs>
-  <clipPath id='cpODguMzl8MjExLjkwfDU1LjEyfDY1MS41Nw=='>
-    <rect x='88.39' y='55.12' width='123.51' height='596.45' />
+  <clipPath id='cpODUuNTR8MTAwLjkxfDMwLjQxfDM0OS4zMg=='>
+    <rect x='85.54' y='30.41' width='15.38' height='318.90' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpODguMzl8MjExLjkwfDU1LjEyfDY1MS41Nw==)'>
-<rect x='90.24' y='63.47' width='58.05' height='102.59' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0675B3;' />
-<text x='119.26' y='116.90' text-anchor='middle' style='font-size: 6.02px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='15.05px' lengthAdjust='spacingAndGlyphs'>0.974</text>
-<rect x='151.99' y='63.47' width='58.05' height='102.59' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #137CB7;' />
-<text x='181.02' y='116.90' text-anchor='middle' style='font-size: 6.02px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='15.05px' lengthAdjust='spacingAndGlyphs'>0.912</text>
-<rect x='90.24' y='182.76' width='58.05' height='102.59' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0F7AB6;' />
-<text x='119.26' y='236.19' text-anchor='middle' style='font-size: 6.02px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='15.05px' lengthAdjust='spacingAndGlyphs'>0.935</text>
-<rect x='151.99' y='182.76' width='58.05' height='102.59' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #1E82BB;' />
-<text x='181.02' y='236.19' text-anchor='middle' style='font-size: 6.02px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='15.05px' lengthAdjust='spacingAndGlyphs'>0.864</text>
-<rect x='90.24' y='302.05' width='58.05' height='102.59' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #137CB7;' />
-<text x='119.26' y='355.47' text-anchor='middle' style='font-size: 6.02px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='14.72px' lengthAdjust='spacingAndGlyphs'>0.911</text>
-<rect x='151.99' y='302.05' width='58.05' height='102.59' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0D79B5;' />
-<text x='181.02' y='355.47' text-anchor='middle' style='font-size: 6.02px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='15.05px' lengthAdjust='spacingAndGlyphs'>0.944</text>
-<rect x='90.24' y='421.34' width='58.05' height='102.59' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #117BB7;' />
-<text x='119.26' y='474.76' text-anchor='middle' style='font-size: 6.02px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='15.05px' lengthAdjust='spacingAndGlyphs'>0.920</text>
-<rect x='151.99' y='421.34' width='58.05' height='102.59' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #D55E00;' />
-<text x='181.02' y='474.76' text-anchor='middle' style='font-size: 6.02px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='15.05px' lengthAdjust='spacingAndGlyphs'>0.784</text>
-<rect x='90.24' y='540.63' width='58.05' height='102.59' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #117BB7;' />
-<text x='119.26' y='594.05' text-anchor='middle' style='font-size: 6.02px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='15.05px' lengthAdjust='spacingAndGlyphs'>0.917</text>
-<rect x='151.99' y='540.63' width='58.05' height='102.59' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
-<text x='181.02' y='594.05' text-anchor='middle' style='font-size: 6.02px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='15.05px' lengthAdjust='spacingAndGlyphs'>0.984</text>
+<g clip-path='url(#cpODUuNTR8MTAwLjkxfDMwLjQxfDM0OS4zMg==)'>
+<rect x='85.77' y='34.88' width='7.23' height='54.85' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0675B3;' />
+<text x='89.38' y='64.25' text-anchor='middle' style='font-size: 5.52px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='13.78px' lengthAdjust='spacingAndGlyphs'>0.974</text>
+<rect x='93.46' y='34.88' width='7.23' height='54.85' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #137CB7;' />
+<text x='97.07' y='64.25' text-anchor='middle' style='font-size: 5.52px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='13.78px' lengthAdjust='spacingAndGlyphs'>0.912</text>
+<rect x='85.77' y='98.66' width='7.23' height='54.85' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0F7AB6;' />
+<text x='89.38' y='128.03' text-anchor='middle' style='font-size: 5.52px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='13.78px' lengthAdjust='spacingAndGlyphs'>0.935</text>
+<rect x='93.46' y='98.66' width='7.23' height='54.85' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #1E82BB;' />
+<text x='97.07' y='128.03' text-anchor='middle' style='font-size: 5.52px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='13.78px' lengthAdjust='spacingAndGlyphs'>0.864</text>
+<rect x='85.77' y='162.44' width='7.23' height='54.85' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #137CB7;' />
+<text x='89.38' y='191.81' text-anchor='middle' style='font-size: 5.52px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='13.48px' lengthAdjust='spacingAndGlyphs'>0.911</text>
+<rect x='93.46' y='162.44' width='7.23' height='54.85' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0D79B5;' />
+<text x='97.07' y='191.81' text-anchor='middle' style='font-size: 5.52px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='13.78px' lengthAdjust='spacingAndGlyphs'>0.944</text>
+<rect x='85.77' y='226.22' width='7.23' height='54.85' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #117BB7;' />
+<text x='89.38' y='255.59' text-anchor='middle' style='font-size: 5.52px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='13.78px' lengthAdjust='spacingAndGlyphs'>0.920</text>
+<rect x='93.46' y='226.22' width='7.23' height='54.85' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #D55E00;' />
+<text x='97.07' y='255.59' text-anchor='middle' style='font-size: 5.52px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='13.78px' lengthAdjust='spacingAndGlyphs'>0.784</text>
+<rect x='85.77' y='290.00' width='7.23' height='54.85' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #117BB7;' />
+<text x='89.38' y='319.37' text-anchor='middle' style='font-size: 5.52px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='13.78px' lengthAdjust='spacingAndGlyphs'>0.917</text>
+<rect x='93.46' y='290.00' width='7.23' height='54.85' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
+<text x='97.07' y='319.37' text-anchor='middle' style='font-size: 5.52px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='13.78px' lengthAdjust='spacingAndGlyphs'>0.984</text>
 </g>
-<g clip-path='url(#cpMC4wMHwxMDgwLjAwfDAuMDB8NzIwLjAw)'>
-<text transform='translate(121.13,661.08) rotate(-90)' text-anchor='end' style='font-size: 5.23px; font-family: "Arial";' textLength='38.89px' lengthAdjust='spacingAndGlyphs'>hUSI_rawrho_v1</text>
-<text transform='translate(182.89,661.08) rotate(-90)' text-anchor='end' style='font-size: 5.23px; font-family: "Arial";' textLength='43.55px' lengthAdjust='spacingAndGlyphs'>SenMayo_rank_v1</text>
-<text x='78.88' y='594.08' text-anchor='end' style='font-size: 6.02px; font-family: "Arial";' textLength='29.42px' lengthAdjust='spacingAndGlyphs'>GSE29084</text>
-<text x='78.88' y='474.79' text-anchor='end' style='font-size: 6.02px; font-family: "Arial";' textLength='32.77px' lengthAdjust='spacingAndGlyphs'>GSE260862</text>
-<text x='78.88' y='355.50' text-anchor='end' style='font-size: 6.02px; font-family: "Arial";' textLength='29.42px' lengthAdjust='spacingAndGlyphs'>GSE47739</text>
-<text x='78.88' y='236.21' text-anchor='end' style='font-size: 6.02px; font-family: "Arial";' textLength='32.77px' lengthAdjust='spacingAndGlyphs'>GSE288534</text>
-<text x='78.88' y='116.92' text-anchor='end' style='font-size: 6.02px; font-family: "Arial";' textLength='32.77px' lengthAdjust='spacingAndGlyphs'>GSE261099</text>
-<polygon points='88.39,651.57 211.90,651.57 211.90,55.12 88.39,55.12 ' style='stroke-width: 0.75; stroke: #7F7F7F;' />
+<g clip-path='url(#cpMC4wMHw1NDAuMDB8MC4wMHw0MzIuMDA=)'>
+<text transform='translate(91.09,358.82) rotate(-90)' text-anchor='end' style='font-size: 4.79px; font-family: "Arial";' textLength='35.59px' lengthAdjust='spacingAndGlyphs'>hUSI_rawrho_v1</text>
+<text transform='translate(98.78,358.82) rotate(-90)' text-anchor='end' style='font-size: 4.79px; font-family: "Arial";' textLength='39.84px' lengthAdjust='spacingAndGlyphs'>SenMayo_rank_v1</text>
+<text x='76.03' y='319.40' text-anchor='end' style='font-size: 5.52px; font-family: "Arial";' textLength='26.95px' lengthAdjust='spacingAndGlyphs'>GSE29084</text>
+<text x='76.03' y='255.62' text-anchor='end' style='font-size: 5.52px; font-family: "Arial";' textLength='30.02px' lengthAdjust='spacingAndGlyphs'>GSE260862</text>
+<text x='76.03' y='191.84' text-anchor='end' style='font-size: 5.52px; font-family: "Arial";' textLength='26.95px' lengthAdjust='spacingAndGlyphs'>GSE47739</text>
+<text x='76.03' y='128.06' text-anchor='end' style='font-size: 5.52px; font-family: "Arial";' textLength='30.02px' lengthAdjust='spacingAndGlyphs'>GSE288534</text>
+<text x='76.03' y='64.28' text-anchor='end' style='font-size: 5.52px; font-family: "Arial";' textLength='30.02px' lengthAdjust='spacingAndGlyphs'>GSE261099</text>
+<polygon points='85.54,349.32 100.91,349.32 100.91,30.41 85.54,30.41 ' style='stroke-width: 0.75; stroke: #7F7F7F;' />
 </g>
 <defs>
-  <clipPath id='cpNC43NXwyMjEuNDB8MjYuNjF8NzE1LjI1'>
-    <rect x='4.75' y='26.61' width='216.65' height='688.64' />
+  <clipPath id='cpMS45MHwxMTAuNDJ8MS45MHw0MTIuOTk='>
+    <rect x='1.90' y='1.90' width='108.52' height='411.09' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpNC43NXwyMjEuNDB8MjYuNjF8NzE1LjI1)'>
-<text x='88.39' y='43.70' style='font-size: 7.92px; font-weight: bold; font-family: "Arial";' textLength='25.48px' lengthAdjust='spacingAndGlyphs'>A. v1.2</text>
+<g clip-path='url(#cpMS45MHwxMTAuNDJ8MS45MHw0MTIuOTk=)'>
+<text x='85.54' y='18.75' style='font-size: 7.26px; font-weight: bold; font-family: "Arial";' textLength='23.38px' lengthAdjust='spacingAndGlyphs'>A. v1.2</text>
 </g>
 <defs>
-  <clipPath id='cpMzA1LjA0fDQyOC41NHw1NS4xMnw2NTEuNTc='>
-    <rect x='305.04' y='55.12' width='123.51' height='596.45' />
+  <clipPath id='cpMTk0LjA1fDIwOS40M3wzMC40MXwzNDkuMzI='>
+    <rect x='194.05' y='30.41' width='15.38' height='318.90' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpMzA1LjA0fDQyOC41NHw1NS4xMnw2NTEuNTc=)'>
-<rect x='306.89' y='65.56' width='58.05' height='128.24' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #117BB7;' />
-<text x='335.91' y='131.81' text-anchor='middle' style='font-size: 6.02px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='15.05px' lengthAdjust='spacingAndGlyphs'>0.917</text>
-<rect x='368.64' y='65.56' width='58.05' height='128.24' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #D9D9D9;' />
-<text x='397.67' y='131.84' text-anchor='middle' style='font-size: 6.02px; font-weight: bold;fill: #222222; font-family: "Arial";' textLength='8.69px' lengthAdjust='spacingAndGlyphs'>NA</text>
-<rect x='306.89' y='214.67' width='58.05' height='128.24' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0675B3;' />
-<text x='335.91' y='280.92' text-anchor='middle' style='font-size: 6.02px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='15.05px' lengthAdjust='spacingAndGlyphs'>0.972</text>
-<rect x='368.64' y='214.67' width='58.05' height='128.24' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='397.67' y='280.92' text-anchor='middle' style='font-size: 6.02px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='15.05px' lengthAdjust='spacingAndGlyphs'>1.000</text>
-<rect x='306.89' y='363.79' width='58.05' height='128.24' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0876B4;' />
-<text x='335.91' y='430.03' text-anchor='middle' style='font-size: 6.02px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='15.05px' lengthAdjust='spacingAndGlyphs'>0.960</text>
-<rect x='368.64' y='363.79' width='58.05' height='128.24' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
-<text x='397.67' y='430.03' text-anchor='middle' style='font-size: 6.02px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='15.05px' lengthAdjust='spacingAndGlyphs'>0.976</text>
-<rect x='306.89' y='512.90' width='58.05' height='128.24' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
-<text x='335.91' y='579.14' text-anchor='middle' style='font-size: 6.02px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='15.05px' lengthAdjust='spacingAndGlyphs'>0.977</text>
-<rect x='368.64' y='512.90' width='58.05' height='128.24' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0D79B5;' />
-<text x='397.67' y='579.14' text-anchor='middle' style='font-size: 6.02px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='15.05px' lengthAdjust='spacingAndGlyphs'>0.944</text>
+<g clip-path='url(#cpMTk0LjA1fDIwOS40M3wzMC40MXwzNDkuMzI=)'>
+<rect x='194.28' y='35.99' width='7.23' height='68.56' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #117BB7;' />
+<text x='197.90' y='72.22' text-anchor='middle' style='font-size: 5.52px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='13.78px' lengthAdjust='spacingAndGlyphs'>0.917</text>
+<rect x='201.97' y='35.99' width='7.23' height='68.56' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #D9D9D9;' />
+<text x='205.59' y='72.25' text-anchor='middle' style='font-size: 5.52px; font-weight: bold;fill: #222222; font-family: "Arial";' textLength='7.97px' lengthAdjust='spacingAndGlyphs'>NA</text>
+<rect x='194.28' y='115.72' width='7.23' height='68.56' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0675B3;' />
+<text x='197.90' y='151.95' text-anchor='middle' style='font-size: 5.52px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='13.78px' lengthAdjust='spacingAndGlyphs'>0.972</text>
+<rect x='201.97' y='115.72' width='7.23' height='68.56' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='205.59' y='151.95' text-anchor='middle' style='font-size: 5.52px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='13.78px' lengthAdjust='spacingAndGlyphs'>1.000</text>
+<rect x='194.28' y='195.44' width='7.23' height='68.56' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0876B4;' />
+<text x='197.90' y='231.67' text-anchor='middle' style='font-size: 5.52px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='13.78px' lengthAdjust='spacingAndGlyphs'>0.960</text>
+<rect x='201.97' y='195.44' width='7.23' height='68.56' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
+<text x='205.59' y='231.67' text-anchor='middle' style='font-size: 5.52px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='13.78px' lengthAdjust='spacingAndGlyphs'>0.976</text>
+<rect x='194.28' y='275.17' width='7.23' height='68.56' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
+<text x='197.90' y='311.40' text-anchor='middle' style='font-size: 5.52px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='13.78px' lengthAdjust='spacingAndGlyphs'>0.977</text>
+<rect x='201.97' y='275.17' width='7.23' height='68.56' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0D79B5;' />
+<text x='205.59' y='311.40' text-anchor='middle' style='font-size: 5.52px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='13.78px' lengthAdjust='spacingAndGlyphs'>0.944</text>
 </g>
-<g clip-path='url(#cpMC4wMHwxMDgwLjAwfDAuMDB8NzIwLjAw)'>
-<text transform='translate(337.78,661.08) rotate(-90)' text-anchor='end' style='font-size: 5.23px; font-family: "Arial";' textLength='38.89px' lengthAdjust='spacingAndGlyphs'>hUSI_rawrho_v1</text>
-<text transform='translate(399.54,661.08) rotate(-90)' text-anchor='end' style='font-size: 5.23px; font-family: "Arial";' textLength='43.55px' lengthAdjust='spacingAndGlyphs'>SenMayo_rank_v1</text>
-<text x='295.53' y='579.17' text-anchor='end' style='font-size: 6.02px; font-family: "Arial";' textLength='32.77px' lengthAdjust='spacingAndGlyphs'>GSE162175</text>
-<text x='295.53' y='430.06' text-anchor='end' style='font-size: 6.02px; font-family: "Arial";' textLength='28.52px' lengthAdjust='spacingAndGlyphs'>GSE61110</text>
-<text x='295.53' y='280.95' text-anchor='end' style='font-size: 6.02px; font-family: "Arial";' textLength='29.42px' lengthAdjust='spacingAndGlyphs'>GSE17546</text>
-<text x='295.53' y='131.84' text-anchor='end' style='font-size: 6.02px; font-family: "Arial";' textLength='32.77px' lengthAdjust='spacingAndGlyphs'>GSE153123</text>
-<polygon points='305.04,651.57 428.54,651.57 428.54,55.12 305.04,55.12 ' style='stroke-width: 0.75; stroke: #7F7F7F;' />
+<g clip-path='url(#cpMC4wMHw1NDAuMDB8MC4wMHw0MzIuMDA=)'>
+<text transform='translate(199.61,358.82) rotate(-90)' text-anchor='end' style='font-size: 4.79px; font-family: "Arial";' textLength='35.59px' lengthAdjust='spacingAndGlyphs'>hUSI_rawrho_v1</text>
+<text transform='translate(207.30,358.82) rotate(-90)' text-anchor='end' style='font-size: 4.79px; font-family: "Arial";' textLength='39.84px' lengthAdjust='spacingAndGlyphs'>SenMayo_rank_v1</text>
+<text x='184.55' y='311.43' text-anchor='end' style='font-size: 5.52px; font-family: "Arial";' textLength='30.02px' lengthAdjust='spacingAndGlyphs'>GSE162175</text>
+<text x='184.55' y='231.70' text-anchor='end' style='font-size: 5.52px; font-family: "Arial";' textLength='26.14px' lengthAdjust='spacingAndGlyphs'>GSE61110</text>
+<text x='184.55' y='151.98' text-anchor='end' style='font-size: 5.52px; font-family: "Arial";' textLength='26.95px' lengthAdjust='spacingAndGlyphs'>GSE17546</text>
+<text x='184.55' y='72.25' text-anchor='end' style='font-size: 5.52px; font-family: "Arial";' textLength='30.02px' lengthAdjust='spacingAndGlyphs'>GSE153123</text>
+<polygon points='194.05,349.32 209.43,349.32 209.43,30.41 194.05,30.41 ' style='stroke-width: 0.75; stroke: #7F7F7F;' />
 </g>
 <defs>
-  <clipPath id='cpMjIxLjQwfDQzOC4wNXwyNi42MXw3MTUuMjU='>
-    <rect x='221.40' y='26.61' width='216.65' height='688.64' />
+  <clipPath id='cpMTEwLjQyfDIxOC45M3wxLjkwfDQxMi45OQ=='>
+    <rect x='110.42' y='1.90' width='108.52' height='411.09' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpMjIxLjQwfDQzOC4wNXwyNi42MXw3MTUuMjU=)'>
-<text x='305.04' y='43.70' style='font-size: 7.92px; font-weight: bold; font-family: "Arial";' textLength='25.48px' lengthAdjust='spacingAndGlyphs'>B. v1.3</text>
+<g clip-path='url(#cpMTEwLjQyfDIxOC45M3wxLjkwfDQxMi45OQ==)'>
+<text x='194.05' y='18.75' style='font-size: 7.26px; font-weight: bold; font-family: "Arial";' textLength='23.38px' lengthAdjust='spacingAndGlyphs'>B. v1.3</text>
 </g>
 <defs>
-  <clipPath id='cpNTIxLjY4fDEwNjUuNzR8NTUuMTJ8NjUxLjU3'>
-    <rect x='521.68' y='55.12' width='544.06' height='596.45' />
+  <clipPath id='cpMzAyLjU3fDUyOC42MHwzMC40MXwzNDkuMzI='>
+    <rect x='302.57' y='30.41' width='226.03' height='318.90' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpNTIxLjY4fDEwNjUuNzR8NTUuMTJ8NjUxLjU3)'>
-<rect x='523.50' y='59.30' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0675B3;' />
-<text x='551.91' y='86.51' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.965</text>
-<rect x='583.95' y='59.30' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #137CB7;' />
-<text x='612.36' y='86.51' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.912</text>
-<rect x='644.40' y='59.30' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='672.81' y='86.51' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>1.000</text>
-<rect x='704.85' y='59.30' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='733.26' y='86.51' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.995</text>
-<rect x='765.30' y='59.30' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='793.71' y='86.51' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>1.000</text>
-<rect x='825.75' y='59.30' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0273B2;' />
-<text x='854.16' y='86.51' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.990</text>
-<rect x='886.20' y='59.30' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
-<text x='914.62' y='86.51' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.980</text>
-<rect x='946.66' y='59.30' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0273B2;' />
-<text x='975.07' y='86.51' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.992</text>
-<rect x='1007.11' y='59.30' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
-<text x='1035.52' y='86.51' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.985</text>
-<rect x='523.50' y='118.94' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0F7AB6;' />
-<text x='551.91' y='146.15' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.926</text>
-<rect x='583.95' y='118.94' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #1E82BB;' />
-<text x='612.36' y='146.15' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.864</text>
-<rect x='644.40' y='118.94' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='672.81' y='146.15' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>1.000</text>
-<rect x='704.85' y='118.94' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0675B3;' />
-<text x='733.26' y='146.15' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.970</text>
-<rect x='765.30' y='118.94' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0A78B5;' />
-<text x='793.71' y='146.15' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.950</text>
-<rect x='825.75' y='118.94' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0D79B5;' />
-<text x='854.16' y='146.15' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.940</text>
-<rect x='886.20' y='118.94' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #157EB8;' />
-<text x='914.62' y='146.15' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.895</text>
-<rect x='946.66' y='118.94' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
-<text x='975.07' y='146.15' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.977</text>
-<rect x='1007.11' y='118.94' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0D79B5;' />
-<text x='1035.52' y='146.15' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.935</text>
-<rect x='523.50' y='178.59' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #117BB7;' />
-<text x='551.91' y='205.80' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.917</text>
-<rect x='583.95' y='178.59' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #D55E00;' />
-<text x='612.36' y='205.80' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.768</text>
-<rect x='644.40' y='178.59' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='672.81' y='205.80' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>1.000</text>
-<rect x='704.85' y='178.59' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
-<text x='733.26' y='205.80' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.975</text>
-<rect x='765.30' y='178.59' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0D79B5;' />
-<text x='793.71' y='205.80' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.938</text>
-<rect x='825.75' y='178.59' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0876B4;' />
-<text x='854.16' y='205.80' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.960</text>
-<rect x='886.20' y='178.59' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #177FB9;' />
-<text x='914.62' y='205.80' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.890</text>
-<rect x='946.66' y='178.59' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #117BB7;' />
-<text x='975.07' y='205.80' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.925</text>
-<rect x='1007.11' y='178.59' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #157EB8;' />
-<text x='1035.52' y='205.80' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.900</text>
-<rect x='523.50' y='238.23' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
-<text x='551.91' y='265.44' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.977</text>
-<rect x='583.95' y='238.23' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0D79B5;' />
-<text x='612.36' y='265.44' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.944</text>
-<rect x='644.40' y='238.23' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='672.81' y='265.44' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>1.000</text>
-<rect x='704.85' y='238.23' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='733.26' y='265.44' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.995</text>
-<rect x='765.30' y='238.23' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0273B2;' />
-<text x='793.71' y='265.44' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.988</text>
-<rect x='825.75' y='238.23' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='854.16' y='265.44' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.995</text>
-<rect x='886.20' y='238.23' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='914.62' y='265.44' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.995</text>
-<rect x='946.66' y='238.23' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='975.07' y='265.44' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.996</text>
-<rect x='1007.11' y='238.23' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='1035.52' y='265.44' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>1.000</text>
-<rect x='523.50' y='297.88' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0675B3;' />
-<text x='551.91' y='325.09' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.972</text>
-<rect x='583.95' y='297.88' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='612.36' y='325.09' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>1.000</text>
-<rect x='644.40' y='297.88' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='672.81' y='325.09' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.995</text>
-<rect x='704.85' y='297.88' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='733.26' y='325.09' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>1.000</text>
-<rect x='765.30' y='297.88' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='793.71' y='325.09' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>1.000</text>
-<rect x='825.75' y='297.88' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='854.16' y='325.09' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.995</text>
-<rect x='886.20' y='297.88' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='914.62' y='325.09' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>1.000</text>
-<rect x='946.66' y='297.88' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='975.07' y='325.09' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.996</text>
-<rect x='1007.11' y='297.88' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='1035.52' y='325.09' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>1.000</text>
-<rect x='523.50' y='357.52' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0876B4;' />
-<text x='551.91' y='384.73' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.960</text>
-<rect x='583.95' y='357.52' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
-<text x='612.36' y='384.73' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.976</text>
-<rect x='644.40' y='357.52' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='672.81' y='384.73' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.995</text>
-<rect x='704.85' y='357.52' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='733.26' y='384.73' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>1.000</text>
-<rect x='765.30' y='357.52' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='793.71' y='384.73' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>1.000</text>
-<rect x='825.75' y='357.52' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0273B2;' />
-<text x='854.16' y='384.73' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.990</text>
-<rect x='886.20' y='357.52' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='914.62' y='384.73' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>1.000</text>
-<rect x='946.66' y='357.52' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0273B2;' />
-<text x='975.07' y='384.73' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.992</text>
-<rect x='1007.11' y='357.52' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='1035.52' y='384.73' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.995</text>
-<rect x='523.50' y='417.17' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #117BB7;' />
-<text x='551.91' y='444.38' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.924</text>
-<rect x='583.95' y='417.17' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0A78B5;' />
-<text x='612.36' y='444.38' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.952</text>
-<rect x='644.40' y='417.17' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0273B2;' />
-<text x='672.81' y='444.38' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.990</text>
-<rect x='704.85' y='417.17' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
-<text x='733.26' y='444.38' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.975</text>
-<rect x='765.30' y='417.17' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
-<text x='793.71' y='444.38' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.981</text>
-<rect x='825.75' y='417.17' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
-<text x='854.16' y='444.38' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.985</text>
-<rect x='886.20' y='417.17' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0273B2;' />
-<text x='914.62' y='444.38' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.990</text>
-<rect x='946.66' y='417.17' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0A78B5;' />
-<text x='975.07' y='444.38' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.955</text>
-<rect x='1007.11' y='417.17' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
-<text x='1035.52' y='444.38' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.985</text>
-<rect x='523.50' y='476.81' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #137CB7;' />
-<text x='551.91' y='504.02' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='10.80px' lengthAdjust='spacingAndGlyphs'>0.911</text>
-<rect x='583.95' y='476.81' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #D55E00;' />
-<text x='612.36' y='504.02' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.784</text>
-<rect x='644.40' y='476.81' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='672.81' y='504.02' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>1.000</text>
-<rect x='704.85' y='476.81' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0675B3;' />
-<text x='733.26' y='504.02' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.970</text>
-<rect x='765.30' y='476.81' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0D79B5;' />
-<text x='793.71' y='504.02' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.944</text>
-<rect x='825.75' y='476.81' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0F7AB6;' />
-<text x='854.16' y='504.02' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.930</text>
-<rect x='886.20' y='476.81' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #1E82BB;' />
-<text x='914.62' y='504.02' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.855</text>
-<rect x='946.66' y='476.81' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0675B3;' />
-<text x='975.07' y='504.02' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.966</text>
-<rect x='1007.11' y='476.81' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0A78B5;' />
-<text x='1035.52' y='504.02' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.950</text>
-<rect x='523.50' y='536.46' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0F7AB6;' />
-<text x='551.91' y='563.67' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.931</text>
-<rect x='583.95' y='536.46' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
-<text x='612.36' y='563.67' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.984</text>
-<rect x='644.40' y='536.46' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
-<text x='672.81' y='563.67' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.975</text>
-<rect x='704.85' y='536.46' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
-<text x='733.26' y='563.67' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.975</text>
-<rect x='765.30' y='536.46' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='793.71' y='563.67' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>1.000</text>
-<rect x='825.75' y='536.46' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0273B2;' />
-<text x='854.16' y='563.67' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.990</text>
-<rect x='886.20' y='536.46' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0273B2;' />
-<text x='914.62' y='563.67' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.990</text>
-<rect x='946.66' y='536.46' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0A78B5;' />
-<text x='975.07' y='563.67' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.955</text>
-<rect x='1007.11' y='536.46' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
-<text x='1035.52' y='563.67' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.980</text>
-<rect x='523.50' y='596.10' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #1A80B9;' />
-<text x='551.91' y='623.31' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.885</text>
-<rect x='583.95' y='596.10' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #2B8ABF;' />
-<text x='612.36' y='623.31' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.800</text>
-<rect x='644.40' y='596.10' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
-<text x='672.81' y='623.31' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.995</text>
-<rect x='704.85' y='596.10' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0876B4;' />
-<text x='733.26' y='623.31' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.960</text>
-<rect x='765.30' y='596.10' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0A78B5;' />
-<text x='793.71' y='623.31' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.950</text>
-<rect x='825.75' y='596.10' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0F7AB6;' />
-<text x='854.16' y='623.31' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.930</text>
-<rect x='886.20' y='596.10' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #1E82BB;' />
-<text x='914.62' y='623.31' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.855</text>
-<rect x='946.66' y='596.10' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #1E82BB;' />
-<text x='975.07' y='623.31' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.857</text>
-<rect x='1007.11' y='596.10' width='56.82' height='51.29' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #1E82BB;' />
-<text x='1035.52' y='623.31' text-anchor='middle' style='font-size: 4.44px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.05px' lengthAdjust='spacingAndGlyphs'>0.865</text>
+<g clip-path='url(#cpMzAyLjU3fDUyOC42MHwzMC40MXwzNDkuMzI=)'>
+<rect x='303.32' y='32.65' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0675B3;' />
+<text x='315.13' y='48.04' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.965</text>
+<rect x='328.44' y='32.65' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #137CB7;' />
+<text x='340.24' y='48.04' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.912</text>
+<rect x='353.55' y='32.65' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='365.35' y='48.04' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>1.000</text>
+<rect x='378.66' y='32.65' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='390.47' y='48.04' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.995</text>
+<rect x='403.78' y='32.65' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='415.58' y='48.04' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>1.000</text>
+<rect x='428.89' y='32.65' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0273B2;' />
+<text x='440.70' y='48.04' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.990</text>
+<rect x='454.01' y='32.65' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
+<text x='465.81' y='48.04' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.980</text>
+<rect x='479.12' y='32.65' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0273B2;' />
+<text x='490.92' y='48.04' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.992</text>
+<rect x='504.23' y='32.65' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
+<text x='516.04' y='48.04' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.985</text>
+<rect x='303.32' y='64.54' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0F7AB6;' />
+<text x='315.13' y='79.93' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.926</text>
+<rect x='328.44' y='64.54' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #1E82BB;' />
+<text x='340.24' y='79.93' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.864</text>
+<rect x='353.55' y='64.54' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='365.35' y='79.93' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>1.000</text>
+<rect x='378.66' y='64.54' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0675B3;' />
+<text x='390.47' y='79.93' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.970</text>
+<rect x='403.78' y='64.54' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0A78B5;' />
+<text x='415.58' y='79.93' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.950</text>
+<rect x='428.89' y='64.54' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0D79B5;' />
+<text x='440.70' y='79.93' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.940</text>
+<rect x='454.01' y='64.54' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #157EB8;' />
+<text x='465.81' y='79.93' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.895</text>
+<rect x='479.12' y='64.54' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
+<text x='490.92' y='79.93' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.977</text>
+<rect x='504.23' y='64.54' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0D79B5;' />
+<text x='516.04' y='79.93' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.935</text>
+<rect x='303.32' y='96.43' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #117BB7;' />
+<text x='315.13' y='111.82' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.917</text>
+<rect x='328.44' y='96.43' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #D55E00;' />
+<text x='340.24' y='111.82' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.768</text>
+<rect x='353.55' y='96.43' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='365.35' y='111.82' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>1.000</text>
+<rect x='378.66' y='96.43' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
+<text x='390.47' y='111.82' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.975</text>
+<rect x='403.78' y='96.43' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0D79B5;' />
+<text x='415.58' y='111.82' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.938</text>
+<rect x='428.89' y='96.43' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0876B4;' />
+<text x='440.70' y='111.82' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.960</text>
+<rect x='454.01' y='96.43' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #177FB9;' />
+<text x='465.81' y='111.82' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.890</text>
+<rect x='479.12' y='96.43' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #117BB7;' />
+<text x='490.92' y='111.82' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.925</text>
+<rect x='504.23' y='96.43' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #157EB8;' />
+<text x='516.04' y='111.82' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.900</text>
+<rect x='303.32' y='128.32' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
+<text x='315.13' y='143.71' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.977</text>
+<rect x='328.44' y='128.32' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0D79B5;' />
+<text x='340.24' y='143.71' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.944</text>
+<rect x='353.55' y='128.32' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='365.35' y='143.71' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>1.000</text>
+<rect x='378.66' y='128.32' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='390.47' y='143.71' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.995</text>
+<rect x='403.78' y='128.32' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0273B2;' />
+<text x='415.58' y='143.71' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.988</text>
+<rect x='428.89' y='128.32' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='440.70' y='143.71' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.995</text>
+<rect x='454.01' y='128.32' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='465.81' y='143.71' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.995</text>
+<rect x='479.12' y='128.32' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='490.92' y='143.71' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.996</text>
+<rect x='504.23' y='128.32' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='516.04' y='143.71' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>1.000</text>
+<rect x='303.32' y='160.21' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0675B3;' />
+<text x='315.13' y='175.60' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.972</text>
+<rect x='328.44' y='160.21' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='340.24' y='175.60' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>1.000</text>
+<rect x='353.55' y='160.21' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='365.35' y='175.60' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.995</text>
+<rect x='378.66' y='160.21' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='390.47' y='175.60' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>1.000</text>
+<rect x='403.78' y='160.21' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='415.58' y='175.60' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>1.000</text>
+<rect x='428.89' y='160.21' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='440.70' y='175.60' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.995</text>
+<rect x='454.01' y='160.21' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='465.81' y='175.60' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>1.000</text>
+<rect x='479.12' y='160.21' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='490.92' y='175.60' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.996</text>
+<rect x='504.23' y='160.21' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='516.04' y='175.60' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>1.000</text>
+<rect x='303.32' y='192.10' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0876B4;' />
+<text x='315.13' y='207.49' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.960</text>
+<rect x='328.44' y='192.10' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
+<text x='340.24' y='207.49' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.976</text>
+<rect x='353.55' y='192.10' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='365.35' y='207.49' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.995</text>
+<rect x='378.66' y='192.10' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='390.47' y='207.49' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>1.000</text>
+<rect x='403.78' y='192.10' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='415.58' y='207.49' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>1.000</text>
+<rect x='428.89' y='192.10' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0273B2;' />
+<text x='440.70' y='207.49' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.990</text>
+<rect x='454.01' y='192.10' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='465.81' y='207.49' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>1.000</text>
+<rect x='479.12' y='192.10' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0273B2;' />
+<text x='490.92' y='207.49' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.992</text>
+<rect x='504.23' y='192.10' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='516.04' y='207.49' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.995</text>
+<rect x='303.32' y='223.99' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #117BB7;' />
+<text x='315.13' y='239.38' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.924</text>
+<rect x='328.44' y='223.99' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0A78B5;' />
+<text x='340.24' y='239.38' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.952</text>
+<rect x='353.55' y='223.99' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0273B2;' />
+<text x='365.35' y='239.38' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.990</text>
+<rect x='378.66' y='223.99' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
+<text x='390.47' y='239.38' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.975</text>
+<rect x='403.78' y='223.99' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
+<text x='415.58' y='239.38' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.981</text>
+<rect x='428.89' y='223.99' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
+<text x='440.70' y='239.38' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.985</text>
+<rect x='454.01' y='223.99' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0273B2;' />
+<text x='465.81' y='239.38' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.990</text>
+<rect x='479.12' y='223.99' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0A78B5;' />
+<text x='490.92' y='239.38' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.955</text>
+<rect x='504.23' y='223.99' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
+<text x='516.04' y='239.38' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.985</text>
+<rect x='303.32' y='255.88' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #137CB7;' />
+<text x='315.13' y='271.27' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.69px' lengthAdjust='spacingAndGlyphs'>0.911</text>
+<rect x='328.44' y='255.88' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #D55E00;' />
+<text x='340.24' y='271.27' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.784</text>
+<rect x='353.55' y='255.88' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='365.35' y='271.27' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>1.000</text>
+<rect x='378.66' y='255.88' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0675B3;' />
+<text x='390.47' y='271.27' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.970</text>
+<rect x='403.78' y='255.88' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0D79B5;' />
+<text x='415.58' y='271.27' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.944</text>
+<rect x='428.89' y='255.88' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0F7AB6;' />
+<text x='440.70' y='271.27' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.930</text>
+<rect x='454.01' y='255.88' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #1E82BB;' />
+<text x='465.81' y='271.27' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.855</text>
+<rect x='479.12' y='255.88' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0675B3;' />
+<text x='490.92' y='271.27' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.966</text>
+<rect x='504.23' y='255.88' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0A78B5;' />
+<text x='516.04' y='271.27' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.950</text>
+<rect x='303.32' y='287.77' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0F7AB6;' />
+<text x='315.13' y='303.16' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.931</text>
+<rect x='328.44' y='287.77' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
+<text x='340.24' y='303.16' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.984</text>
+<rect x='353.55' y='287.77' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
+<text x='365.35' y='303.16' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.975</text>
+<rect x='378.66' y='287.77' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
+<text x='390.47' y='303.16' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.975</text>
+<rect x='403.78' y='287.77' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='415.58' y='303.16' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>1.000</text>
+<rect x='428.89' y='287.77' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0273B2;' />
+<text x='440.70' y='303.16' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.990</text>
+<rect x='454.01' y='287.77' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0273B2;' />
+<text x='465.81' y='303.16' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.990</text>
+<rect x='479.12' y='287.77' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0A78B5;' />
+<text x='490.92' y='303.16' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.955</text>
+<rect x='504.23' y='287.77' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0474B3;' />
+<text x='516.04' y='303.16' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.980</text>
+<rect x='303.32' y='319.66' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #1A80B9;' />
+<text x='315.13' y='335.05' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.885</text>
+<rect x='328.44' y='319.66' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #2B8ABF;' />
+<text x='340.24' y='335.05' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.800</text>
+<rect x='353.55' y='319.66' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0072B2;' />
+<text x='365.35' y='335.05' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.995</text>
+<rect x='378.66' y='319.66' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0876B4;' />
+<text x='390.47' y='335.05' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.960</text>
+<rect x='403.78' y='319.66' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0A78B5;' />
+<text x='415.58' y='335.05' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.950</text>
+<rect x='428.89' y='319.66' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #0F7AB6;' />
+<text x='440.70' y='335.05' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.930</text>
+<rect x='454.01' y='319.66' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #1E82BB;' />
+<text x='465.81' y='335.05' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.855</text>
+<rect x='479.12' y='319.66' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #1E82BB;' />
+<text x='490.92' y='335.05' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.857</text>
+<rect x='504.23' y='319.66' width='23.61' height='27.43' style='stroke-width: 0.90; stroke: #FFFFFF; fill: #1E82BB;' />
+<text x='516.04' y='335.05' text-anchor='middle' style='font-size: 4.79px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='11.95px' lengthAdjust='spacingAndGlyphs'>0.865</text>
 </g>
-<g clip-path='url(#cpMC4wMHwxMDgwLjAwfDAuMDB8NzIwLjAw)'>
-<text transform='translate(553.78,661.08) rotate(-90)' text-anchor='end' style='font-size: 5.23px; font-family: "Arial";' textLength='30.45px' lengthAdjust='spacingAndGlyphs'>HUSI_CORE</text>
-<text transform='translate(614.23,661.08) rotate(-90)' text-anchor='end' style='font-size: 5.23px; font-family: "Arial";' textLength='42.56px' lengthAdjust='spacingAndGlyphs'>SENMAYO_SASP</text>
-<text transform='translate(674.68,661.08) rotate(-90)' text-anchor='end' style='font-size: 5.23px; font-family: "Arial";' textLength='24.09px' lengthAdjust='spacingAndGlyphs'>E2F_EXIT</text>
-<text transform='translate(735.13,661.08) rotate(-90)' text-anchor='end' style='font-size: 5.23px; font-family: "Arial";' textLength='34.83px' lengthAdjust='spacingAndGlyphs'>P53_DAMAGE</text>
-<text transform='translate(795.58,661.08) rotate(-90)' text-anchor='end' style='font-size: 5.23px; font-family: "Arial";' textLength='30.09px' lengthAdjust='spacingAndGlyphs'>APOPTOSIS</text>
-<text transform='translate(856.03,661.08) rotate(-90)' text-anchor='end' style='font-size: 5.23px; font-family: "Arial";' textLength='23.22px' lengthAdjust='spacingAndGlyphs'>HYPOXIA</text>
-<text transform='translate(916.48,661.08) rotate(-90)' text-anchor='end' style='font-size: 5.23px; font-family: "Arial";' textLength='11.02px' lengthAdjust='spacingAndGlyphs'>EMT</text>
-<text transform='translate(976.94,661.08) rotate(-90)' text-anchor='end' style='font-size: 5.23px; font-family: "Arial";' textLength='33.08px' lengthAdjust='spacingAndGlyphs'>HOSHIDA_S3</text>
-<text transform='translate(1037.39,661.08) rotate(-90)' text-anchor='end' style='font-size: 5.23px; font-family: "Arial";' textLength='32.20px' lengthAdjust='spacingAndGlyphs'>XENOBIOTIC</text>
-<text x='512.18' y='623.91' text-anchor='end' style='font-size: 6.02px; font-family: "Arial";' textLength='32.77px' lengthAdjust='spacingAndGlyphs'>GSE279929</text>
-<text x='512.18' y='564.26' text-anchor='end' style='font-size: 6.02px; font-family: "Arial";' textLength='29.42px' lengthAdjust='spacingAndGlyphs'>GSE29084</text>
-<text x='512.18' y='504.62' text-anchor='end' style='font-size: 6.02px; font-family: "Arial";' textLength='32.77px' lengthAdjust='spacingAndGlyphs'>GSE260862</text>
-<text x='512.18' y='444.97' text-anchor='end' style='font-size: 6.02px; font-family: "Arial";' textLength='29.42px' lengthAdjust='spacingAndGlyphs'>GSE47739</text>
-<text x='512.18' y='385.33' text-anchor='end' style='font-size: 6.02px; font-family: "Arial";' textLength='28.52px' lengthAdjust='spacingAndGlyphs'>GSE61110</text>
-<text x='512.18' y='325.68' text-anchor='end' style='font-size: 6.02px; font-family: "Arial";' textLength='29.42px' lengthAdjust='spacingAndGlyphs'>GSE17546</text>
-<text x='512.18' y='266.04' text-anchor='end' style='font-size: 6.02px; font-family: "Arial";' textLength='32.77px' lengthAdjust='spacingAndGlyphs'>GSE162175</text>
-<text x='512.18' y='206.39' text-anchor='end' style='font-size: 6.02px; font-family: "Arial";' textLength='32.77px' lengthAdjust='spacingAndGlyphs'>GSE153123</text>
-<text x='512.18' y='146.75' text-anchor='end' style='font-size: 6.02px; font-family: "Arial";' textLength='32.77px' lengthAdjust='spacingAndGlyphs'>GSE288534</text>
-<text x='512.18' y='87.10' text-anchor='end' style='font-size: 6.02px; font-family: "Arial";' textLength='32.77px' lengthAdjust='spacingAndGlyphs'>GSE261099</text>
-<polygon points='521.68,651.57 1065.74,651.57 1065.74,55.12 521.68,55.12 ' style='stroke-width: 0.75; stroke: #7F7F7F;' />
+<g clip-path='url(#cpMC4wMHw1NDAuMDB8MC4wMHw0MzIuMDA=)'>
+<text transform='translate(316.84,358.82) rotate(-90)' text-anchor='end' style='font-size: 4.79px; font-family: "Arial";' textLength='27.89px' lengthAdjust='spacingAndGlyphs'>HUSI_CORE</text>
+<text transform='translate(341.95,358.82) rotate(-90)' text-anchor='end' style='font-size: 4.79px; font-family: "Arial";' textLength='38.95px' lengthAdjust='spacingAndGlyphs'>SENMAYO_SASP</text>
+<text transform='translate(367.07,358.82) rotate(-90)' text-anchor='end' style='font-size: 4.79px; font-family: "Arial";' textLength='22.05px' lengthAdjust='spacingAndGlyphs'>E2F_EXIT</text>
+<text transform='translate(392.18,358.82) rotate(-90)' text-anchor='end' style='font-size: 4.79px; font-family: "Arial";' textLength='31.88px' lengthAdjust='spacingAndGlyphs'>P53_DAMAGE</text>
+<text transform='translate(417.30,358.82) rotate(-90)' text-anchor='end' style='font-size: 4.79px; font-family: "Arial";' textLength='27.53px' lengthAdjust='spacingAndGlyphs'>APOPTOSIS</text>
+<text transform='translate(442.41,358.82) rotate(-90)' text-anchor='end' style='font-size: 4.79px; font-family: "Arial";' textLength='21.25px' lengthAdjust='spacingAndGlyphs'>HYPOXIA</text>
+<text transform='translate(467.52,358.82) rotate(-90)' text-anchor='end' style='font-size: 4.79px; font-family: "Arial";' textLength='10.09px' lengthAdjust='spacingAndGlyphs'>EMT</text>
+<text transform='translate(492.64,358.82) rotate(-90)' text-anchor='end' style='font-size: 4.79px; font-family: "Arial";' textLength='30.28px' lengthAdjust='spacingAndGlyphs'>HOSHIDA_S3</text>
+<text transform='translate(517.75,358.82) rotate(-90)' text-anchor='end' style='font-size: 4.79px; font-family: "Arial";' textLength='29.48px' lengthAdjust='spacingAndGlyphs'>XENOBIOTIC</text>
+<text x='293.06' y='335.35' text-anchor='end' style='font-size: 5.52px; font-family: "Arial";' textLength='30.02px' lengthAdjust='spacingAndGlyphs'>GSE279929</text>
+<text x='293.06' y='303.46' text-anchor='end' style='font-size: 5.52px; font-family: "Arial";' textLength='26.95px' lengthAdjust='spacingAndGlyphs'>GSE29084</text>
+<text x='293.06' y='271.57' text-anchor='end' style='font-size: 5.52px; font-family: "Arial";' textLength='30.02px' lengthAdjust='spacingAndGlyphs'>GSE260862</text>
+<text x='293.06' y='239.68' text-anchor='end' style='font-size: 5.52px; font-family: "Arial";' textLength='26.95px' lengthAdjust='spacingAndGlyphs'>GSE47739</text>
+<text x='293.06' y='207.79' text-anchor='end' style='font-size: 5.52px; font-family: "Arial";' textLength='26.14px' lengthAdjust='spacingAndGlyphs'>GSE61110</text>
+<text x='293.06' y='175.90' text-anchor='end' style='font-size: 5.52px; font-family: "Arial";' textLength='26.95px' lengthAdjust='spacingAndGlyphs'>GSE17546</text>
+<text x='293.06' y='144.01' text-anchor='end' style='font-size: 5.52px; font-family: "Arial";' textLength='30.02px' lengthAdjust='spacingAndGlyphs'>GSE162175</text>
+<text x='293.06' y='112.11' text-anchor='end' style='font-size: 5.52px; font-family: "Arial";' textLength='30.02px' lengthAdjust='spacingAndGlyphs'>GSE153123</text>
+<text x='293.06' y='80.22' text-anchor='end' style='font-size: 5.52px; font-family: "Arial";' textLength='30.02px' lengthAdjust='spacingAndGlyphs'>GSE288534</text>
+<text x='293.06' y='48.33' text-anchor='end' style='font-size: 5.52px; font-family: "Arial";' textLength='30.02px' lengthAdjust='spacingAndGlyphs'>GSE261099</text>
+<polygon points='302.57,349.32 528.60,349.32 528.60,30.41 302.57,30.41 ' style='stroke-width: 0.75; stroke: #7F7F7F;' />
 </g>
 <defs>
-  <clipPath id='cpNDM4LjA1fDEwNzUuMjV8MjYuNjF8NzE1LjI1'>
-    <rect x='438.05' y='26.61' width='637.20' height='688.64' />
+  <clipPath id='cpMjE4LjkzfDUzOC4xMHwxLjkwfDQxMi45OQ=='>
+    <rect x='218.93' y='1.90' width='319.17' height='411.09' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpNDM4LjA1fDEwNzUuMjV8MjYuNjF8NzE1LjI1)'>
-<text x='521.68' y='43.70' style='font-size: 7.92px; font-weight: bold; font-family: "Arial";' textLength='32.08px' lengthAdjust='spacingAndGlyphs'>C. v2.0.3</text>
+<g clip-path='url(#cpMjE4LjkzfDUzOC4xMHwxLjkwfDQxMi45OQ==)'>
+<text x='302.57' y='18.75' style='font-size: 7.26px; font-weight: bold; font-family: "Arial";' textLength='29.42px' lengthAdjust='spacingAndGlyphs'>C. v2.0.3</text>
 </g>
-<g clip-path='url(#cpMC4wMHwxMDgwLjAwfDAuMDB8NzIwLjAw)'>
-<text x='540.00' y='17.11' text-anchor='middle' style='font-size: 14.16px; font-weight: bold; font-family: "Arial";' textLength='324.19px' lengthAdjust='spacingAndGlyphs'>Coverage and estimability across frozen phases</text>
-<text x='540.00' y='722.85' text-anchor='middle' style='font-size: 9.84px; font-family: "Arial";' textLength='357.27px' lengthAdjust='spacingAndGlyphs'>Blue = coverage pass; orange = failed coverage; gray = explicit NA / not estimable</text>
+<g clip-path='url(#cpMC4wMHw1NDAuMDB8MC4wMHw0MzIuMDA=)'>
+<text x='270.00' y='420.60' text-anchor='middle' style='font-size: 9.02px; font-family: "Arial";' textLength='327.52px' lengthAdjust='spacingAndGlyphs'>Blue = coverage pass; orange = failed coverage; gray = explicit NA / not estimable</text>
 </g>
 </g>
 </svg>

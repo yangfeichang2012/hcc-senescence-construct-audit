@@ -1,0 +1,7 @@
+dataset	gsm	archive_member	sample_title	organism	cell_line	treatment	replicate_interpretation	analysis_unit	training_allowed	direction_viewed	mapping_gate
+GSE279929	GSM8583534	GSM8583534_Ctrl_1.gene.fpkm.txt.gz	Huh7 cells control	Homo sapiens	Huh7	control	one_library_per_cell_line_state_not_three_replicates	paired_cell_line_context	NO	NO	PASS
+GSE279929	GSM8583535	GSM8583535_Ctrl_2.gene.fpkm.txt.gz	97H cells control	Homo sapiens	97H	control	one_library_per_cell_line_state_not_three_replicates	paired_cell_line_context	NO	NO	PASS
+GSE279929	GSM8583536	GSM8583536_Ctrl_3.gene.fpkm.txt.gz	HepG2 cells control	Homo sapiens	HepG2	control	one_library_per_cell_line_state_not_three_replicates	paired_cell_line_context	NO	NO	PASS
+GSE279929	GSM8583537	GSM8583537_Hyp_1.gene.fpkm.txt.gz	Huh7 cells hypoxia	Homo sapiens	Huh7	hypoxia	one_library_per_cell_line_state_not_three_replicates	paired_cell_line_context	NO	NO	PASS
+GSE279929	GSM8583538	GSM8583538_Hyp_2.gene.fpkm.txt.gz	97H cells hypoxia	Homo sapiens	97H	hypoxia	one_library_per_cell_line_state_not_three_replicates	paired_cell_line_context	NO	NO	PASS
+GSE279929	GSM8583539	GSM8583539_Hyp_3.gene.fpkm.txt.gz	HepG2 cells hypoxia	Homo sapiens	HepG2	hypoxia	one_library_per_cell_line_state_not_three_replicates	paired_cell_line_context	NO	NO	PASS

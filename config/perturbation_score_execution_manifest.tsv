@@ -1,0 +1,6 @@
+dataset	model_scope	execution_tier	construct_role	frozen_transform	sample_count	include_primary_senescence_rule	include_damage_sensitivity	include_differentiation_sensitivity	dual_model_convergence_eligible	limitation
+GSE261099	BOTH	PRIMARY	primary_senescence_tgfb	log1p_fpkm	9	YES	NO	NO	YES	TGF-beta-induced state and escape arm share one experiment; escape is secondary only
+GSE288534	BOTH	PRIMARY	primary_senescence_palbociclib	log1p_cpm	6	YES	NO	NO	YES	palbociclib arrest is a primary perturbation anchor but transcriptional scores do not establish irreversible senescence
+GSE47739	BOTH	SENSITIVITY	oxidative_damage_senescence_sensitivity	author_normalized_as_is	8	NO	YES	NO	NO	oxidative damage is a damage-sensitivity control and cannot establish senescence specificity
+GSE260862	HUSI_ONLY	AUXILIARY	hnf4a_restore_mixed_differentiation_senescence	log1p_fpkm	6	NO	NO	YES	NO	SenMayo coverage 98/125 is below the frozen 100-gene gate; mixed construct and no SenMayo estimate
+GSE29084	BOTH	LOW_N_SENSITIVITY	hnf4a_knockdown_differentiation_sensitivity_n2	author_normalized_as_is	4	NO	NO	YES	NO	two biological replicates per group; sensitivity evidence only

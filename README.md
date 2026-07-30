@@ -1,90 +1,156 @@
 # HCC senescence construct audit
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21683046.svg)](https://doi.org/10.5281/zenodo.21683046)
+Corrected reproducibility release for:
 
-Code, frozen protocols, aggregate evidence, and figure assets for:
+> **Directional responsiveness and specificity limits of transcriptomic senescence models in hepatocellular carcinoma**
 
-> **Construct validity of transcriptomic senescence models in hepatocellular carcinoma: a multi-model perturbation and adversarial audit**
+This archive accompanies PRJ-2026-008. It evaluates transcriptomic senescence
+models across 10 public Gene Expression Omnibus (GEO) data sets and 92 unique
+biological samples. The evidence supports descriptive directional concordance
+in senescence-labeled perturbations, partial tiered discrimination, and limited
+internal directional transport. It does **not** establish HCC senescence
+specificity, irreversibility, external validation, prognostic or predictive
+utility, or clinical applicability.
 
-This repository accompanies PRJ-2026-008. It evaluates transcriptomic senescence constructs across 10 public Gene Expression Omnibus (GEO) data sets and 92 unique biological samples. The study separates:
+## One-command reproduction
 
-1. native-model responsiveness;
-2. tiered construct discrimination;
-3. internal model transport; and
-4. locked adversarial stopping.
-
-## Scientific endpoint
-
-The native models responded in the expected direction in the prespecified HCC anchors, and the developmental model retained positive directions in all required internal HCC and IMR90 leave-out comparisons. Specificity was not established. Locked hypoxia, oxidative damage, apoptosis, and hepatic-lineage challenges exposed substantial construct overlap. The developmental model must not be represented as a specific, externally validated, irreversible, prognostic, predictive, or clinically applicable HCC senescence score.
-
-## Repository contents
-
-- `code/`: the original versioned Python and R analysis scripts.
-- `protocols/`: frozen phase and evidence-integration protocols, including transparent implementation amendments.
-- `config/`: model, contrast, split, module, claim, and figure contracts.
-- `results/v1_2/`: aggregate native-model responsiveness results.
-- `results/v1_3/`: aggregate tiered-specificity results.
-- `results/v2/`: aggregate internal-transport and adversarial results.
-- `results/integrated/`: the aggregate numeric and claim ledgers, validation records, and audit manifests.
-- `figure_data/`: aggregate data used for the six contracted figures.
-- `figures/`: SVG, 300-dpi PNG, and PDF versions of the four main and two supplementary figures.
-- `FILE_MANIFEST.tsv`: byte counts and SHA-256 hashes for all archived files.
-
-## Public data
-
-The analyses used GEO accessions:
-
-`GSE261099`, `GSE288534`, `GSE153123`, `GSE162175`, `GSE17546`, `GSE61110`, `GSE47739`, `GSE260862`, `GSE29084`, and `GSE279929`.
-
-Expression matrices, source-model weights, raw sequencing files, and sample-level derived scores are not redistributed in this repository. Users must obtain the public processed matrices and externally authored model resources from their original repositories under the applicable terms. The archive contains aggregate evidence only.
-
-## Software environment
-
-The frozen v2 execution used:
-
-- Python 3.12.10
-- NumPy 2.5.1
-- SciPy 1.16.3
-- `scipy.optimize.minimize` with L-BFGS-B
-
-Figure rendering additionally used R with the `svglite` and `ragg` packages and a Cairo-capable PDF device.
-
-Install the recorded Python dependencies with:
+For the complete public-accession-to-score reconstruction, install the single
+upstream parser dependency and run:
 
 ```bash
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-upstream.txt
+python run_reproduction.py --from-geo
+```
+
+The full command downloads or verifies 15 fixed public files for all 10 GEO
+accessions, checks their byte counts and SHA-256 values, rebuilds the frozen
+expression representations and scores, and reproduces:
+
+- all 60 phase-v1.2 native-score rows;
+- all 100 phase-v1.3 native-score rows;
+- all 828 phase-v2 sample-module rows, including 12 frozen non-estimable rows;
+- all 11 phase-v1.2 native-score effects, exact permutation tests, Hedges'
+  *g*, and Holm adjustments;
+- all 25 phase-v1.3 effects, including the 13-test exact-permutation/Holm
+  family;
+- all sample probabilities from the deposited fold coefficients and
+  preprocessing parameters;
+- the 19 internal-transport contrasts, 11 adversarial contrasts, five
+  IMR90-versus-quiescence contrasts, and the locked v2 decision.
+
+Outputs are written to `reproduced/`. A successful clean-directory execution
+produces `reproduction_summary.json`, `OUTPUT_HASHES.tsv`, and
+`clean_run_log.json`.
+
+`OUTPUT_HASHES.tsv` is the fixed bitwise registry for the six substantive
+numeric outputs only: the v1.2 and v1.3 effect tables, the three v2 contrast
+tables, and the final-sample probability table. `reproduction_summary.json`
+and `clean_run_log.json` are deliberately excluded from that fixed registry
+because they record run timestamps and elapsed time. Their scientific checks
+must agree across runs, but their complete-file SHA-256 values are run-specific.
+
+The faster derived-data-only verification remains available and uses only the
+Python standard library:
+
+```bash
+python run_reproduction.py
 ```
 
 ## Reproducibility boundary
 
-The scripts are the original project-relative executors and preserve the fail-closed protocol checks used in the study. A complete from-source rerun requires reconstructing the documented project directory structure, downloading the public matrices, and acquiring external hUSI/SenMayo resources from their original sources. Those inputs are intentionally not bundled.
+This corrected release supports an independently executable
+**GEO-accession-to-expression-to-score-to-reported-statistics-and-decisions**
+reconstruction from author-deposited processed GEO files. It does not download
+FASTQ, BAM, or SRA data, and it does not refit or retune the stopped
+developmental model.
 
-The released aggregate evidence can be audited directly from `results/`. Figures can be regenerated by placing the six files from `figure_data/` in a staging directory named `plot_data/`, creating an empty sibling `figures/` directory, and running:
+The distinction is deliberate:
 
-```bash
-Rscript code/16_render_integrated_evidence_figures_v1.R <staging_dir>
-```
+1. `results/` is the aggregate audit trail from the frozen project execution;
+2. `source_data/` contains the sample-level values and fitted parameters
+   underlying the reported statistics, thresholds, and decisions;
+3. `run_accession_to_score.py` reconstructs frozen scores from the fixed public
+   GEO inputs and compares every estimable score with the deposited values;
+4. `run_reproduction.py --from-geo` chains that upstream verification to the
+   independent reconstruction of the published statistics and decision logic.
 
-No post-result retuning, threshold selection, feature selection, or result-driven data-set replacement is permitted if this archive is used to reproduce the reported claims.
+The original project-relative executors remain in `code/` as provenance. They
+are not used as the portable entry point. The portable route contains frozen,
+hash-verified hUSI weights, the dated HGNC mapping snapshot, and the exact
+project-used gene-set definitions with source attribution.
 
-## Data and privacy boundary
+## Archive contents
 
-This release excludes:
+- `config/`: all redistributable phase manifests, labels, contrasts, modules,
+  splits, and execution contracts, including the three manifests missing from
+  release v1.0.1.
+- `source_data/`: sample-level native scores, module values, centered module
+  values, final probabilities, fold coefficients, preprocessing parameters,
+  and a SHA-256 manifest.
+- `results/`: frozen aggregate phase outputs and integrated evidence ledgers.
+- `code/`: original versioned analysis and figure scripts retained for
+  provenance.
+- `figure_data/`: data underlying the contracted figures.
+- `figures/`: revised vector and production-size figure assets.
+- `protocols/`: dated internal phase records and implementation amendments.
+- `run_reproduction.py`: package-local clean-run entry point.
+- `run_accession_to_score.py`: public GEO processed-file acquisition,
+  preprocessing, scoring, and score-level verification.
+- `upstream_resources/`: frozen HGNC snapshot, hUSI weights and license, and
+  exact gene-set definitions used by the project.
+- `clean_run_evidence/`: log, expected-output hashes, and numerical verification
+  summary from fresh directories containing no pre-existing reproduced outputs,
+  including a two-run 6/6 fixed-output hash comparison.
+- `VERSION_MAP.md`: manuscript/archive/phase version map and chronology.
 
-- source expression matrices and raw data;
-- sample-level scores, probabilities, and module matrices;
-- local caches and compiled bytecode;
-- personal contact details and submission documents;
-- credentials, tokens, machine-specific absolute paths, and controlled-access data.
+## Public data
+
+The source studies are available at:
+
+- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261099
+- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE288534
+- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153123
+- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162175
+- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE17546
+- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61110
+- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE47739
+- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE260862
+- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE29084
+- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE279929
+
+Raw and author-processed expression matrices and externally authored model
+resources remain subject to their original repositories and terms. The
+deposited sample-level tables are project-derived source data and contain no
+private or controlled-access patient information.
+
+## Environment and random numbers
+
+The derived-data-only reproduction uses Python 3.12 and the standard library
+only. The full GEO route additionally uses `xlrd==2.0.2` to read the
+author-deposited GSE260862 `.xls` file. `environment-lock.json` records the
+tested environment. No stochastic algorithm is used, so a random seed is not
+applicable. The original v2 model fit used Python 3.12.10, NumPy 2.5.1, SciPy
+1.16.3, and constrained L-BFGS-B; those fit parameters are deposited and are
+reconstructed, not re-estimated, by the clean-run command.
+
+## Internal freezing and chronology
+
+The dated protocols were internally frozen before their corresponding project
+analyses. They were not prospectively registered in an external registry.
+Internal hashes document file integrity but are not presented as proof of
+external preregistration. See `VERSION_MAP.md`.
 
 ## License
 
-Original code in this repository is released under the MIT License. Public data, external model resources, article text, and third-party gene sets remain subject to their original licenses and terms.
+Original code is released under the MIT License. Public source data, external
+model resources, article text, and third-party gene sets remain subject to
+their original licenses and terms.
 
-## Citation
+## Release status
 
-Please cite the accompanying manuscript and the archived software release:
-
-> Duan C-X, Yang L. HCC senescence construct audit. Version 1.0.1. Zenodo. 2026. https://doi.org/10.5281/zenodo.21683046
-
-The version-specific DOI is `10.5281/zenodo.21683046`; the concept DOI for all versions is `10.5281/zenodo.21683045`. The archived GitHub tag `v1.0.1` points to commit `e5ae4d6bc5990601e065846d7e8842154d653c87`. Machine-readable software citation metadata are provided in `CITATION.cff`.
+This directory is the source tree for GitHub release `v1.1.0`. The tag fixes
+the code, public-input manifests, derived source data, figures, and clean-run
+evidence used for this corrected reproducibility release. Zenodo identifiers
+are recorded only after the corresponding archived version has been generated
+and independently verified; this tagged tree does not anticipate an
+unpublished DOI.

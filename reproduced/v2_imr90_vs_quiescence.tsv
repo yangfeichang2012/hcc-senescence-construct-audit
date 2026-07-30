@@ -1,0 +1,6 @@
+fold_id	target_group	reference_group	target_n	reference_n	target_median_probability	reference_median_probability	probability_delta	passes
+LOSO_GSE162175	doxorubicin_senescence	quiescence	4	4	0.9998897323378311	0.8540627114703501	0.145827020867481	True
+LOSO_GSE162175	etoposide_senescence	quiescence	4	4	0.9999253545512311	0.8540627114703501	0.14586264308088104	True
+LOSO_GSE162175	palbociclib_senescence	quiescence	4	4	0.9994539054261404	0.8540627114703501	0.14539119395579037	True
+LOSO_GSE162175	irradiation_senescence	quiescence	4	4	0.9994537836572392	0.8540627114703501	0.14539107218688918	True
+LOSO_GSE162175	RAS_OIS	quiescence	4	4	0.9981391188674423	0.8540627114703501	0.14407640739709227	True

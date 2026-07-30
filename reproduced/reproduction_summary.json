@@ -1,0 +1,115 @@
+{
+  "project_id": "PRJ-2026-008",
+  "reproduction_scope": "GEO-accession-to-score-to-reported-statistics-and-decisions",
+  "expression_to_score_rebuild_in_scope": true,
+  "model_refitting_in_scope": false,
+  "scientific_results_changed": false,
+  "upstream_accession_to_score": {
+    "project_id": "PRJ-2026-008",
+    "scope": "GEO-accession-to-processed-expression-to-frozen-score",
+    "datasets": 10,
+    "unique_biological_samples": 92,
+    "downloaded_or_verified_files": 15,
+    "model_refitting": false,
+    "model_tuning": false,
+    "new_inference": false,
+    "checks": {
+      "v1_2": {
+        "expected_file": "source_data/v1_2_sample_scores.tsv",
+        "rows": 60,
+        "score_comparisons": 60,
+        "maximum_absolute_difference": 0.0,
+        "tolerance": 1e-10,
+        "status": "PASS"
+      },
+      "v1_3": {
+        "expected_file": "source_data/v1_3_sample_scores.tsv",
+        "rows": 100,
+        "score_comparisons": 100,
+        "maximum_absolute_difference": 0.0,
+        "tolerance": 1e-10,
+        "status": "PASS"
+      },
+      "v2": {
+        "expected_file": "source_data/v2_sample_module_scores.tsv",
+        "rows": 828,
+        "score_comparisons": 816,
+        "maximum_absolute_difference": 0.0,
+        "tolerance": 1e-10,
+        "status": "PASS"
+      }
+    },
+    "started_utc": "2026-07-30T12:53:45.684953+00:00",
+    "finished_utc": "2026-07-30T12:56:36.991399+00:00",
+    "elapsed_seconds": 171.306446,
+    "status": "PASS"
+  },
+  "v1_2": {
+    "expected_file": "results/v1_2/contrast_effects.tsv",
+    "rows": 11,
+    "numeric_comparisons": 44,
+    "maximum_absolute_difference": 0.0,
+    "tolerance": 1e-09,
+    "status": "PASS"
+  },
+  "v1_3": {
+    "expected_file": "results/v1_3/contrast_effects.tsv",
+    "rows": 25,
+    "numeric_comparisons": 64,
+    "maximum_absolute_difference": 0.0,
+    "tolerance": 1e-09,
+    "status": "PASS"
+  },
+  "v2": [
+    {
+      "expected_file": "results/v2/internal_transport.tsv",
+      "rows": 19,
+      "numeric_comparisons": 57,
+      "maximum_absolute_difference": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "status": "PASS"
+    },
+    {
+      "expected_file": "results/v2/adversarial_checks.tsv",
+      "rows": 11,
+      "numeric_comparisons": 33,
+      "maximum_absolute_difference": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "status": "PASS"
+    },
+    {
+      "expected_file": "results/v2/imr90_vs_quiescence.tsv",
+      "rows": 5,
+      "numeric_comparisons": 15,
+      "maximum_absolute_difference": 0.0,
+      "tolerance": 1e-09,
+      "status": "PASS"
+    },
+    {
+      "expected_file": "source_data/v2_final_sample_probabilities.tsv",
+      "rows": 92,
+      "numeric_comparisons": 368,
+      "maximum_absolute_difference": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "status": "PASS"
+    }
+  ],
+  "locked_v2_decision": {
+    "hcc_all_required_probability_deltas_positive": true,
+    "imr90_senescence_modes_above_quiescence": 5,
+    "hypoxia_context_triggers": 3,
+    "hypoxia_specificity_stop": true,
+    "both_hnf4a_challenges_increase_probability": false,
+    "verdict": "DEVELOPMENTAL_MODEL_INTERNAL_TRANSPORT_PASS_SPECIFICITY_PROMOTION_STOP"
+  },
+  "hash_stability": {
+    "fixed_bitwise_outputs": 6,
+    "fixed_hash_registry": "reproduced/OUTPUT_HASHES.tsv",
+    "run_specific_files_excluded_from_fixed_hash_registry": [
+      "reproduced/reproduction_summary.json",
+      "reproduced/clean_run_log.json"
+    ],
+    "reason": "The summary and clean-run log contain run timestamps and elapsed time. Their contents are auditable for a given run but are not promised to have invariant SHA-256 values across runs."
+  },
+  "status": "PASS"
+}

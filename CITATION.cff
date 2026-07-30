@@ -1,26 +1,25 @@
 cff-version: 1.2.0
-message: "If you use this software archive, please cite the accompanying manuscript and this repository."
-title: "HCC senescence construct audit"
+message: "If you use this software archive, please cite the accompanying manuscript and this versioned repository release."
+title: "HCC senescence directional-response and specificity-limit audit"
 type: software
-doi: "10.5281/zenodo.21683046"
 authors:
   - family-names: "Duan"
     given-names: "Chuan-Xin"
   - family-names: "Yang"
     given-names: "Lang"
 repository-code: "https://github.com/yangfeichang2012/hcc-senescence-construct-audit"
-repository-artifact: "https://doi.org/10.5281/zenodo.21683046"
-url: "https://doi.org/10.5281/zenodo.21683046"
-version: 1.0.1
-date-released: 2026-07-29
+version: 1.1.0
+date-released: 2026-07-31
 license: MIT
 abstract: >-
-  Code and aggregate evidence for a multi-model perturbation and adversarial
-  audit of transcriptomic senescence construct validity in hepatocellular
+  Code, sample-level derived source data, frozen phase records, and aggregate
+  evidence for a multi-model perturbation and adversarial audit of directional
+  senescence-related responsiveness and specificity limits in hepatocellular
   carcinoma.
 keywords:
   - cellular senescence
   - hepatocellular carcinoma
   - transcriptomics
-  - construct validity
+  - directional responsiveness
+  - specificity limits
   - perturbation analysis

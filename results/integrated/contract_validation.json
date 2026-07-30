@@ -116,7 +116,7 @@
     {
       "check_id": "FIGURE_EXISTS_F1_evidence_architecture_and_dataset_reuse_svg",
       "status": "PASS",
-      "detail": "F:\\auto-research\\projects\\active\\PRJ-2026-008-HCC衰老构念矩阵与跨模型特异性验证\\outputs\\.integrated_evidence_v1_0_staging\\figures\\F1_evidence_architecture_and_dataset_reuse.svg"
+      "detail": "outputs\\.integrated_evidence_v1_0_staging\\figures\\F1_evidence_architecture_and_dataset_reuse.svg"
     },
     {
       "check_id": "SVG_HEADER_F1_evidence_architecture_and_dataset_reuse",
@@ -126,7 +126,7 @@
     {
       "check_id": "FIGURE_EXISTS_F1_evidence_architecture_and_dataset_reuse_png",
       "status": "PASS",
-      "detail": "F:\\auto-research\\projects\\active\\PRJ-2026-008-HCC衰老构念矩阵与跨模型特异性验证\\outputs\\.integrated_evidence_v1_0_staging\\figures\\F1_evidence_architecture_and_dataset_reuse.png"
+      "detail": "outputs\\.integrated_evidence_v1_0_staging\\figures\\F1_evidence_architecture_and_dataset_reuse.png"
     },
     {
       "check_id": "PNG_DIMENSIONS_F1_evidence_architecture_and_dataset_reuse",
@@ -136,7 +136,7 @@
     {
       "check_id": "FIGURE_EXISTS_F1_evidence_architecture_and_dataset_reuse_pdf",
       "status": "PASS",
-      "detail": "F:\\auto-research\\projects\\active\\PRJ-2026-008-HCC衰老构念矩阵与跨模型特异性验证\\outputs\\.integrated_evidence_v1_0_staging\\figures\\F1_evidence_architecture_and_dataset_reuse.pdf"
+      "detail": "outputs\\.integrated_evidence_v1_0_staging\\figures\\F1_evidence_architecture_and_dataset_reuse.pdf"
     },
     {
       "check_id": "PDF_HEADER_F1_evidence_architecture_and_dataset_reuse",
@@ -146,7 +146,7 @@
     {
       "check_id": "FIGURE_EXISTS_F2_native_model_construct_responses_svg",
       "status": "PASS",
-      "detail": "F:\\auto-research\\projects\\active\\PRJ-2026-008-HCC衰老构念矩阵与跨模型特异性验证\\outputs\\.integrated_evidence_v1_0_staging\\figures\\F2_native_model_construct_responses.svg"
+      "detail": "outputs\\.integrated_evidence_v1_0_staging\\figures\\F2_native_model_construct_responses.svg"
     },
     {
       "check_id": "SVG_HEADER_F2_native_model_construct_responses",
@@ -156,7 +156,7 @@
     {
       "check_id": "FIGURE_EXISTS_F2_native_model_construct_responses_png",
       "status": "PASS",
-      "detail": "F:\\auto-research\\projects\\active\\PRJ-2026-008-HCC衰老构念矩阵与跨模型特异性验证\\outputs\\.integrated_evidence_v1_0_staging\\figures\\F2_native_model_construct_responses.png"
+      "detail": "outputs\\.integrated_evidence_v1_0_staging\\figures\\F2_native_model_construct_responses.png"
     },
     {
       "check_id": "PNG_DIMENSIONS_F2_native_model_construct_responses",
@@ -166,7 +166,7 @@
     {
       "check_id": "FIGURE_EXISTS_F2_native_model_construct_responses_pdf",
       "status": "PASS",
-      "detail": "F:\\auto-research\\projects\\active\\PRJ-2026-008-HCC衰老构念矩阵与跨模型特异性验证\\outputs\\.integrated_evidence_v1_0_staging\\figures\\F2_native_model_construct_responses.pdf"
+      "detail": "outputs\\.integrated_evidence_v1_0_staging\\figures\\F2_native_model_construct_responses.pdf"
     },
     {
       "check_id": "PDF_HEADER_F2_native_model_construct_responses",
@@ -176,7 +176,7 @@
     {
       "check_id": "FIGURE_EXISTS_F3_internal_transport_and_adversarial_checks_svg",
       "status": "PASS",
-      "detail": "F:\\auto-research\\projects\\active\\PRJ-2026-008-HCC衰老构念矩阵与跨模型特异性验证\\outputs\\.integrated_evidence_v1_0_staging\\figures\\F3_internal_transport_and_adversarial_checks.svg"
+      "detail": "outputs\\.integrated_evidence_v1_0_staging\\figures\\F3_internal_transport_and_adversarial_checks.svg"
     },
     {
       "check_id": "SVG_HEADER_F3_internal_transport_and_adversarial_checks",
@@ -186,7 +186,7 @@
     {
       "check_id": "FIGURE_EXISTS_F3_internal_transport_and_adversarial_checks_png",
       "status": "PASS",
-      "detail": "F:\\auto-research\\projects\\active\\PRJ-2026-008-HCC衰老构念矩阵与跨模型特异性验证\\outputs\\.integrated_evidence_v1_0_staging\\figures\\F3_internal_transport_and_adversarial_checks.png"
+      "detail": "outputs\\.integrated_evidence_v1_0_staging\\figures\\F3_internal_transport_and_adversarial_checks.png"
     },
     {
       "check_id": "PNG_DIMENSIONS_F3_internal_transport_and_adversarial_checks",
@@ -196,7 +196,7 @@
     {
       "check_id": "FIGURE_EXISTS_F3_internal_transport_and_adversarial_checks_pdf",
       "status": "PASS",
-      "detail": "F:\\auto-research\\projects\\active\\PRJ-2026-008-HCC衰老构念矩阵与跨模型特异性验证\\outputs\\.integrated_evidence_v1_0_staging\\figures\\F3_internal_transport_and_adversarial_checks.pdf"
+      "detail": "outputs\\.integrated_evidence_v1_0_staging\\figures\\F3_internal_transport_and_adversarial_checks.pdf"
     },
     {
       "check_id": "PDF_HEADER_F3_internal_transport_and_adversarial_checks",
@@ -206,7 +206,7 @@
     {
       "check_id": "FIGURE_EXISTS_F4_frozen_coefficient_stability_svg",
       "status": "PASS",
-      "detail": "F:\\auto-research\\projects\\active\\PRJ-2026-008-HCC衰老构念矩阵与跨模型特异性验证\\outputs\\.integrated_evidence_v1_0_staging\\figures\\F4_frozen_coefficient_stability.svg"
+      "detail": "outputs\\.integrated_evidence_v1_0_staging\\figures\\F4_frozen_coefficient_stability.svg"
     },
     {
       "check_id": "SVG_HEADER_F4_frozen_coefficient_stability",
@@ -216,7 +216,7 @@
     {
       "check_id": "FIGURE_EXISTS_F4_frozen_coefficient_stability_png",
       "status": "PASS",
-      "detail": "F:\\auto-research\\projects\\active\\PRJ-2026-008-HCC衰老构念矩阵与跨模型特异性验证\\outputs\\.integrated_evidence_v1_0_staging\\figures\\F4_frozen_coefficient_stability.png"
+      "detail": "outputs\\.integrated_evidence_v1_0_staging\\figures\\F4_frozen_coefficient_stability.png"
     },
     {
       "check_id": "PNG_DIMENSIONS_F4_frozen_coefficient_stability",
@@ -226,7 +226,7 @@
     {
       "check_id": "FIGURE_EXISTS_F4_frozen_coefficient_stability_pdf",
       "status": "PASS",
-      "detail": "F:\\auto-research\\projects\\active\\PRJ-2026-008-HCC衰老构念矩阵与跨模型特异性验证\\outputs\\.integrated_evidence_v1_0_staging\\figures\\F4_frozen_coefficient_stability.pdf"
+      "detail": "outputs\\.integrated_evidence_v1_0_staging\\figures\\F4_frozen_coefficient_stability.pdf"
     },
     {
       "check_id": "PDF_HEADER_F4_frozen_coefficient_stability",
@@ -236,7 +236,7 @@
     {
       "check_id": "FIGURE_EXISTS_FS1_coverage_and_estimability_svg",
       "status": "PASS",
-      "detail": "F:\\auto-research\\projects\\active\\PRJ-2026-008-HCC衰老构念矩阵与跨模型特异性验证\\outputs\\.integrated_evidence_v1_0_staging\\figures\\FS1_coverage_and_estimability.svg"
+      "detail": "outputs\\.integrated_evidence_v1_0_staging\\figures\\FS1_coverage_and_estimability.svg"
     },
     {
       "check_id": "SVG_HEADER_FS1_coverage_and_estimability",
@@ -246,7 +246,7 @@
     {
       "check_id": "FIGURE_EXISTS_FS1_coverage_and_estimability_png",
       "status": "PASS",
-      "detail": "F:\\auto-research\\projects\\active\\PRJ-2026-008-HCC衰老构念矩阵与跨模型特异性验证\\outputs\\.integrated_evidence_v1_0_staging\\figures\\FS1_coverage_and_estimability.png"
+      "detail": "outputs\\.integrated_evidence_v1_0_staging\\figures\\FS1_coverage_and_estimability.png"
     },
     {
       "check_id": "PNG_DIMENSIONS_FS1_coverage_and_estimability",
@@ -256,7 +256,7 @@
     {
       "check_id": "FIGURE_EXISTS_FS1_coverage_and_estimability_pdf",
       "status": "PASS",
-      "detail": "F:\\auto-research\\projects\\active\\PRJ-2026-008-HCC衰老构念矩阵与跨模型特异性验证\\outputs\\.integrated_evidence_v1_0_staging\\figures\\FS1_coverage_and_estimability.pdf"
+      "detail": "outputs\\.integrated_evidence_v1_0_staging\\figures\\FS1_coverage_and_estimability.pdf"
     },
     {
       "check_id": "PDF_HEADER_FS1_coverage_and_estimability",
@@ -266,7 +266,7 @@
     {
       "check_id": "FIGURE_EXISTS_FS2_orthogonal_construct_matrix_svg",
       "status": "PASS",
-      "detail": "F:\\auto-research\\projects\\active\\PRJ-2026-008-HCC衰老构念矩阵与跨模型特异性验证\\outputs\\.integrated_evidence_v1_0_staging\\figures\\FS2_orthogonal_construct_matrix.svg"
+      "detail": "outputs\\.integrated_evidence_v1_0_staging\\figures\\FS2_orthogonal_construct_matrix.svg"
     },
     {
       "check_id": "SVG_HEADER_FS2_orthogonal_construct_matrix",
@@ -276,7 +276,7 @@
     {
       "check_id": "FIGURE_EXISTS_FS2_orthogonal_construct_matrix_png",
       "status": "PASS",
-      "detail": "F:\\auto-research\\projects\\active\\PRJ-2026-008-HCC衰老构念矩阵与跨模型特异性验证\\outputs\\.integrated_evidence_v1_0_staging\\figures\\FS2_orthogonal_construct_matrix.png"
+      "detail": "outputs\\.integrated_evidence_v1_0_staging\\figures\\FS2_orthogonal_construct_matrix.png"
     },
     {
       "check_id": "PNG_DIMENSIONS_FS2_orthogonal_construct_matrix",
@@ -286,7 +286,7 @@
     {
       "check_id": "FIGURE_EXISTS_FS2_orthogonal_construct_matrix_pdf",
       "status": "PASS",
-      "detail": "F:\\auto-research\\projects\\active\\PRJ-2026-008-HCC衰老构念矩阵与跨模型特异性验证\\outputs\\.integrated_evidence_v1_0_staging\\figures\\FS2_orthogonal_construct_matrix.pdf"
+      "detail": "outputs\\.integrated_evidence_v1_0_staging\\figures\\FS2_orthogonal_construct_matrix.pdf"
     },
     {
       "check_id": "PDF_HEADER_FS2_orthogonal_construct_matrix",

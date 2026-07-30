@@ -1,0 +1,13 @@
+{
+  "command": "python run_reproduction.py --from-geo",
+  "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "started_utc": "2026-07-30T12:53:45.376012+00:00",
+  "finished_utc": "2026-07-30T12:56:37.224590+00:00",
+  "elapsed_seconds": 171.848578,
+  "random_numbers_used": false,
+  "random_seed": "NOT_APPLICABLE",
+  "source_manifest_verified": true,
+  "output_files_hashed": 6,
+  "status": "PASS"
+}

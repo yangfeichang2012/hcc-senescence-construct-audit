@@ -1,0 +1,7 @@
+﻿"path"	"run_c_bytes"	"run_d_bytes"	"bytes_equal"	"run_c_sha256"	"run_d_sha256"	"sha256_equal"
+"reproduced/v1_2_contrast_effects.tsv"	"2562"	"2562"	"True"	"f75318d779d1a5417b41d0f5abc81f6faa74298bc50b56e54baf62cc9b289e64"	"f75318d779d1a5417b41d0f5abc81f6faa74298bc50b56e54baf62cc9b289e64"	"True"
+"reproduced/v1_3_contrast_effects.tsv"	"6111"	"6111"	"True"	"4e4e754f56594679b435034394565e8deddf1b5352496a8e0a4b4cb37ea155b3"	"4e4e754f56594679b435034394565e8deddf1b5352496a8e0a4b4cb37ea155b3"	"True"
+"reproduced/v2_adversarial_checks.tsv"	"1517"	"1517"	"True"	"d81d87ba03f834066e77aacd9a07109fae9278ba79fe6c1ac435fe2ca70f7dc3"	"d81d87ba03f834066e77aacd9a07109fae9278ba79fe6c1ac435fe2ca70f7dc3"	"True"
+"reproduced/v2_final_sample_probabilities.tsv"	"11431"	"11431"	"True"	"ca093e703a2845f2b86816c7cb061981dfc75e017e8220b0eda95b09030d857b"	"ca093e703a2845f2b86816c7cb061981dfc75e017e8220b0eda95b09030d857b"	"True"
+"reproduced/v2_imr90_vs_quiescence.tsv"	"699"	"699"	"True"	"b2e0669ac176f532ad948743df165c38fe7445ed41c54d104a2eaf948dbecf15"	"b2e0669ac176f532ad948743df165c38fe7445ed41c54d104a2eaf948dbecf15"	"True"
+"reproduced/v2_internal_transport.tsv"	"3659"	"3659"	"True"	"ed71432780e25cf9202d2d9907d3dbdde5ddf2f817537d23db26d73d1a1bfd63"	"ed71432780e25cf9202d2d9907d3dbdde5ddf2f817537d23db26d73d1a1bfd63"	"True"

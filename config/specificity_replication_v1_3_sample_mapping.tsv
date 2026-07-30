@@ -1,0 +1,54 @@
+dataset	matrix_order	matrix_sample_id	gsm	sample_title	organism	platform	treatment_group	replicate_label	clone_lineage	analysis_unit	included
+GSE153123	1	GSM4634594	GSM4634594	HepG2_CTL_rep1	Homo sapiens	GPL13497	control	1		independent_biological_replicate	YES
+GSE153123	2	GSM4634595	GSM4634595	HepG2_CTL_rep2	Homo sapiens	GPL13497	control	2		independent_biological_replicate	YES
+GSE153123	3	GSM4634596	GSM4634596	HepG2_CTL_rep3	Homo sapiens	GPL13497	control	3		independent_biological_replicate	YES
+GSE153123	4	GSM4634597	GSM4634597	HepG2_RB7LP_rep1	Homo sapiens	GPL13497	RB7LP	1		independent_biological_replicate	YES
+GSE153123	5	GSM4634598	GSM4634598	HepG2_RB7LP_rep2	Homo sapiens	GPL13497	RB7LP	2		independent_biological_replicate	YES
+GSE153123	6	GSM4634599	GSM4634599	HepG2_RB7LP_rep3	Homo sapiens	GPL13497	RB7LP	3		independent_biological_replicate	YES
+GSE17546	1	GSM437415	GSM437415	G11 immortal clone, biological rep1	Homo sapiens	GPL570	G11_immortal	1	G11	within_clone_culture_replicate	YES
+GSE17546	2	GSM437416	GSM437416	G11 immortal clone, biological rep2	Homo sapiens	GPL570	G11_immortal	2	G11	within_clone_culture_replicate	YES
+GSE17546	3	GSM437417	GSM437417	G11 immortal clone, biological rep3	Homo sapiens	GPL570	G11_immortal	3	G11	within_clone_culture_replicate	YES
+GSE17546	4	GSM437418	GSM437418	G12 senescence clone, biological rep1	Homo sapiens	GPL570	G12_senescent	1	G12	within_clone_culture_replicate	YES
+GSE17546	5	GSM437419	GSM437419	G12 senescence clone, biological rep2	Homo sapiens	GPL570	G12_senescent	2	G12	within_clone_culture_replicate	YES
+GSE17546	6	GSM437420	GSM437420	G12 senescence clone, biological rep3	Homo sapiens	GPL570	G12_senescent	3	G12	within_clone_culture_replicate	YES
+GSE17546	7	GSM437424	GSM437424	C1 immortal clone, biological rep1	Homo sapiens	GPL570	C1_immortal	1	C1	within_clone_culture_replicate	YES
+GSE17546	8	GSM437425	GSM437425	C1 immortal clone, biological rep2	Homo sapiens	GPL570	C1_immortal	2	C1	within_clone_culture_replicate	YES
+GSE17546	9	GSM437426	GSM437426	C1 immortal clone, biological rep3	Homo sapiens	GPL570	C1_immortal	3	C1	within_clone_culture_replicate	YES
+GSE17546	10	GSM437427	GSM437427	C3 senescent clone, biological rep1	Homo sapiens	GPL570	C3_senescent	1	C3	within_clone_culture_replicate	YES
+GSE17546	11	GSM437428	GSM437428	C3 senescent clone, biological rep2	Homo sapiens	GPL570	C3_senescent	2	C3	within_clone_culture_replicate	YES
+GSE17546	12	GSM437429	GSM437429	C3 senescent clone, biological rep3	Homo sapiens	GPL570	C3_senescent	3	C3	within_clone_culture_replicate	YES
+GSE61110	1	GSM1496883	GSM1496883	Cell_30hr_0etoposide	Homo sapiens	GPL10332	etoposide_0uM	1		single_array	YES
+GSE61110	2	GSM1496884	GSM1496884	Cell_30hr_10etoposide	Homo sapiens	GPL10332	etoposide_10uM	1		single_array	YES
+GSE61110	3	GSM1496885	GSM1496885	Cell_30hr_100etoposide	Homo sapiens	GPL10332	etoposide_100uM	1		single_array	YES
+GSE162175	1	IMR90_Control_1	GSM4944235	IMR90_Control_1	Homo sapiens	GPL16791	growing_control	1		independent_biological_replicate	YES
+GSE162175	2	IMR90_Control_2	GSM4944236	IMR90_Control_2	Homo sapiens	GPL16791	growing_control	2		independent_biological_replicate	YES
+GSE162175	3	IMR90_Control_3	GSM4944237	IMR90_Control_3	Homo sapiens	GPL16791	growing_control	3		independent_biological_replicate	YES
+GSE162175	4	IMR90_Control_4	GSM4944238	IMR90_Control_4	Homo sapiens	GPL16791	growing_control	4		independent_biological_replicate	YES
+GSE162175	5	IMR90_Doxo_1	GSM4944243	IMR90_Doxo_1	Homo sapiens	GPL16791	doxorubicin_senescence	1		independent_biological_replicate	YES
+GSE162175	6	IMR90_Doxo_2	GSM4944244	IMR90_Doxo_2	Homo sapiens	GPL16791	doxorubicin_senescence	2		independent_biological_replicate	YES
+GSE162175	7	IMR90_Doxo_3	GSM4944245	IMR90_Doxo_3	Homo sapiens	GPL16791	doxorubicin_senescence	3		independent_biological_replicate	YES
+GSE162175	8	IMR90_Doxo_4	GSM4944246	IMR90_Doxo_4	Homo sapiens	GPL16791	doxorubicin_senescence	4		independent_biological_replicate	YES
+GSE162175	9	IMR90_Eto_1	GSM4944247	IMR90_Eto_1	Homo sapiens	GPL16791	etoposide_senescence	1		independent_biological_replicate	YES
+GSE162175	10	IMR90_Eto_2	GSM4944248	IMR90_Eto_2	Homo sapiens	GPL16791	etoposide_senescence	2		independent_biological_replicate	YES
+GSE162175	11	IMR90_Eto_3	GSM4944249	IMR90_Eto_3	Homo sapiens	GPL16791	etoposide_senescence	3		independent_biological_replicate	YES
+GSE162175	12	IMR90_Eto_4	GSM4944250	IMR90_Eto_4	Homo sapiens	GPL16791	etoposide_senescence	4		independent_biological_replicate	YES
+GSE162175	13	IMR90_iRas_pos_1	GSM4944263	iRas_pos_1	Homo sapiens	GPL16791	RAS_OIS	1		independent_biological_replicate	YES
+GSE162175	14	IMR90_iRas_pos_2	GSM4944264	iRas_pos_2	Homo sapiens	GPL16791	RAS_OIS	2		independent_biological_replicate	YES
+GSE162175	15	IMR90_iRas_pos_3	GSM4944265	iRas_pos_3	Homo sapiens	GPL16791	RAS_OIS	3		independent_biological_replicate	YES
+GSE162175	16	IMR90_iRas_pos_4	GSM4944266	iRas_pos_4	Homo sapiens	GPL16791	RAS_OIS	4		independent_biological_replicate	YES
+GSE162175	17	IMR90_iRas_neg_1	GSM4944259	iRas_neg_1	Homo sapiens	GPL16791	RAS_negative_control	1		independent_biological_replicate	YES
+GSE162175	18	IMR90_iRas_neg_2	GSM4944260	iRas_neg_2	Homo sapiens	GPL16791	RAS_negative_control	2		independent_biological_replicate	YES
+GSE162175	19	IMR90_iRas_neg_3	GSM4944261	iRas_neg_3	Homo sapiens	GPL16791	RAS_negative_control	3		independent_biological_replicate	YES
+GSE162175	20	IMR90_iRas_neg_4	GSM4944262	iRas_neg_4	Homo sapiens	GPL16791	RAS_negative_control	4		independent_biological_replicate	YES
+GSE162175	21	IMR90_Irrad_1	GSM4944255	IMR90_Irrad_1	Homo sapiens	GPL16791	irradiation_senescence	1		independent_biological_replicate	YES
+GSE162175	22	IMR90_Irrad_2	GSM4944256	IMR90_Irrad_2	Homo sapiens	GPL16791	irradiation_senescence	2		independent_biological_replicate	YES
+GSE162175	23	IMR90_Irrad_3	GSM4944257	IMR90_Irrad_3	Homo sapiens	GPL16791	irradiation_senescence	3		independent_biological_replicate	YES
+GSE162175	24	IMR90_Irrad_4	GSM4944258	IMR90_Irrad_4	Homo sapiens	GPL16791	irradiation_senescence	4		independent_biological_replicate	YES
+GSE162175	25	IMR90_Palbo_1	GSM4944251	IMR90_Palbo_1	Homo sapiens	GPL16791	palbociclib_senescence	1		independent_biological_replicate	YES
+GSE162175	26	IMR90_Palbo_2	GSM4944252	IMR90_Palbo_2	Homo sapiens	GPL16791	palbociclib_senescence	2		independent_biological_replicate	YES
+GSE162175	27	IMR90_Palbo_3	GSM4944253	IMR90_Palbo_3	Homo sapiens	GPL16791	palbociclib_senescence	3		independent_biological_replicate	YES
+GSE162175	28	IMR90_Palbo_4	GSM4944254	IMR90_Palbo_4	Homo sapiens	GPL16791	palbociclib_senescence	4		independent_biological_replicate	YES
+GSE162175	29	IMR90_Quiesc_1	GSM4944239	IMR90_Quiesc_1	Homo sapiens	GPL16791	quiescence	1		independent_biological_replicate	YES
+GSE162175	30	IMR90_Quiesc_2	GSM4944240	IMR90_Quiesc_2	Homo sapiens	GPL16791	quiescence	2		independent_biological_replicate	YES
+GSE162175	31	IMR90_Quiesc_3	GSM4944241	IMR90_Quiesc_3	Homo sapiens	GPL16791	quiescence	3		independent_biological_replicate	YES
+GSE162175	32	IMR90_Quiesc_4	GSM4944242	IMR90_Quiesc_4	Homo sapiens	GPL16791	quiescence	4		independent_biological_replicate	YES
