@@ -1,5 +1,7 @@
 # HCC senescence construct audit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21707461.svg)](https://doi.org/10.5281/zenodo.21707461)
+
 Corrected reproducibility release for:
 
 > **Directional responsiveness and specificity limits of transcriptomic senescence models in hepatocellular carcinoma**
@@ -148,9 +150,15 @@ their original licenses and terms.
 
 ## Release status
 
-This directory is the source tree for GitHub release `v1.1.0`. The tag fixes
-the code, public-input manifests, derived source data, figures, and clean-run
-evidence used for this corrected reproducibility release. Zenodo identifiers
-are recorded only after the corresponding archived version has been generated
-and independently verified; this tagged tree does not anticipate an
-unpublished DOI.
+GitHub release [`v1.1.0`](https://github.com/yangfeichang2012/hcc-senescence-construct-audit/releases/tag/v1.1.0)
+fixes the code, public-input manifests, derived source data, figures, and
+clean-run evidence at commit
+`5bbe6a207ed01a230a1c86adbddd4de6dd277361`. The immutable Zenodo version DOI
+is [`10.5281/zenodo.21707461`](https://doi.org/10.5281/zenodo.21707461); the
+concept DOI is [`10.5281/zenodo.21683045`](https://doi.org/10.5281/zenodo.21683045).
+
+The audited standalone GitHub release asset has SHA-256
+`8cce9c2ffda0cf4203a7239d6f6e75f51647ea087f5d014a320594a4fa57eecf`.
+The Zenodo-generated source archive has SHA-256
+`872b091b34e781ae2346a7749574e3ae980df1f0c81a092b1287d91755551ae1`
+and Zenodo-recorded MD5 `9d146c9805396ac85458b5fa14c622be`.
